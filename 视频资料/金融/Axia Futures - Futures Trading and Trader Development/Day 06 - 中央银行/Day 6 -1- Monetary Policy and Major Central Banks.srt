@@ -1,0 +1,2051 @@
+1
+00:00:01,860 --> 00:00:03,840
+你好欢迎来到第六天
+Hello, welcome to day six.
+
+2
+00:00:04,260 --> 00:00:07,760
+今天将讨论央行，这是最大的货币市场之一
+Today's going to be all about central banks. This is one of the
+biggest money market making
+
+3
+00:00:07,760 --> 00:00:12,580
+只要你准备好就会有好的机会
+opportunities of the month. As long as you're prepared, there can
+be some great opportunities.
+
+4
+00:00:13,180 --> 00:00:16,840
+最终，央行是市场上最强大的机构之一。
+Ultimately, the central bank is one of the most powerful
+institutions in the markets.
+
+5
+00:00:17,500 --> 00:00:22,560
+他们控制着利率，并且对价格有很大影响
+They're the ones that control the interest rates, and that has a
+huge influence on pricing of all
+
+6
+00:00:22,560 --> 00:00:24,740
+资产。所以这是大资产之一。
+assets. So this is one of the big ones.
+
+7
+00:00:30,530 --> 00:00:34,430
+好了，那么，关于央行，我们从研究中央的作用开始
+Okay, so with the central banks, we're going to start off by
+looking at the roles of the central
+
+8
+00:00:34,430 --> 00:00:40,090
+这将包括货币政策、它们用以执行货币政策的工具以及某些银行和银行等金融机构，以及银行和金融机构。
+banks. This is going to include monetary policy, the tools they
+use to implement it and also some of
+
+9
+00:00:40,090 --> 00:00:43,050
+我们从2008年起看到的更特殊的措施
+the more extraordinary measures that we've seen since 2008.
+
+10
+00:00:43,450 --> 00:00:45,850
+它们越来越流行了，所以我们会解释一些
+They've become a lot more prevalent, so we'll explain some of
+those.
+
+11
+00:00:46,970 --> 00:00:49,810
+然后我们继续前进，看一看主要央行。
+We then move on and have a look at the major central banks.
+
+12
+00:00:50,330 --> 00:00:53,430
+我将维持到3分钟
+I'm maintaining this down to just three.
+
+13
+00:00:53,810 --> 00:00:57,210
+我要看看美联储、欧洲央行和英格兰银行
+I'm going to look at the Fed, the ECB and the Bank of England.
+
+14
+00:00:57,830 --> 00:01:03,040
+这是因为我对于许多事物，能做许多不同的事，
+Reason for this is We could go into all sorts of different things
+on many,
+
+15
+00:01:03,120 --> 00:01:07,700
+许多不同的银行，但把它保持到欧洲时数，我们主要在这里交易的时数。
+many different banks, but keep it to the European hours, the
+hours that we predominantly trade here.
+
+16
+00:01:08,280 --> 00:01:11,200
+它们是主要的，你知道的，一些非常主要银行反正。
+And they're the main, you know, some of the very main banks
+anyway.
+
+17
+00:01:11,640 --> 00:01:15,090
+所以，我们将关注这些然后交易机会。
+So we'll be focusing on those and then trading opportunities.
+
+18
+00:01:16,640 --> 00:01:19,380
+当然这就是你来这里的原因这是我们要找的
+This of course is why you're here. This is what we're looking
+for.
+
+19
+00:01:19,920 --> 00:01:21,720
+央行的机会在哪里？
+Where are the opportunities for the central bank?
+
+20
+00:01:22,330 --> 00:01:26,870
+这将是从会议，实际决策会议，
+And that's going to come from the meetings, the actual decision
+meetings,
+
+21
+00:01:27,030 --> 00:01:29,610
+当他们公布他们的决定时
+and when they release the decisions that they've taken.
+
+22
+00:01:30,400 --> 00:01:32,200
+发言和评论，
+Speeches and comments,
+
+23
+00:01:34,220 --> 00:01:38,240
+你整个月都有临时活动，你必须要知道，
+you get ad hoc events throughout the month, which you've got to
+be aware of,
+
+24
+00:01:38,240 --> 00:01:41,100
+但他们并没有像会议那样干净
+but they're not so clean -cut as the meetings.
+
+25
+00:01:41,660 --> 00:01:45,700
+当然，我们会看一看欧洲央行的准备录像
+And of course, we'll have a little look at the ECB preparation
+video.
+
+26
+00:01:46,100 --> 00:01:52,110
+我们每个月在每个央行出来之前都非常详细地仔细地研究这些
+We go through all of these in very great detail each month before
+each central bank comes out.
+
+27
+00:01:53,630 --> 00:01:58,940
+它给出了它那个月的决定，所以你会看到我们如何在这里完成我们的准备。
+It gives its decision for that month, so you'll see how we get
+our prep done here.
+
+28
+00:01:59,580 --> 00:02:03,000
+最后，交易员的一点发展会给你一个小测验。
+And finally, a little bit of trader development will have a
+little quiz for you.
+
+29
+00:02:03,240 --> 00:02:05,520
+我会给你
+I'll give you
+
+30
+00:02:09,500 --> 00:02:13,400
+有点历史历史但最终这对你的钱没有帮助所以我们会很快行动
+a little bit of history, but ultimately this doesn't help you
+money, so we'll move quite quickly
+
+31
+00:02:13,400 --> 00:02:16,240
+中央银行在1694年才开始，
+through this. Central banking did start in 1694,
+
+32
+00:02:16,940 --> 00:02:17,820
+开始于英格兰
+started in England,
+
+33
+00:02:18,500 --> 00:02:20,740
+并持续九年的战争，
+and to continue with the nine years war,
+
+34
+00:02:21,710 --> 00:02:24,130
+政府需要再借点钱
+The government needed to borrow some more money.
+
+35
+00:02:24,470 --> 00:02:29,090
+当时他们非常缺乏信誉因为他们花了很多钱
+They at the time were quite poor on their creditworthiness
+because they've been spending a lot of
+
+36
+00:02:29,090 --> 00:02:34,310
+战争上的钱。所以发生的事情是一群人说，是的，我们会借给你钱。
+money on the war. So what happened is a group of individuals
+said, yeah, we will lend you the money.
+
+37
+00:02:34,710 --> 00:02:41,190
+为此，政府给予他们权利让他们发行银行票据
+And for that, the government gave them the right to then issue
+bank notes
+
+38
+00:02:41,190 --> 00:02:44,530
+基本上成为政府的银行家
+and basically become the government's banker.
+
+39
+00:02:44,590 --> 00:02:46,230
+那样他们
+So they would
+
+40
+00:02:47,010 --> 00:02:50,770
+从政府那里购买政府债券，从而给政府钱。
+Buy the government bonds from the government, thereby giving the
+government money.
+
+41
+00:02:51,170 --> 00:02:54,870
+这涉及到央行如何实际赚钱。
+And this comes into how a central bank actually earns its money.
+
+42
+00:02:55,190 --> 00:02:59,970
+这通过几种方式完成，但最终他们会从银行买下债券
+And this is done through a couple of ways, but ultimately they
+will buy the bonds from the
+
+43
+00:02:59,970 --> 00:03:02,030
+因为他们在发行钱
+government because they're issuing the money,
+
+44
+00:03:02,770 --> 00:03:08,630
+因为他们会发行政府债券发行这些钱然后他们得到利息
+because they will issue the money by bonds from the government
+and they then receive interest on the
+
+45
+00:03:08,630 --> 00:03:11,330
+因为它们在向政府借钱
+bonds because essentially they're lending money to the
+government.
+
+46
+00:03:12,040 --> 00:03:17,360
+除此之外，还有商业银行在其管辖范围内运作。
+Beyond that as well, there's also the commercial banks that
+operate within their jurisdiction.
+
+47
+00:03:18,060 --> 00:03:24,250
+商业银行必须持有或将持有央行和这些存款的存款。
+Commercial banks will have to hold or will hold deposits with the
+central bank and these deposits
+
+48
+00:03:24,250 --> 00:03:27,650
+也会为他们赢得某种程度的兴趣。
+will earn a degree of interest on them as well.
+
+49
+00:03:28,330 --> 00:03:29,330
+任期
+The term
+
+50
+00:03:30,110 --> 00:03:34,900
+借出政府资金并赚取收入上它的老年，
+for lending the government money and earning the receipts on it
+is senior age,
+
+51
+00:03:35,240 --> 00:03:37,420
+不是我想你会听到的
+not something that I imagine you're going to hear of.
+
+52
+00:03:39,980 --> 00:03:41,380
+下
+The
+
+53
+00:04:00,010 --> 00:04:03,870
+有SEC 做很多规定。
+have the SEC that does a lot of the regulation.
+
+54
+00:04:04,770 --> 00:04:07,650
+在英国，你也有FSA和FCA
+In the UK, you've got the FSA and FCA as well.
+
+55
+00:04:08,210 --> 00:04:12,450
+因此，从管辖权到管辖权，它确实有很大差异。
+So it does vary quite a lot from jurisdiction to jurisdiction.
+
+56
+00:04:13,130 --> 00:04:17,450
+除此之外，央行的真正作用是制定货币政策。
+Beyond that, the real role of the Central Bank is setting off
+monetary policy.
+
+57
+00:04:17,710 --> 00:04:20,350
+这是利率和支付的钱。
+This is interest rates and money paid.
+
+58
+00:04:21,860 --> 00:04:24,140
+两家银行与它们一起存着存款。
+Two banks who are holding deposits with them.
+
+59
+00:04:25,120 --> 00:04:31,220
+还有管理外汇储备账户的附加内容
+And there's also the additional element of managing foreign
+reserve accounts,
+
+60
+00:04:32,290 --> 00:04:36,490
+以及黄金账户，以及一些国家的黄金账户，
+as well as gold accounts, and also in some countries' cases,
+
+61
+00:04:36,790 --> 00:04:42,400
+瑞士国家银行在管理汇率方面的情况尤为普遍，因为瑞士国家银行有:
+managing the exchange rate. This was particularly prevalent with
+the Swiss National Bank who had a
+
+62
+00:04:42,400 --> 00:04:47,380
+因此，钉住货币，央行通常会试图保持这一汇率。
+peg. So, pegged currencies, the central bank would usually try
+and maintain that exchange rate.
+
+63
+00:04:47,920 --> 00:04:48,680
+所以，让我们继续前进。
+So, let's move on.
+
+64
+00:04:52,360 --> 00:04:56,020
+货币政策是央行的主要作用所以我们要集中注意力
+Moneyche policy is the main role of the central bank, so that's
+where we're going to focus.
+
+65
+00:04:56,800 --> 00:05:02,920
+现在，货币政策的理念是控制经济中的货币供应以及成本
+Now, the idea of monetary policy is to control the supply of
+money in the economy and also the cost
+
+66
+00:05:02,920 --> 00:05:08,220
+现在，央行这样做的原因是因为它会影响通货膨胀。
+of credit. Now, the reason the central bank will do this is
+because it influences inflation.
+
+67
+00:05:08,980 --> 00:05:13,560
+如果经济中存在巨额资金或巨额资金供应，
+If there is a huge amount or a huge supply of money in the
+economy,
+
+68
+00:05:14,040 --> 00:05:17,960
+然后更多的人有更多的钱花在货物上而这种推价更高。
+then more people have got more money to spend on goods and this
+pushes prices higher.
+
+69
+00:05:18,300 --> 00:05:22,260
+同样，如果借款非常便宜，信贷成本也很低。
+Likewise, if borrowing is very cheap, the cost of credit is very
+low.
+
+70
+00:05:22,980 --> 00:05:23,280
+再说一遍
+Then again,
+
+71
+00:05:24,300 --> 00:05:26,280
+支出将迅速增加。
+spending will increase rapidly.
+
+72
+00:05:26,940 --> 00:05:31,760
+你可以通过增加信贷成本来削减支出。
+You can curtail the spending by increasing the cost of credit.
+
+73
+00:05:33,760 --> 00:05:37,000
+现在，目标因国家而异。
+Now, the aim varies from country to country.
+
+74
+00:05:37,650 --> 00:05:41,010
+有些国家专门只关注通货膨胀，
+Some countries are specifically focused just on inflation,
+
+75
+00:05:41,730 --> 00:05:44,310
+但最终，每个央行都将获得授权。
+but ultimately, each central bank will have a mandate.
+
+76
+00:05:45,000 --> 00:05:51,220
+在某些情况下，由自己或由政府自行或由政府确定，以及由政府和授权确定的任务
+Either set by themselves or by the government and the mandate in
+some cases can
+
+77
+00:05:51,220 --> 00:05:57,580
+也是为了确保稳定增长、降低就业率和再次
+be also to secure stable growth, also to lower employment and
+again
+
+78
+00:05:57,580 --> 00:05:59,880
+以汇率为重点。
+to focus on an exchange rate.
+
+79
+00:06:00,040 --> 00:06:06,160
+因此，不同国家和不同国家，在评估各央行和央行时，这一点很重要。
+so, various country to country, and this is important when
+assessing each different central bank and
+
+80
+00:06:06,160 --> 00:06:08,320
+交易机会在哪里？
+where your trading opportunities are within them.
+
+81
+00:06:08,940 --> 00:06:14,540
+所以，让我们来谈谈工具，以及它们如何实际执行这些政策。
+So, let's move on to the tools and how they actually implement
+these policies.
+
+82
+00:06:15,690 --> 00:06:18,670
+央行的主要工具是利率。
+The main tool for central bank is interest rates.
+
+83
+00:06:19,190 --> 00:06:21,430
+现在，他们有几套不同的利率
+Now, there's a couple of different interest rates they have.
+
+84
+00:06:21,950 --> 00:06:23,710
+他们将有存款率。
+They will have a deposit rate.
+
+85
+00:06:23,990 --> 00:06:26,610
+这就是他们付给
+This is the rate that they pay out to
+
+86
+00:06:27,780 --> 00:06:32,900
+机构，这是在央行持有存款的商业银行。
+Institutions, this being commercial banks that hold deposits with
+the central bank.
+
+87
+00:06:33,480 --> 00:06:37,000
+现在，每家商业银行必须持有最低限度的存款
+Now, every commercial bank has to hold a minimum deposit,
+
+88
+00:06:37,740 --> 00:06:40,640
+但是，如果利息超过最低限额，则支付利息。
+but this interest is then paid on anything above that minimum.
+
+89
+00:06:41,040 --> 00:06:47,410
+商业银行向央行持有的任何多余存款。
+Any excess deposits that a commercial bank holds with the central
+bank.
+
+90
+00:06:48,290 --> 00:06:50,990
+除此之外，还有再融资率。
+Beyond that, there is then a refinancing rate.
+
+91
+00:06:51,390 --> 00:06:54,070
+这是您通常听到的主要利率 。
+This is the main rate that you usually hear of.
+
+92
+00:06:54,590 --> 00:07:00,890
+现在，这种再融资利率是央行要求银行向银行借款的利率。
+Now, this refinancing rate is the rate that the central bank will
+charge banks to borrow money from
+
+93
+00:07:00,890 --> 00:07:02,750
+通过其再融资业务。
+it through its refinancing operations.
+
+94
+00:07:03,790 --> 00:07:06,990
+这些所谓的复选将很快到来。
+These known as reposts will come onto those in a moment.
+
+95
+00:07:07,210 --> 00:07:08,810
+所以别太担心了
+So don't worry too much about that.
+
+96
+00:07:09,150 --> 00:07:15,490
+但基本上，是银行收取的费用，以便向商业银行借钱。
+But essentially, it is the cost that the bank charges to lend
+money out to commercial banks
+
+97
+00:07:15,490 --> 00:07:17,130
+他们想借一点钱
+who want to borrow some money from it.
+
+98
+00:07:17,730 --> 00:07:20,270
+那么，这实际上如何改变什么？
+So, how does this actually change anything?
+
+99
+00:07:21,780 --> 00:07:26,480
+然后将回扣率从商业银行转嫁给消费者。
+The refi rate is then passed on from the commercial banks to the
+consumers.
+
+100
+00:07:27,120 --> 00:07:31,740
+所以，如果央行提高回扣率，再融资率，
+So, if the central bank increases the refi rate, the refinancing
+rate,
+
+101
+00:07:32,180 --> 00:07:37,920
+然后商业银行向银行借款就变得更贵，因此
+then it becomes more expensive for the commercial banks to borrow
+money from the bank and therefore
+
+102
+00:07:37,920 --> 00:07:39,780
+他们需要支付这笔费用。
+they need to pass this cost on.
+
+103
+00:07:40,040 --> 00:07:46,730
+如果煤炭的成本进入生产过程与在任何其它生意上一样
+The same as you would in any other business if your cost of coal
+that goes into your Production
+
+104
+00:07:46,730 --> 00:07:49,750
+上升，然后你增加最终产品的价值。
+goes up, then you increase the value of the end product.
+
+105
+00:07:50,270 --> 00:07:55,110
+这就是再融资利率如何运作。
+So that's how refinancing rate works.
+
+106
+00:07:55,610 --> 00:08:01,320
+同样，如果它们减少，那么商业银行就不需要对
+Likewise, if they reduce it, then the commercial banks don't need
+to charge as much interest on
+
+107
+00:08:01,320 --> 00:08:05,340
+因此，贷款可以发放更多的贷款，或者已经接受贷款。
+loans and therefore can give out more loans or they will be taken
+up them already.
+
+108
+00:08:06,420 --> 00:08:08,160
+接下来是存款率
+Next up, deposit rate.
+
+109
+00:08:08,460 --> 00:08:10,020
+这工作方式有点不同。
+This works in a slightly different way.
+
+110
+00:08:10,820 --> 00:08:17,160
+如果央行降低存款利率，其有效作用就是让它变得一文不值
+If the central bank drops the deposit rate, what it does
+effectively is makes it worthless
+
+111
+00:08:17,160 --> 00:08:19,580
+在央行持有存款。
+to hold deposits at the central bank.
+
+112
+00:08:19,920 --> 00:08:25,880
+因此，任何商业银行仅仅在央行存现金并取取一小笔
+So any commercial banks that are just storing cash at the central
+bank and taking a small amount of
+
+113
+00:08:25,880 --> 00:08:26,640
+对它的兴趣。
+interest on it.
+
+114
+00:08:27,400 --> 00:08:32,600
+然后他们就会觉得他们需要更明智地使用这笔钱，他们会再次借出这笔钱，
+Will then feel that they need to use that money more wisely, and
+they'll start lending it again,
+
+115
+00:08:32,740 --> 00:08:34,240
+因此，这再次增加了贷款。
+so this again increases lending.
+
+116
+00:08:35,120 --> 00:08:40,860
+现在欧洲央行，欧洲央行的欧洲央行他们实际上有存款率
+Now in the case of the ECB, the European Central Bank, they've
+actually got their deposit rate at
+
+117
+00:08:40,860 --> 00:08:44,920
+40个负基点，即银行
+negative 40 basis points, which means banks
+
+118
+00:08:45,670 --> 00:08:48,170
+实际收取的存款由欧洲央行持有。
+are actually charged to hold deposits with the ECB.
+
+119
+00:08:50,040 --> 00:08:55,640
+理论上说，他们应该更愿意借出这笔钱，因为任何利息都比较好
+Theoretically, they should be more willing to lend that money out
+because any interest is better
+
+120
+00:08:55,640 --> 00:08:58,040
+而不是用钱来存钱
+than actually paying to hold your money out of bank.
+
+121
+00:09:01,300 --> 00:09:07,600
+正如我刚才在本摘要中所提到的，真的，信用成本确实调整了
+as I've just mentioned in this summary, really, cost of credit
+does adjust the propensity to
+
+122
+00:09:07,600 --> 00:09:11,250
+借钱，这样才有花钱的倾向。
+borrow and thus the propensity to spend.
+
+123
+00:09:11,950 --> 00:09:16,530
+因此，控制信贷成本确实直接影响到通货膨胀。
+So control in the cost of credit does directly affect inflation.
+
+124
+00:09:17,090 --> 00:09:20,150
+这就是货币政策作为一种工具背后的想法。
+So that's the idea behind monetary policy as a tool.
+
+125
+00:09:23,940 --> 00:09:27,640
+在利率之后，央行还将考虑调整货币供应。
+After interest rates, the central bank will also look at
+adjusting the money supply.
+
+126
+00:09:28,580 --> 00:09:34,260
+这是一个持续的过程是通过开放市场或再融资来完成的
+This is an ongoing process and it's done through open market
+operations or refinancing operations,
+
+127
+00:09:34,260 --> 00:09:35,120
+因为他们是已知的。
+as they're known.
+
+128
+00:09:35,920 --> 00:09:39,960
+现在，这个想法是调整经济中供应的金额。
+Now, the idea of this is to tweak the amount of money in supply
+in the economy.
+
+129
+00:09:40,380 --> 00:09:43,000
+这不是一种批发，长期 - 长期的事情，
+It's not sort of a wholesale, longer -term thing,
+
+130
+00:09:43,680 --> 00:09:47,760
+只是短期的事，而且，正如我们早些时候谈到的，
+just a short -term thing. And also, as we spoke about earlier,
+
+131
+00:09:48,650 --> 00:09:50,990
+改变贷款收费数额。
+changing the amount of money charged on loans.
+
+132
+00:09:52,070 --> 00:09:56,990
+或改变货币数额可能会影响短期利率。
+Or changing the amount of money around can affect shorter term
+interest rates.
+
+133
+00:09:57,190 --> 00:09:59,710
+所以这也是维持利率的想法。
+So that's the idea as well to maintain an interest rate.
+
+134
+00:10:00,320 --> 00:10:03,520
+接近他们想要的水平，即:
+close to a certain level that they want, i.e.
+
+135
+00:10:03,580 --> 00:10:04,760
+重新筹资率。
+the refinancing rate.
+
+136
+00:10:05,680 --> 00:10:07,740
+首先，你有一个回购。
+First up, you have a repo.
+
+137
+00:10:08,120 --> 00:10:09,420
+这是再融资行动
+This is a refinancing operation.
+
+138
+00:10:10,300 --> 00:10:14,800
+央行会从商业银行买债券
+What happens here? The central bank will buy bonds from
+commercial banks,
+
+139
+00:10:15,880 --> 00:10:19,720
+以便他们获得更多的钱财和创造更多贷款的能力，
+thereby giving them more money and the ability to create more
+loans,
+
+140
+00:10:20,100 --> 00:10:22,540
+在经济中创造更多的现金供应。
+creating more supply of cash in the economy.
+
+141
+00:10:23,110 --> 00:10:28,970
+反效果是反向回购然后他们再把政府债券卖回来
+The opposite effect is a reverse repo whereby they will then sell
+the government bonds back,
+
+142
+00:10:29,310 --> 00:10:34,450
+从商业银行中取出钱财，从而减少他们的储备，
+taking money away from the commercial banks, so reducing their
+reserves,
+
+143
+00:10:34,890 --> 00:10:40,350
+降低贷款能力，从而减少经济中现金供应量。
+reducing their ability to lend and so reducing the amount of
+supply of cash in the economy.
+
+144
+00:10:43,270 --> 00:10:44,710
+你有备用金要求
+You've got a reserve requirement.
+
+145
+00:10:45,370 --> 00:10:51,750
+这并不经常改变，但它的作用是它坚持说:
+This isn't often changed, but what it serves to do is it
+maintains that
+
+146
+00:10:51,750 --> 00:10:55,330
+银行必须在央行持有一定数额的资金。
+banks have to hold a certain amount of money at the central bank.
+
+147
+00:10:55,910 --> 00:10:58,630
+其原因是分数储备银行系统。
+Reason for this is the fractional reserve banking system.
+
+148
+00:11:01,670 --> 00:11:05,090
+商业银行必须在央行持有一定数额的资金。
+Commercial banks have to hold a certain amount of money at the
+central bank.
+
+149
+00:11:05,670 --> 00:11:10,890
+这一数额是根据该商业银行所收存款额的百分比。
+This amount is a percentage based on the amount of deposits that
+the commercial bank has taken on.
+
+150
+00:11:11,510 --> 00:11:15,110
+这就是你我所有存钱的存款
+So this is all the deposits from you and I who hold money at
+bank.
+
+151
+00:11:16,050 --> 00:11:19,730
+所以他们必须把其中的一定比例保留在央行
+So they have to keep a percentage of that at the central bank.
+
+152
+00:11:20,350 --> 00:11:25,430
+之后，他们可以借出其余的贷款，并以此创造越来越多的贷款。
+After that, they can lend the rest out and create more and more
+loans with it.
+
+153
+00:11:25,810 --> 00:11:31,750
+因此，如果银行增加储备金要求，它们就少了贷款金额，
+So therefore, if a bank increases the reserve requirement, they
+have less of that money to lend out,
+
+154
+00:11:32,030 --> 00:11:34,840
+并减少所减少
+and so reducing the
+
+155
+00:11:35,560 --> 00:11:40,400
+贷款金额减少货币供应减少银行也减少因为他们的贷款减少
+amount that they lend, reducing money supply, but also the bank,
+because their lending less,
+
+156
+00:11:40,660 --> 00:11:42,380
+将为此要求更高的利率。
+will ask for a higher interest rate for it.
+
+157
+00:11:43,000 --> 00:11:43,260
+现在
+Now,
+
+158
+00:11:44,070 --> 00:11:48,650
+我有一个小桌子在这里关于分数储备银行系统如何运作。
+I've got a little table here of how the fractional reserve
+banking system works.
+
+159
+00:11:50,560 --> 00:11:54,740
+你给银行投了100英镑说储备率是10%
+You put 100 quid in a bank, say the reserve ratio is 10%,
+
+160
+00:11:54,740 --> 00:11:57,640
+然后银行可以借90。
+the bank can then lend 90 of that.
+
+161
+00:11:58,070 --> 00:12:01,660
+他们把90元借给别人然后和别人一起花的人
+They lend the 90 to someone else who then spends it with someone
+else.
+
+162
+00:12:02,060 --> 00:12:04,200
+那个人把它放回银行了
+That person puts it back in the bank.
+
+163
+00:12:04,880 --> 00:12:08,360
+银行然后可以借出这90个贷款中的81个。
+The bank can then lend 81 of that 90.
+
+164
+00:12:08,920 --> 00:12:11,680
+他们只保留9磅
+They just keep the 9 pounds.
+
+165
+00:12:13,260 --> 00:12:14,720
+保留9磅的储备
+Keep the 9 pounds as reserved.
+
+166
+00:12:18,210 --> 00:12:21,690
+然后谁拿到钱把钱放进银行
+And then whoever gets the money puts it in the bank.
+
+167
+00:12:22,030 --> 00:12:24,730
+并且它继续围绕周围和周围。
+And this continues around and around and around.
+
+168
+00:12:25,010 --> 00:12:31,810
+这就是如何提高信用水平而不增加经济中已知的金钱
+And this is how credit can actually get boosted without actually
+any more money in the economy known
+
+169
+00:12:31,810 --> 00:12:32,970
+作为信贷的创造。
+as credit creation.
+
+170
+00:12:33,810 --> 00:12:40,550
+这就是央行试图通过转移储备金需求来调整的。
+So that's what the Central Bank is seeking to adjust by moving
+the reserve requirements around.
+
+171
+00:12:44,050 --> 00:12:47,730
+自2008年以来，非常措施变得更加普遍。
+Extraordinary measures. These have become a lot more common since
+2008.
+
+172
+00:12:48,260 --> 00:12:54,580
+采用不同措施刺激经济而不是仅仅刺激经济的理念
+The idea being to use different measures to stimulate the economy
+rather than just the
+
+173
+00:12:54,580 --> 00:13:01,010
+降低利率作为刺激措施的更基本措施。
+more rudimentary measures of reducing interest rates as a
+stimulus option.
+
+174
+00:13:01,670 --> 00:13:03,150
+这些都包括什么？
+So what did these include?
+
+175
+00:13:04,000 --> 00:13:06,540
+一开始是量化宽松 这一切都是从美联储开始的
+First up was QE. This all started with the Fed.
+
+176
+00:13:06,980 --> 00:13:11,400
+类似在萧条和本·伯南克
+It's similar to something that had been done in the Depression,
+and Ben Bernanke,
+
+177
+00:13:11,700 --> 00:13:15,720
+当时的美联储首脑是大萧条时代的学者
+the head of the Fed at the time, was a big scholar of the
+Depression era.
+
+178
+00:13:16,480 --> 00:13:22,970
+所以这个想法是央行基本上会打印更多的钱，
+And so the idea was that the Central Bank would basically print
+more money and
+
+179
+00:13:22,970 --> 00:13:27,890
+在二级市场或直接从政府购买政府债券。
+buy government bonds in either the secondary market or directly
+from the government.
+
+180
+00:13:28,490 --> 00:13:30,330
+这样做的作用是
+What this serves to do is
+
+181
+00:13:31,340 --> 00:13:34,500
+- 政府债券的驱动价格，从而降低产量；
+Drive -up prices of government bonds thereby reducing yields,
+
+182
+00:13:35,300 --> 00:13:40,540
+因此，这对一般借贷成本产生了冲击效应。
+and so this has a knock -on effect to borrowing costs in general.
+
+183
+00:13:41,260 --> 00:13:44,240
+然后将用多少新债券来定价？
+How much new bonds will then be priced at?
+
+184
+00:13:44,420 --> 00:13:48,580
+它们的价格会更接近目前的产量而不是
+They'll be priced closer to the current yields as opposed to the
+
+185
+00:13:49,260 --> 00:13:56,200
+增加银行的存款金额，因为
+older ones. It increases the amount of money that banks then have
+as well because
+
+186
+00:13:56,200 --> 00:14:00,000
+他们可以卖债券，所以他们有更多的钱提高他们的能力
+they can sell their bonds, so they've got more money increasing
+their ability
+
+187
+00:14:03,440 --> 00:14:10,160
+目的主要是维持通货膨胀以免我们陷入通缩
+The aim is essentially to maintain inflation up so we don't get
+into a deflationary
+
+188
+00:14:10,160 --> 00:14:14,380
+价格不断下跌工资下降价格继续下跌
+spiral where prices drop, wages drop, prices continue to drop,
+
+189
+00:14:14,520 --> 00:14:17,280
+因为工资下降等等。
+because wages have dropped and so on and so on.
+
+190
+00:14:17,660 --> 00:14:20,500
+这就是量化宽松的初衷
+So that's the idea of QE to start with.
+
+191
+00:14:20,740 --> 00:14:23,080
+QE, 也称量化宽松。
+QE, otherwise known as quantitative easing.
+
+192
+00:14:23,940 --> 00:14:26,820
+现在，这又进入了量化宽松的扩展。
+Now this then progressed into QE expansion.
+
+193
+00:14:27,940 --> 00:14:30,080
+不同国家以不同的方式采取了不同的做法。
+Different countries took it in different ways.
+
+194
+00:14:31,560 --> 00:14:33,480
+我们还有公司债券
+We've had corporate bonds included.
+
+195
+00:14:34,420 --> 00:14:36,860
+最初，这只是政府债券，被视为最安全。
+Initially, it was just government bonds, which is seen as the
+most safe.
+
+196
+00:14:37,440 --> 00:14:43,780
+但后来我们有了购买公司债券的想法目的是降低借贷成本
+But then we've had the idea of buying corporate bonds with the
+aim to reduce borrowing costs
+
+197
+00:14:43,780 --> 00:14:49,480
+直接用于公司而不是用于政府债券的资金，最终用于政府债券
+for companies directly rather than the money that is being spent
+on the government bonds ending up
+
+198
+00:14:49,480 --> 00:14:52,280
+和银行坐在一起却无处可去
+just sitting with banks and not actually going anywhere.
+
+199
+00:14:54,110 --> 00:14:58,710
+目的是试图降低公司债券的收益率
+The idea is to try and drive down corporate bonds yields,
+
+200
+00:14:59,150 --> 00:15:05,250
+从而增加了公司花钱的倾向，从而雇用了越来越多的人。
+thereby increasing the propensity of companies to spend and
+therefore employ more and more people.
+
+201
+00:15:06,950 --> 00:15:12,110
+除此之外，你还有日本银行，银行进一步扩展购买其他资产。
+Beyond that, you've also had the Bank of Japan, who's extended
+further into buying other assets.
+
+202
+00:15:12,430 --> 00:15:14,690
+他们现在实际上也买了ETF
+They actually now buy ETFs as well.
+
+203
+00:15:14,910 --> 00:15:17,950
+因此，这基本上是直接购买股票。
+So that is essentially directly buying stocks.
+
+204
+00:15:18,750 --> 00:15:21,110
+这就是扩张。
+So that's been the expansion.
+
+205
+00:15:21,430 --> 00:15:23,210
+它因国而异。
+It has varied from country to country.
+
+206
+00:15:23,810 --> 00:15:25,890
+它的时间也各不相同。
+It has varied in time as well.
+
+207
+00:15:26,710 --> 00:15:30,650
+日本银行再次成为最极端
+Bank of Japan once again, have been something of a pioneer of the
+most extreme
+
+208
+00:15:32,680 --> 00:15:39,000
+最极端的非常措施已经进入无限期量化宽松状态。
+The most extreme of the extraordinary measures and they have gone
+into a situation of indefinite QE.
+
+209
+00:15:39,440 --> 00:15:45,300
+所以目前他们将要购买的债券数量将无法停止
+So there will be no at the moment stopping of the amount of bonds
+that they're going to be buying.
+
+210
+00:15:46,980 --> 00:15:48,700
+量化宽松之外，你有行动扭动。
+Beyond QE, you had Operation Twist.
+
+211
+00:15:49,500 --> 00:15:55,780
+这样做的想法对住房市场和长期借款的影响更大，因为
+The idea of this is more to affect the housing market and longer
+term borrowing because
+
+212
+00:15:55,780 --> 00:15:59,740
+例如，抵押贷款时间更长
+mortgages, for example, are a much longer
+
+213
+00:16:01,530 --> 00:16:02,930
+下
+The
+
+214
+00:16:15,340 --> 00:16:21,640
+一年，三年债券将你花在那里的钱转换成十年债券然后
+One year, three -year bonds shift the money you're spending there
+into the 10 -year bonds and later,
+
+215
+00:16:22,120 --> 00:16:26,260
+从而在更长的末尾降低利率，
+thereby dropping interest rates in the longer end,
+
+216
+00:16:26,880 --> 00:16:31,280
+这就是抵押贷款是什么价格的东西。所以这是“Twist行动”概念的一部分。
+which is what mortgage is a price stuff. So that was part of the
+idea of Operation Twist.
+
+217
+00:16:33,160 --> 00:16:37,080
+那时你得到了，这是欧洲央行的主动行动，一个立特罗尼亚。
+You've then got, and this is an ECB initiative, an LTRO.
+
+218
+00:16:38,120 --> 00:16:42,940
+这是一个长期融资业务，或长期再融资业务，
+This is a long -term financing operation, or long -term
+refinancing operation,
+
+219
+00:16:42,940 --> 00:16:43,720
+我该说
+I should say.
+
+220
+00:16:44,520 --> 00:16:48,900
+类似于回购，但做较长的时间以较低的费率，
+Similar to a repo, but it's done for a longer period of time at a
+lower rate,
+
+221
+00:16:49,240 --> 00:16:49,960
+a 包括 a
+so a
+
+222
+00:16:50,770 --> 00:16:57,230
+银行可以向欧洲央行出售高等级抵押品，以筹集资金
+bank can sell their high -grade collateral to the ECB for funding
+
+223
+00:16:57,230 --> 00:16:58,950
+时间长得多。
+for a much longer period of time.
+
+224
+00:16:59,310 --> 00:17:05,650
+这是消毒，我是说消毒协议就像再购一样...
+This is sterilised. What I mean by sterilised is the agreement
+like a repo is the...
+
+225
+00:17:06,180 --> 00:17:10,760
+将来的某个时候债券会回转钱会回转
+At some point in the future, the bonds will switch back, the
+money will switch back,
+
+226
+00:17:10,900 --> 00:17:15,100
+所以在量化宽松的情况下它不是无限期购买债券
+so it's not an indefinite buying of the bonds in the case of QE.
+
+227
+00:17:15,600 --> 00:17:17,560
+所以这是最初的
+So this was the initial
+
+228
+00:17:18,470 --> 00:17:22,590
+欧洲央行LCRO背后的想法
+idea behind the ECB's LCRO,
+
+229
+00:17:23,040 --> 00:17:26,260
+而不是直接进入量化宽松。
+as opposed to going straight in with QE.
+
+230
+00:17:27,630 --> 00:17:29,690
+最后，还有直升机的钱。
+And finally, there is helicopter money.
+
+231
+00:17:29,950 --> 00:17:32,290
+现在，这是人们谈论的问题。
+Now, this is something that has been talked about.
+
+232
+00:17:32,510 --> 00:17:36,930
+在金融市场上你会发现如果真的有人开始谈论
+What you will find in financial markets is if something does
+start getting talked about,
+
+233
+00:17:37,050 --> 00:17:41,270
+最终可能会发生某种形式的情况。
+eventually some form of it may well end up happening.
+
+234
+00:17:42,230 --> 00:17:47,250
+欧洲央行说量化宽松绝对不能参加讨论，
+This happened with the ECB saying that QE is absolutely off the
+table.
+
+235
+00:17:47,430 --> 00:17:51,840
+在欧洲宪法中，这是不可能的
+It's not something that's possible to do inside the European
+Constitution.
+
+236
+00:17:52,890 --> 00:17:55,450
+没发生最后我们拿到了量化宽松
+Didn't happen. Eventually we did get QE.
+
+237
+00:17:57,290 --> 00:18:00,130
+今后可能要把直升机的钱放在眼里
+Keep your eyes out of helicopter money potentially in the future.
+
+238
+00:18:00,640 --> 00:18:06,210
+这很可能以永久零息债券的形式出现。
+This will likely come in the form of a perpetual zero coupon
+bond.
+
+239
+00:18:06,750 --> 00:18:11,860
+也就是说债券支付零利息
+Now what this means is it's a bond that pays zero interest.
+
+240
+00:18:13,540 --> 00:18:16,820
+没有产量，也没有到期日。
+Has no yield and also has no maturity date.
+
+241
+00:18:17,360 --> 00:18:23,020
+因此，今后没有时间如果你买下这笔保证金，你会得到你的钱回来。
+So there is no time in the future that if you buy this bond, you
+will get your money back.
+
+242
+00:18:23,580 --> 00:18:27,500
+因此，基本上，你得到一个无期限贷款 0%。
+So essentially you are given an indefinite loan for 0%.
+
+243
+00:18:27,500 --> 00:18:33,560
+所以基本上，你把钱交给了更多的人，而这个术语来自哪里
+So you are basically handing money over as opposed to the more
+and where the term comes from
+
+244
+00:18:33,560 --> 00:18:37,820
+直升机钱给公众投钱的想法
+helicopter money, idea of literally dropping money to the public.
+
+245
+00:18:37,820 --> 00:18:42,600
+所以，每个人突然都用一定数额的钱来贷记他们的银行账户。
+So everyone suddenly gets their bank account credited with a
+certain amount of money.
+
+246
+00:18:43,110 --> 00:18:43,530
+那么
+So,
+
+247
+00:18:44,190 --> 00:18:49,570
+可能有点离这有点远，但某种直升机资金最终会变成
+this probably is some way off, but some form of helicopter money
+could eventually become a
+
+248
+00:18:49,570 --> 00:18:51,310
+随着时间的流逝时间的流传
+possibility as time goes on.
+
+249
+00:18:52,470 --> 00:18:53,990
+所以，在未来要小心。
+So, do watch out for that in future.
+
+250
+00:18:56,840 --> 00:19:01,120
+对了，我给你一个简短的概况介绍记录了央行的概况
+Right, I'm just going to give you a brief sort of fact sheet run
+through of the major central banks
+
+251
+00:19:01,120 --> 00:19:05,450
+我们要谈的是... ...这样你就能知道... ...你需要注意的主要事情
+that we're going to be talking about so you know main things that
+you need to be looking out for,
+
+252
+00:19:05,590 --> 00:19:06,390
+听出来。
+listening out for.
+
+253
+00:19:07,110 --> 00:19:08,050
+那么，美联储
+So, Federal Reserve.
+
+254
+00:19:09,090 --> 00:19:11,670
+这是美国央行
+This is the US's central bank.
+
+255
+00:19:12,190 --> 00:19:15,090
+由12家地区储备银行组成
+It's made up of 12 regional reserve banks,
+
+256
+00:19:15,810 --> 00:19:19,430
+但决定者主要是联邦公开市场委员会。
+but essentially the deciding members are the FOMC.
+
+257
+00:19:19,650 --> 00:19:21,570
+这是联邦公开市场委员会
+This is the Federal Open Market Committee.
+
+258
+00:19:22,560 --> 00:19:26,660
+它由董事会组成，是七名成员其中一人是主席
+It's made up of the board, which is seven members, one of which
+is the chair,
+
+259
+00:19:27,300 --> 00:19:32,100
+与纽约联邦储备银行行长一起，他们是他们的常任成员。
+along with the head of the New York Federal Reserve Bank, their
+permanent member.
+
+260
+00:19:32,680 --> 00:19:34,020
+所以八名成员都在那里了
+So you've got the eight members there.
+
+261
+00:19:34,700 --> 00:19:36,660
+其他四个来自
+The other four come from
+
+262
+00:19:37,540 --> 00:19:43,880
+其余11个储备银行中的4个，也就是那些创造全
+Four of the remaining 11 reserve banks, so heads of those banks
+that create the full
+
+263
+00:19:43,880 --> 00:19:48,080
+其它负责人还在附近。
+committee that makes decisions. The other heads are still around.
+
+264
+00:19:48,740 --> 00:19:53,640
+他们正在讨论但最终他们不会决定最终结果
+They're in on discussions, but ultimately they don't decide the
+final result.
+
+265
+00:19:55,470 --> 00:19:57,330
+继续，他们决定什么？
+Moving on, what do they decide on?
+
+266
+00:19:58,080 --> 00:20:04,640
+他们决定贴贴贴贴现率。
+They decide on the discount rate. is the amount charged for
+emergency lending to banks if
+
+267
+00:20:04,640 --> 00:20:08,680
+它们在流动性方面处于一种略微粘滞的状况。
+they come under a slightly sticky situation in terms of
+liquidity.
+
+268
+00:20:09,700 --> 00:20:14,290
+紧急贷款的利率
+That's the interest rate they pay on emergency lending,
+
+269
+00:20:14,810 --> 00:20:15,930
+短期贷款。
+very short -term lending.
+
+270
+00:20:16,630 --> 00:20:18,890
+通常不使用，但这是他们...
+Not often used but is something that they...
+
+271
+00:20:19,560 --> 00:20:22,540
+下一件大事就是联邦资金利率
+We'll set the next big thing is the Fed funds rate.
+
+272
+00:20:22,860 --> 00:20:27,140
+这是需要倾听的。这是改变市场焦点的
+This is the one to be listening out for. This is the one that
+changes that the markets is focused
+
+273
+00:20:27,140 --> 00:20:32,700
+美联储给出了一个范围，通常是25个基点范围。
+on. The Fed gives it as a range, usually a 25 basis point range.
+
+274
+00:20:34,550 --> 00:20:38,930
+开放市场运作的目的，休息，反向休息，
+And the aim of the open market operations, the repose, reverse
+repose,
+
+275
+00:20:39,230 --> 00:20:40,010
+是至
+is to
+
+276
+00:20:43,280 --> 00:20:45,400
+将利率保持在这一幅度内。
+Maintain the interest rate within that range.
+
+277
+00:20:46,040 --> 00:20:49,960
+此外，幅度的顶部是IOER。
+Also, the top of the range is the IOER.
+
+278
+00:20:50,400 --> 00:20:53,680
+这是美联储持有的多余准备金所支付的利息。
+This is the interest paid on excess reserves held at the Fed.
+
+279
+00:20:54,140 --> 00:20:58,500
+基本上就是存款率所以你在美联储持有的多余储备
+It's basically a deposit rate. So any excess reserves you hold at
+the Fed,
+
+280
+00:20:58,940 --> 00:21:01,100
+他们会付你利息的
+they will pay you an interest rate on that.
+
+281
+00:21:01,260 --> 00:21:05,480
+这就是美联储资金利率幅度的顶端。
+So that is the top end of the range for the Fed funds rate.
+
+282
+00:21:08,720 --> 00:21:09,520
+接下来，会议。
+Next up, meetings.
+
+283
+00:21:11,270 --> 00:21:12,930
+他们每年举行八次会议，
+What they have is eight meetings a year,
+
+284
+00:21:14,200 --> 00:21:15,380
+大约六周的间隔。
+roughly six weeks apart.
+
+285
+00:21:17,000 --> 00:21:21,660
+每一场这样的会议都会得到珍妮特·耶琳的新闻发布会
+Every other one of these meetings you get a press conference from
+Janet Yellen who is the current
+
+286
+00:21:21,660 --> 00:21:22,060
+椅子椅子轮椅
+chair.
+
+287
+00:21:22,750 --> 00:21:26,770
+你还可以得到员工经济预测，SEPs。
+You also get staff economic projections, SEPs.
+
+288
+00:21:27,730 --> 00:21:33,230
+这些是未来三年的年终预测数和通货膨胀预测数。
+These are projections for year -end for the next three years and
+projections on inflation,
+
+289
+00:21:33,990 --> 00:21:35,510
+失业和国内生产总值。
+unemployment and GDP.
+
+290
+00:21:37,190 --> 00:21:39,590
+所以你每年都能从美联储那里逃出来
+So that's what you get out of the Fed every year.
+
+291
+00:21:39,590 --> 00:21:40,660
+其它会议。
+Other, meeting.
+
+292
+00:21:41,360 --> 00:21:45,240
+通常他们就是那些如果有决定做决定的时候，也就是当你得到
+And they're usually the ones when if there is going to be a
+decision made, that's when you'll get
+
+293
+00:21:45,240 --> 00:21:49,200
+下一步，三个星期后，你就会拿到时间
+the decision. Next up, you do get the minutes three weeks later.
+
+294
+00:21:49,460 --> 00:21:53,420
+这些市场对市场的影响往往不如对市场的影响大，但可以。
+These tend not to be as influential on the markets but can.
+
+295
+00:21:54,160 --> 00:21:57,340
+所以，如果还不够的话，就再加一点清晰点。
+So just add a little bit of clarity if there hasn't not been
+enough.
+
+296
+00:21:58,910 --> 00:22:01,030
+最后，美联储确实有双重任务。
+Finally, the Fed does have a dual mandate.
+
+297
+00:22:01,430 --> 00:22:03,550
+首先，它的任务是实现最大就业。
+First, it has a mandate of maximum employment.
+
+298
+00:22:04,730 --> 00:22:09,870
+这并不意味着每个人都在工作，而是一个最高就业水平，这是针对的。
+This doesn't mean everyone in the job, but a maximum level of
+employment that is aimed for.
+
+299
+00:22:10,690 --> 00:22:15,290
+正如我们之前提到的，有些事情比如摩擦性的工作，你无法做任何事情，
+As we mentioned before, there is things like frictional
+employment that you can't do anything about,
+
+300
+00:22:15,570 --> 00:22:20,570
+摩擦失业，我应该说。因此，它有最高就业水平的目标，
+frictional unemployment, I should say. So it has a maximum level
+of employment to aim for,
+
+301
+00:22:20,930 --> 00:22:24,510
+以及维持稳定价格的任务。
+and also a mandate to maintain stable prices.
+
+302
+00:22:25,110 --> 00:22:31,570
+2012年澄清了这些问题，稳定价格，即大约2%的通货膨胀率。
+These were clarified in 2012, stable prices, meaning somewhere
+around about 2 % inflation.
+
+303
+00:22:34,250 --> 00:22:35,450
+接下来是欧洲央行
+Next up, we've got the ECB.
+
+304
+00:22:36,510 --> 00:22:41,610
+他们的决定由理事会作出决定，理事会由6个常任理事国和15个常任理事国组成。
+Their decision is made by the governing council, which consists
+of six permanent members and then 15
+
+305
+00:22:41,610 --> 00:22:45,870
+来自欧洲各地的19个央行行长。
+of 19 of the heads of central banks from around Europe.
+
+306
+00:22:46,250 --> 00:22:52,050
+他们是在轮轮制制度上所以重要的是知道谁在实际投票
+They're on a rotational system, so the importance there is
+knowing who is actually voting this
+
+307
+00:22:52,050 --> 00:22:55,570
+我说投票时，你从没见过投票
+month. When I say voting, you don't actually ever see the vote.
+
+308
+00:22:57,220 --> 00:22:58,780
+决定以协商一致方式作出，
+The decisions are made by consensus,
+
+309
+00:22:59,520 --> 00:23:03,180
+所以，你将被告知是否一致决定或不是一般。
+so you will just be told whether the decision was unanimous or
+not generally.
+
+310
+00:23:04,220 --> 00:23:09,310
+最终决定了再融资利率。
+They end up deciding on the refinancing rate.
+
+311
+00:23:09,570 --> 00:23:13,350
+这是他们用来回购业务的费率
+This is the rate that they use on their repo operations,
+
+312
+00:23:14,650 --> 00:23:19,990
+因此他们用来影响银行收取多少利息的利率
+and so the rate they use to influence how much interest the banks
+will then be charging to their
+
+313
+00:23:19,990 --> 00:23:20,250
+客户。
+customers.
+
+314
+00:23:21,670 --> 00:23:24,090
+接下来是存款率，这是金额
+Next up, the deposit rate. This is the amount
+
+315
+00:23:25,350 --> 00:23:28,230
+付给在欧洲央行存款的银行
+Payed out to banks holding deposits at the ECB.
+
+316
+00:23:28,830 --> 00:23:33,990
+目前，这是在消极的地盘上，因此试图鼓励银行取出钱来，
+Currently, that is in negative territory, so trying to encourage
+the banks to take money out and
+
+317
+00:23:33,990 --> 00:23:35,490
+将它借给更广泛的经济。
+lend it to the wider economy.
+
+318
+00:23:36,760 --> 00:23:38,980
+最后，你得到了边际贷款机制
+And finally, you've got the marginal lending facility.
+
+319
+00:23:39,480 --> 00:23:46,420
+这跟美联储的折扣贷款机制很像在那里他们会借短
+This is much like the Fed's discount facility, where they will
+lend short
+
+320
+00:23:46,420 --> 00:23:49,480
+- 以边际贷款利率提供长期紧急资金。
+-term emergency funding at the marginal lending rate.
+
+321
+00:23:50,470 --> 00:23:52,210
+他们也有非标准措施
+They've also got nonstandard measures.
+
+322
+00:23:52,470 --> 00:23:57,970
+这些形式是资产购买方案，由PSPP组成，
+These are in the form of the asset purchase program, which
+consists of the PSPP,
+
+323
+00:23:58,190 --> 00:24:02,580
+公共部门购买方案以及中央采购方案，
+the public sector purchase program, and the CSPP,
+
+324
+00:24:02,900 --> 00:24:09,340
+公司部门采购方案。
+the corporate sector purchase program. The other two main
+programs and in the
+
+325
+00:24:09,340 --> 00:24:15,260
+通知通知的分摊率，如已调整，它们还将宣布如何调整。
+announcement of rates, they will also announce how they have
+adjusted those if they have at all and
+
+326
+00:24:15,260 --> 00:24:17,160
+其期限为多久。
+the duration that they will be lasting for.
+
+327
+00:24:17,560 --> 00:24:23,840
+你还有TLTRO目标长期再融资行动
+You've also got a TLTRO targeted long term refinancing operation.
+
+328
+00:24:24,560 --> 00:24:26,580
+正如我提到，
+As I mentioned, this in the
+
+329
+00:24:27,370 --> 00:24:33,890
+非常措施是延长这一期限的延伸，因此是长期贷款，以较低的固定
+Extraordinary measures is an extension of that and so it is
+longer term lending at a lower fixed
+
+330
+00:24:33,890 --> 00:24:34,210
+比率。
+rate.
+
+331
+00:24:35,570 --> 00:24:38,210
+还有会议和决定你得到。
+And there are meetings and decisions you get.
+
+332
+00:24:39,010 --> 00:24:41,510
+一年八次会议，再次间隔六个月。
+Eight meetings a year, six months apart again.
+
+333
+00:24:42,330 --> 00:24:48,270
+欧洲央行的会议记录一般限制在4周之后。
+Minutes are released four weeks later. The ECB minutes are
+generally very limited in the amount of
+
+334
+00:24:48,270 --> 00:24:49,450
+它们对市场有影响。
+influence they have on the markets.
+
+335
+00:24:50,130 --> 00:24:54,230
+那样的话，他们就不会提供很多你还没有在新闻发布会上学到的东西了
+Then they don't offer a great deal that you won't have already
+learned in the press conference.
+
+336
+00:24:55,150 --> 00:25:00,500
+现在，你得到的是 1245年的利率宣布
+Now, what you get is you get a 1245 announcement of rates,
+
+337
+00:25:01,910 --> 00:25:06,510
+汇率是如何变化的或当前汇率会是什么样的，然后你得到一个媒体
+how the rates have changed or what the current rate is going to
+be, and you then get a press
+
+338
+00:25:06,510 --> 00:25:12,140
+与Q&A的会议。 董事会负责人为1:30。
+conference with a Q &A. With the head of the governing council at
+1.30.
+
+339
+00:25:12,760 --> 00:25:15,160
+这就是你得到其余信息的地方
+This is where you get the rest of the information.
+
+340
+00:25:15,640 --> 00:25:19,860
+最近我们也在12点45分看到消息。
+Recently we have been seeing information come out at 12.45 as
+well.
+
+341
+00:25:20,520 --> 00:25:23,120
+所以你有时会在那里得到一堆信息
+So you do sometimes get a dump of information there.
+
+342
+00:25:23,660 --> 00:25:26,640
+但那就是欧洲央行，她需要注意的事情。
+But that's the ECB, the thing she needs to be looking out for.
+
+343
+00:25:29,130 --> 00:25:30,090
+最后是英格兰银行
+Finally, Bank of England.
+
+344
+00:25:30,790 --> 00:25:34,670
+他们只有九个成员在MPC,货币政策委员会，
+They have got just nine members on the MPC, the Monetary Policy
+Committee,
+
+345
+00:25:35,110 --> 00:25:41,530
+由银行的5名成员和4名成员组成。
+they take the decisions on rates. This is made up of five members
+from the bank and then four
+
+346
+00:25:41,530 --> 00:25:45,230
+总理任命，政府任命。
+appointees from the Chancellor, so government appointees.
+
+347
+00:25:45,950 --> 00:25:49,910
+他们每个人都有平等的投票权多数人的规则...
+They each have an equal vote and the majority rules so...
+
+348
+00:25:49,910 --> 00:25:53,630
+与美联储和欧洲央行不同，你确实能看到投票结果。
+Unlike the Fed and the ECB, you do actually get to see the vote.
+
+349
+00:25:53,970 --> 00:25:58,410
+所以你们可以看看是否是7 -2票，9 -0票，5 -4票。
+So you get to see whether it was a 7 -2 vote, a 9 -0 vote, a 5 -4
+vote.
+
+350
+00:25:58,970 --> 00:26:00,900
+所以，你总是会明白的。
+So you will always get that clarity.
+
+351
+00:26:02,500 --> 00:26:04,780
+他们决定什么他们决定银行利率
+What do they decide on? They decide on the bank rate.
+
+352
+00:26:05,320 --> 00:26:08,380
+这是英格兰银行的主要再融资利率。
+This is the Bank of England's main refinancing rate.
+
+353
+00:26:08,780 --> 00:26:13,600
+这就是银行在开放市场业务中收取银行的过夜贷款
+It's what they charge banks for overnight loans in their open
+market operations.
+
+354
+00:26:15,040 --> 00:26:20,360
+除此之外，与欧洲央行一样，它们确实还有一些非标准措施。
+Beyond that, like the ECB, they do have some non -standard
+measures still in place.
+
+355
+00:26:20,620 --> 00:26:22,180
+这是资产购买设施。
+This is the asset purchase facility.
+
+356
+00:26:22,880 --> 00:26:24,660
+这是英格兰银行的
+This is the Bank of England's
+
+357
+00:26:25,820 --> 00:26:28,100
+量化宽松设施他们在那里购买政府债券
+QE facility where they're buying government bonds.
+
+358
+00:26:28,700 --> 00:26:31,480
+他们最近也把这个扩大到公司
+They've also expanded this recently into corporates as well.
+
+359
+00:26:32,120 --> 00:26:34,260
+除此之外，他们还得到了一个财务和后勤系统。
+Beyond that, they have also got an FLS.
+
+360
+00:26:34,680 --> 00:26:39,820
+这是为贷款计划提供资金。 这样做的想法是，它们保证向银行提供资金。
+This is a funding for lending scheme. The idea of this is that
+they will guarantee funding to banks
+
+361
+00:26:39,820 --> 00:26:44,300
+如果银行有保证向更广泛的经济提供贷款，
+if the banks are guaranteed to be lending this out to the wider
+economy,
+
+362
+00:26:44,580 --> 00:26:47,120
+特别是以住房贷款的形式。
+particularly in the form of housing loans.
+
+363
+00:26:49,140 --> 00:26:52,200
+最后，他们每年举行八次会议，就像美联储和欧洲央行一样。
+Finally, they have eight meetings a year, just like the Fed and
+the ECB.
+
+364
+00:26:53,020 --> 00:26:59,570
+和他们一样，他们在每次见面时都摇摇摇摇摆地得到决定的加
+And just like them, they are staggered in the Every other meeting
+you get the decision plus
+
+365
+00:26:59,570 --> 00:27:06,180
+分钟，然后其他会议你得到什么叫做超级星期四现在，
+the minutes and then the other meetings you get what is called
+Super Thursday now,
+
+366
+00:27:06,180 --> 00:27:10,480
+您可使用季度通胀报告、季度通胀报告以及决定等信息，
+whereby you have the QIR, the quarterly inflation report, the
+decision,
+
+367
+00:27:11,120 --> 00:27:13,260
+和新闻发布会。
+the minutes, as well as a press conference.
+
+368
+00:27:14,000 --> 00:27:19,100
+所以，这是个大问题，而且通常都是你做决定的地方。
+So that's the big one and again that's usually the one where you
+get any decisions made.
+
+369
+00:27:20,840 --> 00:27:24,660
+最后，英格兰银行，就像欧洲央行一样，
+Finally, the bank of England, just like the ECB,
+
+370
+00:27:25,220 --> 00:27:26,660
+具有通货膨胀授权。
+has a mandate of inflation.
+
+371
+00:27:28,610 --> 00:27:35,130
+英格兰银行将保持接近2%的政府目标。
+Unlike the ECB, though, the Bank of England is to remain near the
+government's target of 2%.
+
+372
+00:27:35,130 --> 00:27:38,270
+这是现政府的目标，政府可以改变目标
+That is the current government's target. The government can
+change the target.
+
+373
+00:27:39,100 --> 00:27:45,700
+目标也是对对称的。因此，在目标上方，被看成和目标上方一样糟糕。
+And the target is also symmetrical. So it is seen as just as bad
+to be above the target as
+
+374
+00:27:45,700 --> 00:27:52,260
+而不是欧洲央行的目标更多是针对以下，但接近2%。
+it is to be below, rather than the ECB is more aimed at Below but
+close to 2%.
+
+375
+00:27:52,260 --> 00:27:58,600
+所以，那里存在着隐含的不对称，超越它比仅仅停留更糟糕
+So there is an implied asymmetry there that going above it would
+be worse than staying just
+
+376
+00:27:58,600 --> 00:27:58,800
+下文。
+below.
+
+377
+00:27:59,740 --> 00:28:00,850
+这就是英格兰银行
+So that's Bank of England.
+
+378
+00:28:01,510 --> 00:28:04,770
+我们接下来继续到交易机会所在的地方
+We'll move on now on to where the trading opportunities are.

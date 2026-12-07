@@ -1,0 +1,1386 @@
+1
+00:00:01,990 --> 00:00:03,090
+欢迎来到第7天
+Welcome to day seven.
+
+2
+00:00:03,910 --> 00:00:08,350
+今天我们将会研究你将成为什么样的交易员不同的风格
+Today we're going to be looking at what type of trader you're
+going to be, different styles as well
+
+3
+00:00:08,350 --> 00:00:12,250
+如何建立战略围绕一些我们已经研究过的东西，所有这些
+as how to build strategies based around some of the things we've
+already been looking at, all those
+
+4
+00:00:12,250 --> 00:00:13,930
+我们迄今所经历的工具。
+tools that we've gone through so far.
+
+5
+00:00:14,370 --> 00:00:17,890
+所以，你有你需要的工具，现在这是一个案例将它变成一些钱。
+So you've got the tools you need, it's now a case of turning that
+into some money.
+
+6
+00:00:18,470 --> 00:00:22,810
+这就是你作为商人的职业生涯开始发展的地方（交易员）
+This is where it gets interesting, this is where your career as a
+trader really starts to develop.
+
+7
+00:00:23,110 --> 00:00:24,710
+让我们继续讨论这个日子
+So let's crack on with the day.
+
+8
+00:00:28,480 --> 00:00:31,920
+首先，我们要看一看风格，我们要看看需要什么
+First up we're going to have a look at style. We're going to have
+a look at what the requirements
+
+9
+00:00:31,920 --> 00:00:34,380
+使用每一种不同的交易方式。
+are to use each different style of trading.
+
+10
+00:00:35,100 --> 00:00:39,860
+这会帮助你决定如果你在做交易以及什么风格
+This is going to help you in deciding exactly where you want to
+go if you're trading and what style
+
+11
+00:00:39,860 --> 00:00:40,980
+需要使用。
+that you want to use.
+
+12
+00:00:42,140 --> 00:00:44,860
+然后，它也将帮助你们制定战略。
+It is then also going to help you develop strategies.
+
+13
+00:00:45,380 --> 00:00:50,160
+某些策略不会以某些风格运作，所以它会通知你你在哪里
+Certain strategies do not work with certain styles and so it's
+going to inform you as to where you
+
+14
+00:00:50,160 --> 00:00:55,630
+所以我要重点谈谈秋千交易的头皮
+want to be looking at your different strategies. So I'm going to
+focus on scalping swing trades.
+
+15
+00:00:56,610 --> 00:01:01,950
+事件类型交易和更加系统化的交易将脱离算法和
+Event type trading and more systematic trading are going to step
+away from algorithmic and
+
+16
+00:01:01,950 --> 00:01:06,610
+这对个人来说少了一点，这种类型的贸易方式。
+fundamental trading. This is a little bit less for the
+individual, that type style of trading.
+
+17
+00:01:07,410 --> 00:01:09,110
+下一步，我们要继续战略。
+Next up, we're going to move on to strategy.
+
+18
+00:01:10,050 --> 00:01:11,830
+首先，我们将研究不同的策略
+First, we'll be looking at different types of strategy.
+
+19
+00:01:12,430 --> 00:01:14,670
+我把它分成了四种不同的类型
+I've broken this down really into four different types.
+
+20
+00:01:14,970 --> 00:01:18,050
+再说一遍，你需要考虑的每一个要求。
+And again, the requirements you're going to need to be
+considering for each of those.
+
+21
+00:01:18,750 --> 00:01:21,670
+你可以从那里开始思考，这是否真的适合我？
+And that's where you can start thinking about, does that actually
+suit me?
+
+22
+00:01:22,140 --> 00:01:26,900
+然后我们再研究一下这些想法和一项战略的实际制定
+We're then going to be looking into the ideas and the actual
+creation of a strategy.
+
+23
+00:01:28,080 --> 00:01:31,460
+除此之外，一旦你有了战略，就可以执行。
+Beyond that, once you've got your strategies, then a case of
+implementing it.
+
+24
+00:01:32,120 --> 00:01:34,580
+然后我们看看战略的执行情况
+Then we look at the execution of the strategy,
+
+25
+00:01:35,400 --> 00:01:40,600
+如何改善策略，如何评估策略以及你将要冒的风险
+how to improve on the strategy, how to evaluate it and also the
+risk that you're going to be taking
+
+26
+00:01:40,600 --> 00:01:41,460
+进来。
+on in.
+
+27
+00:01:42,450 --> 00:01:43,310
+执行这些战略。
+Implementing these strategies.
+
+28
+00:01:44,130 --> 00:01:48,010
+最后，交易员发展将是你们制定一些战略的机会。
+Finally, trader development is going to be your chance to create
+some strategies.
+
+29
+00:01:48,310 --> 00:01:52,350
+我会给你一些提示和提示或一些想法我认为你该看看
+I'm going to give you a few hints and tips or few ideas that I
+think you should be having to look
+
+30
+00:01:52,350 --> 00:01:57,310
+但接下来的一天真的要靠你继续前进，开始
+at. But then the rest of the day is really down to you to go
+ahead and go and actually start
+
+31
+00:01:57,310 --> 00:01:59,530
+为自己制定一些战略
+building up some of these strategies for yourself.
+
+32
+00:01:59,760 --> 00:02:00,280
+我们会
+We'll
+
+33
+00:02:03,940 --> 00:02:05,800
+首先是头皮和秋千交易
+start off with scalping and swing trading.
+
+34
+00:02:06,300 --> 00:02:10,720
+我将这两组放在一起是因为它们确实有相似之处尤其是因为
+I put these two together because they do share some similarities,
+particularly in the sense that
+
+35
+00:02:10,720 --> 00:02:14,830
+有些头皮交易可能会有摇摆元素给他们，
+some scalp trades can have swing elements to them,
+
+36
+00:02:14,990 --> 00:02:17,670
+一种稍大一点的时间框架头皮。
+a sort of slightly larger timeframe scalp.
+
+37
+00:02:18,640 --> 00:02:23,820
+但我们要从头皮开始并且先看看关键元素种类以及它是什么
+But we're going to start off with scalping and have a look at the
+key sort of elements and what it's
+
+38
+00:02:23,820 --> 00:02:25,700
+需要你做外科医生
+going to require for you to be a scalper.
+
+39
+00:02:26,280 --> 00:02:28,140
+首先，这是非常时间密集的。
+First up, it is very time intensive.
+
+40
+00:02:28,520 --> 00:02:31,520
+这是你典型的日间商人交易风格（交易员）
+This is your typical day trader style of trading.
+
+41
+00:02:32,100 --> 00:02:34,700
+你需要在这里整天做交易。
+You're going to need to be here all day trading.
+
+42
+00:02:36,430 --> 00:02:40,750
+这个想法是，你将会关注很多市场，很多不同的市场
+And the idea is that you're going to be paying attention to a lot
+of markets, to a lot of different
+
+43
+00:02:40,750 --> 00:02:46,070
+所以，你必须专注于所有这些不同的贸易，你可以
+trades throughout the day. So you've got to be focused on all
+these different trades that you could
+
+44
+00:02:46,070 --> 00:02:48,770
+这是一种更活跃的贸易风格
+be doing. It's a lot more of a dynamic style of trading.
+
+45
+00:02:50,050 --> 00:02:51,730
+这样做的想法是前后一致的。
+The idea of it is to be consistent.
+
+46
+00:02:52,810 --> 00:02:58,930
+这是短期的所以，你正在采取多种交易与想法，在整体上，你要去
+It's short term so you're taking multiple trades on with the idea
+that on aggregate you're going to
+
+47
+00:02:58,930 --> 00:03:04,350
+赢家胜过输家，否则你就会冒风险让你赢胜过输输家
+make more winners than losers or you'll manage your risk to allow
+you more winners than losers.
+
+48
+00:03:05,130 --> 00:03:08,790
+所以，这是关于建设你的一天而不是为了一个行业让你的一天。
+So it's about building your day up for other than one trade that
+makes your day.
+
+49
+00:03:09,580 --> 00:03:13,800
+这就是剥皮背后的想法如果你能做多种交易
+That's the idea behind scalping that if you can take multiple
+trades,
+
+50
+00:03:13,800 --> 00:03:16,440
+最终，它会工作为最好的。
+eventually it will work out for the best.
+
+51
+00:03:17,020 --> 00:03:19,720
+这也是一种非常注重执行的风格。
+This is a very execution -focused style as well.
+
+52
+00:03:19,900 --> 00:03:24,760
+正如我所说，它是动态的。它不是完全从技术角度仅仅从我们的图表。
+As I said, it is dynamic. It's not entirely off a technical
+perspective just our charts.
+
+53
+00:03:25,260 --> 00:03:27,120
+你会更关注流动
+You're going to be looking more at flow.
+
+54
+00:03:27,640 --> 00:03:30,080
+这里的梯子也经常被玩弄
+This is where the ladder comes into play a lot as well.
+
+55
+00:03:30,560 --> 00:03:33,040
+你今天要干那些小买卖
+You're going to be taking those smaller trades on the day.
+
+56
+00:03:33,360 --> 00:03:38,400
+再一次，这个想法是保持一贯，继续接受这些交易，但精确。
+And again, the idea is just to be consistent, keep taking those
+trades, but the precision.
+
+57
+00:03:38,800 --> 00:03:44,120
+执行的焦点非常重要因为事实上你只在找
+The focus on the execution is very important because of the fact
+that you're only looking for a
+
+58
+00:03:44,120 --> 00:03:46,340
+数额很小，而且你只是冒险而已
+small amount and again you're only taking a small risk.
+
+59
+00:03:46,520 --> 00:03:48,280
+处决是极其重要的
+The execution is extremely important.
+
+60
+00:03:50,000 --> 00:03:52,280
+最后，它确实给了你更多的自由裁量权
+And finally, it does give you a lot more discretion.
+
+61
+00:03:53,470 --> 00:03:54,130
+它给出
+It gives
+
+62
+00:03:55,070 --> 00:04:01,180
+你有更多的机会去，你不需要的东西必然告诉你你错了或告诉你
+you a lot more chance to, you don't need something necessarily to
+tell you you're wrong or tell you
+
+63
+00:04:01,180 --> 00:04:04,340
+做交易是对的你可以用你的直觉来做更多
+you're right on a trade. You can use your intuition a lot more.
+
+64
+00:04:04,420 --> 00:04:09,780
+所以你要用直觉舒服地承受一些损失
+So you've got to be comfortable using your intuition, comfortable
+taking quite a few losses
+
+65
+00:04:09,780 --> 00:04:14,480
+且不容许此事影响你们所见的事物和事物，
+throughout the day and not allowing this to affect the fact that
+you have seen certain things and it
+
+66
+00:04:14,480 --> 00:04:15,500
+将产生一种贸易。
+is going to produce a trade.
+
+67
+00:04:16,980 --> 00:04:21,490
+现在秋千交易的区别在于这需要更大的耐心
+Now the difference with a swing trade is that this requires a lot
+more patience.
+
+68
+00:04:22,550 --> 00:04:27,190
+一旦交易进入，想法是，你将不得不离开这个行业达到
+Once the trade is entered, The idea is you're going to have to
+leave this trade to reach a
+
+69
+00:04:27,190 --> 00:04:31,250
+如果你继续摆脱秋千交易，你正在做的是做一个更大的
+subjective. If you keep getting out of a swing trade, what you're
+doing is you're taking on a larger
+
+70
+00:04:31,250 --> 00:04:32,410
+贸易风险，
+risk on the trade,
+
+71
+00:04:33,110 --> 00:04:35,250
+却一直不把钱拿出来
+but consistently not taking the money out of it.
+
+72
+00:04:35,370 --> 00:04:39,950
+所以如果你有一段时间你说被阻止从很多行业连续，
+So if you have a period where you say get stopped out of quite a
+few trades in a row,
+
+73
+00:04:40,620 --> 00:04:42,740
+因为你没有持有这个交易
+because of the fact you're not holding the trade.
+
+74
+00:04:43,490 --> 00:04:47,730
+充分挖掘出它的潜力，你实际上增加了交易的风险。
+Fully to its potential, you're actually increasing the risk on
+the trade.
+
+75
+00:04:47,950 --> 00:04:51,770
+所以耐心是关键，等待贸易真正发挥出来。
+So patience is very key and waiting for the trade to actually
+play out.
+
+76
+00:04:51,970 --> 00:04:56,690
+因此，这或许更适合一个人谁可以花时间退一步，
+So this perhaps a little bit more suited to someone who can take
+the time to step back,
+
+77
+00:04:57,520 --> 00:05:02,140
+计划他们的贸易，然后执行并有信心让贸易运行。
+plan their trade and then execute it and be confident to just let
+the trade run.
+
+78
+00:05:03,940 --> 00:05:07,980
+正如我所说，它不那么频繁，它也具有更多的技术基础。
+As I say, it is less frequent. It is a lot more technical based
+as well.
+
+79
+00:05:08,280 --> 00:05:12,380
+所以你要等着你的蜡烛来确认你当时的生意
+So you're going to be waiting for your candle close to confirm a
+trade you've then got.
+
+80
+00:05:12,870 --> 00:05:17,610
+贸易证明你知道你要找什么你可以在交易上设置一个非常明确的停止
+Of trade confirms you know what you're looking for and you can
+place a very clear stop on the trade
+
+81
+00:05:17,610 --> 00:05:18,750
+让它去。
+and let it go.
+
+82
+00:05:20,030 --> 00:05:26,400
+还有一个想法是，你正在看一个更长远的图表，
+Also the idea is that you're looking at a longer term chart and
+you're aiming
+
+83
+00:05:26,400 --> 00:05:31,810
+调整你的停留点，你打算留在行业尝试在趋势移动时抓住趋势
+to Adjust your stop, you aim to stay in the trade to try and
+catch a trend as it moves.
+
+84
+00:05:32,350 --> 00:05:36,930
+所以，你必须接受，你将会看到市场移动你的方式，然后拉回来
+So you've got to be accepting that you're going to see the market
+move your way and then pull back
+
+85
+00:05:36,930 --> 00:05:38,690
+然后移动你的方式然后拉回来。
+and then move your way and then pull back.
+
+86
+00:05:39,150 --> 00:05:42,190
+市场不单是直线发展市场也很少出现
+It's not just going to, it's very rare that the market goes in
+the straight line.
+
+87
+00:05:42,490 --> 00:05:44,730
+如果你看到这一点，它可能是贸易的结束。
+If you see that, it's possibly the end of the trade.
+
+88
+00:05:45,030 --> 00:05:47,470
+所以，你们是两者之间的关键区别。
+So there you key distinctions between the two.
+
+89
+00:05:48,350 --> 00:05:53,790
+我会给你看一张图表，在瞬间它展示了一个非常好的方法你可以在秋千上下做
+I'll show you a chart in a moment where it shows a very nice way
+that you could do it from a swing
+
+90
+00:05:53,790 --> 00:05:57,970
+贸易观点，包括短期和长期的回旋贸易，
+trade point of view, both a shorter term and a long term swing
+trade,
+
+91
+00:05:58,770 --> 00:06:03,510
+如果外衣能多赚很多生意他们的生意就会更活跃
+as well as where a scalper would take a lot more trades, it'd be
+a lot more dynamic with their
+
+92
+00:06:03,510 --> 00:06:07,870
+交易，采取一点点更一致的赢出市场。
+trading, take a little bit more consistent wins out of the
+market.
+
+93
+00:06:08,470 --> 00:06:09,570
+下次我们再看看
+So we'll have a look at that next.
+
+94
+00:06:12,840 --> 00:06:17,920
+好吧，让我们来看看秋千交易和头皮交易会如何不同和如何不同
+Okay, let's have a look at how swing trade and a scalp trade
+would be different and how different
+
+95
+00:06:17,920 --> 00:06:23,000
+参加者将坚持从事贸易或随着日日继续从事一些较小的贸易。
+participants are going to hold on to trades or look to take some
+smaller trades as the day goes on
+
+96
+00:06:23,000 --> 00:06:28,340
+我这里有一张金图，左下角是一张每日
+or the time period goes on. So what I've got here is a gold
+chart, the bottom left chart is a daily
+
+97
+00:06:28,340 --> 00:06:34,600
+主图表是60 - 分钟，基本上是一个缩放版本或缩放缩放
+and the main chart is a 60 -minute so essentially a zoomed out
+version or zoomed
+
+98
+00:06:34,600 --> 00:06:37,380
+我该说每天的图表的反面
+inversion I should say of the daily chart.
+
+99
+00:06:37,940 --> 00:06:40,860
+我们基本上在看这段图表
+We're looking basically at this portion of the chart here.
+
+100
+00:06:41,860 --> 00:06:46,700
+你在这里会注意到的，金子上有双层
+And what you'll notice up here, we have got a double top on the
+gold.
+
+101
+00:06:47,300 --> 00:06:53,610
+所以有你的机会我们可以找个大秋千
+So there's your opportunity in that we could be looking for a big
+swing
+
+102
+00:06:53,610 --> 00:06:59,930
+在下面的这一低层的近距离上，证实它，然后你可能正在寻找
+on the close below this low here, confirms it and then you could
+be looking for
+
+103
+00:06:59,930 --> 00:07:00,710
+潜在的移动。
+a potential move.
+
+104
+00:07:01,380 --> 00:07:05,020
+下到一个新的低点每天都有这个时间
+Right the way down for a new low. That's on the daily time frame.
+
+105
+00:07:05,420 --> 00:07:08,280
+当你把它按小时计时时，因为秋千交易商可以变换（交易员）
+When you take it into an hourly, because swing traders can vary.
+
+106
+00:07:08,760 --> 00:07:15,040
+您可以使用更多的内部周期周期或几天时间，而使用更大的交易或更大的交易。
+You can have a more intraday type swing or a few days versus a
+larger trade or a larger sort
+
+107
+00:07:15,040 --> 00:07:16,700
+趋势波动你正在寻找。
+of trend swing that you're looking for.
+
+108
+00:07:17,100 --> 00:07:20,160
+所以每小时，再次，双顶在上面。
+So on the hourly, again, double top up here.
+
+109
+00:07:20,600 --> 00:07:23,540
+确认，如果你还记得，大约一个技术日是
+Confirmation, if you remember, about a technical day is
+
+110
+00:07:24,710 --> 00:07:28,630
+所以秋千交易商在这里进入了这里（交易员）
+the close below that low. So the swing trader has got their entry
+here.
+
+111
+00:07:29,700 --> 00:07:32,520
+他们的衣服在低层下面他们现在在找短裤
+They've got the clothes below the low. They're now looking for a
+short.
+
+112
+00:07:33,220 --> 00:07:38,040
+顺便顺便说一下，这也与这个上升趋势的突破非常吻合，你可以在每小时看到
+Incidentally, this also coincides very nicely with this uptrend
+break that you can see on the hourly
+
+113
+00:07:38,040 --> 00:07:38,700
+图表也一样。
+chart as well.
+
+114
+00:07:39,440 --> 00:07:41,240
+所以摇摆交易商就差那么一点了（交易员）
+So that's got the swing trader short.
+
+115
+00:07:41,990 --> 00:07:46,090
+摇摆交易商坐在那里上面的双层楼上停了个停（交易员）
+The swing trader is sitting there with a stop up above the double
+top,
+
+116
+00:07:46,910 --> 00:07:50,470
+目标值至少是这个低点，这个1,198。
+target a minimum of this low here, this 1,198.
+
+117
+00:07:52,100 --> 00:07:53,400
+更大的时间视角，
+Larger time perspective,
+
+118
+00:07:54,100 --> 00:07:58,020
+下一腿的秋秋千就要到了
+there's going to be looking for a break of that and that's going
+to get the next leg of the swing
+
+119
+00:07:58,020 --> 00:07:58,240
+开。
+on.
+
+120
+00:07:59,200 --> 00:08:03,250
+所以，你的秋千交易绝对不会担心这里的反弹
+So, your swing trade is not going to be worried about this bounce
+here at all.
+
+121
+00:08:03,690 --> 00:08:06,370
+如果有的话，这可能是一个机会销售更多。
+If anything, this could be an opportunity to sell more.
+
+122
+00:08:06,870 --> 00:08:10,370
+它不能回到最初的条目，但你得到这种秋千回升交易。
+It doesn't get back to the original entry, but you get this swing
+rebound trade.
+
+123
+00:08:11,360 --> 00:08:17,450
+蜡烛使一个俯卧撑，完全拒绝，并关闭在前一支蜡烛内。
+The candle makes a push -up, totally rejects and closes back
+inside the previous candle.
+
+124
+00:08:18,170 --> 00:08:20,150
+这样可以增加你的交易额
+This gives the place to add on to your trade.
+
+125
+00:08:20,630 --> 00:08:24,950
+很快你就能看到那1 198美元右下方的移动
+And you quite quickly see the move down right the way through
+those $1,198.
+
+126
+00:08:26,210 --> 00:08:28,110
+因此，部分贸易实现了。
+So, part of the trade is achieved.
+
+127
+00:08:29,160 --> 00:08:33,820
+不过，对于挥杆交易商来说，你正在研究如何追踪你的停车点（交易员）
+For the swing trader, however, you're then looking at how you can
+trail your stop.
+
+128
+00:08:34,990 --> 00:08:40,040
+所以如果你把它带回最近的秋千，这将是如此之高的这里，如果你继续走下去，
+So if you take it back to the most recent swing, which would be
+this high here, if you trail to stop
+
+129
+00:08:40,040 --> 00:08:40,700
+现在在这里
+here now,
+
+130
+00:08:41,380 --> 00:08:47,820
+这样你就可以在1198号上展出一些东西然后走高点
+so you could have scaled something out on the 1198 and then trail
+a stop higher,
+
+131
+00:08:48,240 --> 00:08:49,460
+你得到第二秋千。
+you get a secondary swing.
+
+132
+00:08:50,600 --> 00:08:52,200
+再往下移一点
+And another move lower.
+
+133
+00:08:52,640 --> 00:08:56,880
+这又带来了一个新的机会来交易在下面的近距离，
+This then brings in a new chance to get in a trade on the close
+below,
+
+134
+00:08:57,220 --> 00:09:02,540
+这是你如何维持更长时间的贸易。
+those 11.98. And this is how you can hold on to a trade for a
+longer period of time.
+
+135
+00:09:03,470 --> 00:09:08,390
+较短条件的秋千交易员，谁从每小时看这个，可能就会想出去
+The shorter terms, swing trader, who's looking this from an
+hourly, may well then look to get out
+
+136
+00:09:08,390 --> 00:09:13,410
+但最终贸易不会结束直到它达到最近的波动，
+here. But ultimately the trade is not over until it gets up to
+that most recent swing,
+
+137
+00:09:13,610 --> 00:09:15,050
+上面是这里
+which is up here.
+
+138
+00:09:16,010 --> 00:09:20,090
+所以如果他们真的跟在那个站上他们仍然留在这个行业
+So if they are really trailing that stop, they're still staying
+in the trade.
+
+139
+00:09:22,250 --> 00:09:24,330
+秋千交易商就是这么看的（交易员）
+That's the way the swing trader is looking at it.
+
+140
+00:09:24,730 --> 00:09:29,640
+还有，我们得到的是这里的弹跳
+Also, what we then get is this bounce here.
+
+141
+00:09:30,990 --> 00:09:34,130
+非常好，这是38%的回收移动下降。
+Very nice, it's the 38 % retracement of the move down.
+
+142
+00:09:34,370 --> 00:09:37,390
+这也是前一个低点的爆炸。
+It is also bang on that previous low as well.
+
+143
+00:09:38,050 --> 00:09:40,090
+这样你就有机会短短的二手货了
+So that gives you an opportunity for a secondary short.
+
+144
+00:09:40,530 --> 00:09:44,690
+这种贸易既是一个回旋交易商，也是一个头皮交易商，都极有可能进行（交易员）
+This is a trade that both a swing trader and a scalp trader is
+highly likely to take.
+
+145
+00:09:45,150 --> 00:09:47,830
+你这里有前几支支架
+You've got a couple of previous supports over here.
+
+146
+00:09:48,370 --> 00:09:49,270
+所以，对手术师来说，
+So for the scalper,
+
+147
+00:09:49,930 --> 00:09:54,710
+这很有道理。也许不是大动作，但他们可能只是看运行
+This makes quite a lot of sense. Perhaps not for a large move,
+but they may be looking just to run
+
+148
+00:09:54,710 --> 00:09:56,470
+回到以前在这里的高点
+it back to these previous highs just here.
+
+149
+00:09:56,870 --> 00:10:00,110
+大约1,193年左右又有一点点支持
+A little bit of support again around 1,193.
+
+150
+00:10:00,560 --> 00:10:06,100
+所以就像5美元的动作外皮师正在寻找的，秋千交易商可能正在寻找（交易员）
+So just like $5 move that the scalpers are looking for, the swing
+trader may well be looking for
+
+151
+00:10:06,100 --> 00:10:08,860
+这是完全翻转的。这就是区别。
+this to completely turn over. And this is the difference.
+
+152
+00:10:08,940 --> 00:10:11,720
+外科医生会看这些小买卖
+The scalper is going to be looking at all of these smaller
+trades.
+
+153
+00:10:12,420 --> 00:10:15,180
+他们会寻找一个机会他们看到这个
+They're going to be looking at an opportunity. They see this
+
+154
+00:10:16,150 --> 00:10:21,230
+这里的蜡烛被拒，然后它保持这里的水平，1 198美元再次被搁置。
+rejection candle here. It then holds the level here, the $1,198
+holds again.
+
+155
+00:10:21,590 --> 00:10:25,290
+外卖商会把这当作买卖
+There's going to be a trade on for the scalper to take this as a
+buy.
+
+156
+00:10:26,190 --> 00:10:28,070
+可能已经拿了这个被停了下来
+May well have taken this and got stopped out.
+
+157
+00:10:29,030 --> 00:10:30,450
+取决于风险参数。
+Depending upon their risk parameters.
+
+158
+00:10:31,370 --> 00:10:33,570
+在那里你做了几件外衣生意
+So there you've got a couple of trades for a scalper.
+
+159
+00:10:33,870 --> 00:10:36,490
+他们还在研究一些秋千交易
+They're still going to be looking at some of the swing trades as
+well.
+
+160
+00:10:36,950 --> 00:10:41,790
+再说一次，这些拒绝类型的交易，他们会寻找转过来一点点
+Again, these rejection type trades, they're going to be looking
+for that to turn over for a little
+
+161
+00:10:41,790 --> 00:10:45,850
+动作要多一点，但同样，他们不想长时间握住它。
+bit more of a move. But again, they're not looking to hold this
+for long periods of time.
+
+162
+00:10:46,470 --> 00:10:51,310
+斯卡伯想看到交易的一举一动给他们一些确认
+Scalper wants to see the trade move on side, give them some kind
+of confirmation,
+
+163
+00:10:51,530 --> 00:10:52,130
+也许从梯子上下来。
+perhaps off the ladder.
+
+164
+00:10:54,470 --> 00:10:56,670
+区别就是这样的
+That's how the difference is going to be working.
+
+165
+00:10:57,070 --> 00:11:00,430
+石化石非常可能被卷入了那个行业
+Scalp is highly likely to have got caught out on that trade
+there.
+
+166
+00:11:00,750 --> 00:11:06,070
+他们想卖掉之前的这个低，被逮住，被阻拦在急速上升和那样。
+Looking to sell this previous low, they get caught out and get
+stopped out on that rush up and that.
+
+167
+00:11:06,930 --> 00:11:12,830
+尽管它拒绝可能足以停止，停止更多的头皮
+Despite the fact that it rejects is going to be perhaps enough to
+stop up, stop out a more scalping
+
+168
+00:11:12,830 --> 00:11:13,850
+基于贸易。 但是，
+based trade. However,
+
+169
+00:11:14,550 --> 00:11:17,350
+这是你无法阻止的地方
+they do. This is where you can't be deterred.
+
+170
+00:11:17,860 --> 00:11:22,380
+你再次得到贸易在这里，它的工作和再次在这里，它的工作。
+You get the trade again here and it works and again here it
+works.
+
+171
+00:11:23,480 --> 00:11:26,940
+所以继续做你所知道的正确的交易
+So continue to take the trades on the trades that you know are
+right.
+
+172
+00:11:27,400 --> 00:11:32,860
+你可能会被证明有几次错误但如果你的交易和交易最终会随着时间流逝
+You may get proved wrong a few times, but ultimately over time if
+your trades and your trading
+
+173
+00:11:32,860 --> 00:11:33,780
+战略是好的。
+strategies are good.
+
+174
+00:11:34,640 --> 00:11:37,980
+作为一名外卖商你就能把所有这些小买卖都从市场中带走
+As a scalper, you're going to be able to take all of these
+smaller trades out of the market.
+
+175
+00:11:38,680 --> 00:11:40,980
+这基本上是两者之间的巨大差别。
+That is essentially the big difference between the two.
+
+176
+00:12:01,290 --> 00:12:05,890
+接下来，事件和系统交易两种完全不同的风格
+Next up, event and systematic trading, two entirely different
+styles.
+
+177
+00:12:06,650 --> 00:12:11,130
+首先，在事件交易中，你确实需要拥有非常强大的基本知识。
+First up, with event trading, you do need to have a very strong
+fundamental knowledge.
+
+178
+00:12:11,710 --> 00:12:15,030
+所以你必须真正了解地缘政治央行
+So you've got to really understand geopolitics, central banks,
+
+179
+00:12:17,040 --> 00:12:20,360
+所有这些类型的事物以及市场将影响最大的事物
+all of these type of things and also what markets is going to
+affect the most.
+
+180
+00:12:21,380 --> 00:12:24,140
+2017年初，我举个例子
+I'll give you an example at the moment where at the beginning of
+2017.
+
+181
+00:12:25,760 --> 00:12:30,260
+任何来自Donald Trump的推特都对墨西哥比索非常重要。
+Any tweets from Donald Trump are becoming very important for the
+Mexican peso.
+
+182
+00:12:30,560 --> 00:12:34,880
+所以，人们理解，在目前比索是市场正在发挥作用。
+So it's understanding that at the moment the peso is the market
+that's in play.
+
+183
+00:12:35,280 --> 00:12:41,940
+如果事情开始改变你必须能够改变理解什么
+This may well move if things start to change and you have to be
+able to shift and understand what
+
+184
+00:12:41,940 --> 00:12:45,580
+市场将受到这一基本新闻的影响最大。
+market is going to be the most affected by that fundamental news.
+
+185
+00:12:46,540 --> 00:12:48,660
+它仍然非常紧张，时间也很紧。
+It is still very time intensive as well.
+
+186
+00:12:49,060 --> 00:12:52,200
+原因是你不知道新闻什么时候会公布
+Reason for this is you don't know when the news is going to come
+out.
+
+187
+00:12:52,260 --> 00:12:55,660
+所以，你必须仍然在你的办公桌以确保你采取
+So you've got to still be at your desk to make sure you take the
+
+188
+00:12:56,480 --> 00:13:02,020
+当机会出现时，但确实需要耐心，不会有太多的交易
+Chance when it comes, but it does require that patience that
+there's not going to be much trading to
+
+189
+00:13:02,020 --> 00:13:07,890
+两者之间完成。所以它只是关于住院病人正确的时机，然后知道
+be done in between. And so it is just all about the inpatient for
+the right moment and then knowing
+
+190
+00:13:07,890 --> 00:13:12,130
+关键是知道你们要做什么
+exactly what you're going to do. And that's the key knowing
+exactly what you're going to do and
+
+191
+00:13:12,130 --> 00:13:13,570
+执行计划。
+executing it to the plan.
+
+192
+00:13:14,470 --> 00:13:17,030
+构建假想。 这就是你如何做到这一点。
+Build scenarios. This is how you do this.
+
+193
+00:13:17,370 --> 00:13:19,650
+如果发生这种情况，你打算怎么办？
+If this happens, what are you going to do?
+
+194
+00:13:20,010 --> 00:13:22,910
+你要交易什么？你期望市场做什么？
+What are you going to trade? What do you expect the market to do?
+
+195
+00:13:23,290 --> 00:13:28,210
+你必须有所有这些计划在你的脑海里并理解新闻如何出来。
+You've got to have all these plans in your mind and understand
+how the news comes out as well.
+
+196
+00:13:29,130 --> 00:13:35,410
+例如，当收入出来时，你首先需要看的是什么？
+For example, when earnings come out, what bit do you need to be
+looking at first thing and
+
+197
+00:13:35,710 --> 00:13:38,590
+然后直接反应？这些假设情况是否已经形成？
+then react straight off that? So have those scenarios built.
+
+198
+00:13:39,290 --> 00:13:41,110
+这是一个更大的风险战略。
+This is a larger risk strategy.
+
+199
+00:13:41,950 --> 00:13:47,150
+有两个原因。第一，你将会在事件上使用更多的大小，所以你确实有风险
+For two reasons. One, you're going to be using a lot more size on
+the event, so you do have a risk
+
+200
+00:13:47,150 --> 00:13:48,810
+在那里，如果它不走你的方式，
+there. If it doesn't go your way,
+
+201
+00:13:49,530 --> 00:13:51,830
+然后你就有了使用很多尺寸的风险
+then you've got a risk that you're using a lot of size.
+
+202
+00:13:52,870 --> 00:13:59,330
+风险也很大，你可以花很多时间而不是实际赚钱直到
+It is also a lot of risk that you can spend a lot of time not
+actually making any money until the
+
+203
+00:13:59,330 --> 00:14:05,820
+发生时发生。因此，有时间风险在那里，你排序没有任何
+event happens. So there is that time risk there that you're sort
+of without any
+
+204
+00:14:05,820 --> 00:14:12,220
+钱，然后期望是当机会出现的时候，你赚了很多钱。
+money and then the expectation is that you make a lot of money
+when the opportunities come up.
+
+205
+00:14:12,520 --> 00:14:17,620
+这会给机会带来压力因为你必须充分利用它因为
+This does then put pressure on the opportunity because you've got
+to make the most of it because
+
+206
+00:14:17,620 --> 00:14:18,620
+他们不常来。
+they come around infrequently.
+
+207
+00:14:21,090 --> 00:14:26,410
+它对一些人有用，但执行起来是一项艰难的战略，而且仍然需要许多
+It works for some people but it is a tough strategy to implement
+and does still require a lot of
+
+208
+00:14:26,410 --> 00:14:32,430
+通过了解和理解你的情景来承受这种压力的能力
+patience and then an ability to accept that pressure by knowing
+and understanding your scenarios and
+
+209
+00:14:32,430 --> 00:14:33,290
+作出相应反应。
+reacting accordingly.
+
+210
+00:14:35,350 --> 00:14:38,790
+然而，与此完全不同的是，是一种系统的贸易类型。
+Completely different to this, however, is a systematic type of
+trading.
+
+211
+00:14:39,250 --> 00:14:42,650
+这需要所有直觉，完全有规律。
+This takes out all intuition, it is entirely rules -based.
+
+212
+00:14:43,350 --> 00:14:47,470
+所以，你将拥有你的贸易，你将会有一个非常清楚的了解什么是贸易，
+So you will have your trade, you will have a very clear idea of
+what the trade is,
+
+213
+00:14:47,770 --> 00:14:50,870
+入口在哪里，停车站在哪里，出口在哪里。
+where the entry is, where the stop is, where the exit is.
+
+214
+00:14:51,490 --> 00:14:56,410
+这种交易的关键是每次你都要执行
+The key to this type of trading is you have to execute it every
+single time.
+
+215
+00:14:57,440 --> 00:15:02,760
+如果你开始使用谨慎的判断权并退出行业因为你已经测试了
+Reason being, if you start using discretion and getting out of
+trades, because you've tested the
+
+216
+00:15:02,760 --> 00:15:03,520
+贸易到工作，
+trades to work,
+
+217
+00:15:04,550 --> 00:15:08,750
+如果你开始使用酌处权，你实际上是在停止行业的工作。
+If you then start using discretion, you're actually stopping the
+trades from working.
+
+218
+00:15:09,250 --> 00:15:14,110
+困难是，即使你心里知道交易不是好事
+The difficulty is, even if in your mind you know that it's not
+going to be a good trade,
+
+219
+00:15:14,510 --> 00:15:16,110
+系统上说你必须这么做
+the system says you've got to do it.
+
+220
+00:15:16,470 --> 00:15:20,890
+因此，该系统的总体有效性取决于进行每一项贸易。
+So the overall validity of the system rests on doing every trade.
+
+221
+00:15:21,150 --> 00:15:22,170
+所以这是非常重要的地方
+So that's where it's very important.
+
+222
+00:15:23,090 --> 00:15:28,390
+需要大量研究需要花更多时间来研究图表
+It is research intensive. It is going to be spent a lot more time
+going through charts,
+
+223
+00:15:28,390 --> 00:15:31,850
+也许可以建立算法或某种
+perhaps building algorithms or some kind of
+
+224
+00:15:33,150 --> 00:15:36,110
+测试软件，这就是你更倾向于做的
+Testing software. So this is what you're more inclined in doing.
+
+225
+00:15:36,350 --> 00:15:38,450
+这条路线是稍稍更完美的
+This is the slightly more perfectionist route.
+
+226
+00:15:38,890 --> 00:15:43,470
+你对研究方面的兴趣比系统交易可能更多
+You're a lot more interested in the research side of it than
+systematic trading is perhaps more than
+
+227
+00:15:43,470 --> 00:15:44,010
+前进的道路。
+way to go.
+
+228
+00:15:44,770 --> 00:15:49,970
+所以可以少一点时间密集因为在
+And so it can be a little bit less time intensive in the fact
+that you can spread your time when
+
+229
+00:15:49,970 --> 00:15:55,630
+你不必坐着看市场
+you're doing the research. You don't have to be sitting, watching
+the market as they open to their
+
+230
+00:15:55,630 --> 00:15:55,830
+关闭。
+close.
+
+231
+00:15:57,090 --> 00:16:00,030
+系统交易的最大风险是你的相关风险
+Biggest risk with systematic trading is your correlation risk.
+
+232
+00:16:00,030 --> 00:16:05,370
+这就是你可能有很多交易在多个市场里做
+This is the fact that you may have a lot of trades that are done
+in multiple markets that
+
+233
+00:16:05,370 --> 00:16:07,490
+实质上是同一种贸易。
+essentially are the same trade.
+
+234
+00:16:07,930 --> 00:16:14,450
+所以如果你得到某种基本事件即驱动新闻这会把你们所有的生意都抛在一边
+So if you get some kind of fundamental event -driven news, this
+could put all of your trades offside
+
+235
+00:16:14,450 --> 00:16:17,650
+这是系统交易的最大关联风险
+at once. That's the big correlation risk with systematic trading.
+
+236
+00:16:18,210 --> 00:16:20,500
+但肯定有些事需要考虑
+But definitely something to consider.
+
+237
+00:16:21,020 --> 00:16:26,360
+这就是你必须权衡的四个类型中每一个类型，哪种最适合你，两者都适合
+And this is what you've got to weigh up each of those four types,
+what suits you best both in terms
+
+238
+00:16:26,360 --> 00:16:26,780
+时间 。
+of time.
+
+239
+00:16:28,230 --> 00:16:34,590
+承担风险的能力，你承担损失的意愿和坐着的意愿
+The ability to take on risk, your willingness to take on losses
+and your willingness to sit
+
+240
+00:16:34,590 --> 00:16:37,150
+交易，这些是关键的东西，你必须注意
+with a trade. They're the key things you've got to be looking at.
+
+241
+00:16:37,690 --> 00:16:42,350
+当然，你喜欢什么，当然，如果你喜欢活动驱动的东西，
+And of course what you enjoy. If you enjoy the event driven
+stuff, that's probably the place that
+
+242
+00:16:42,350 --> 00:16:46,070
+如果您喜欢更多基于研究的研究，则系统化该位置 。
+you need to be. If you enjoy more research based then Systematics
+the place to be.
+
+243
+00:16:46,910 --> 00:16:51,550
+所以，让我们继续前进，然后我们去并且实际上有一个快速的看看战略在我刚经过之后。
+So let's move on and we'll go and actually have a quick look at
+strategies after I just run through.
+
+244
+00:16:52,640 --> 00:16:54,280
+简单概括一下这个风格
+Just a brief summary of the style.
+
+245
+00:16:58,060 --> 00:17:00,960
+为你创建一张桌子。这更像是要带走的东西。
+Create a table for you. This is more just something to take away.
+
+246
+00:17:01,420 --> 00:17:07,910
+快速概述您在时间风险频率上对每种样式的要求
+Give you a quick summary of the requirements for each style based
+around your time risk frequency of
+
+247
+00:17:07,910 --> 00:17:09,950
+以及你有多大的酌处权。
+trading and how much discretion you've got.
+
+248
+00:17:10,170 --> 00:17:12,810
+看看你是怎么融入这些事情的
+See how you fit into these things.
+
+249
+00:17:13,370 --> 00:17:17,850
+这可能会随着时间变化，并查看是否您想要开始其它区域或其他样式
+This could change over time and see if there's other areas or
+other styles that you want to start
+
+250
+00:17:17,850 --> 00:17:19,370
+执行你的交易。
+implementing into your trading.
+
+251
+00:17:20,190 --> 00:17:21,430
+所以把这个拿走吧
+So take this bit away with you.

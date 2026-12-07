@@ -1,0 +1,2599 @@
+1
+00:00:03,050 --> 00:00:07,050
+价格阶梯是一个宝贵的工具，对于短期交易员来说尤其如此
+price ladder is an invaluable tool, particularly for the shorter
+term trader.
+
+2
+00:00:07,740 --> 00:00:12,520
+价格阶梯的作用是它给了你更深得多的信息
+What the price ladder does is it gives you a much greater depth
+of information that you don't get
+
+3
+00:00:12,520 --> 00:00:16,540
+它展示了市场是如何在一定水平上交易的（K线）
+from a candlestick. It shows you how the market is trading around
+certain levels,
+
+4
+00:00:16,540 --> 00:00:21,340
+这给了你更大的线索说明一个关卡是要打破还是要打破
+and this gives you a much bigger clue as to whether a level is
+going to break or whether it's going
+
+5
+00:00:21,340 --> 00:00:26,640
+根据你所看到的水平上的价格动作是否是被动积累
+to hold based on what kind of price action you see at the level,
+whether it's passive accumulation,
+
+6
+00:00:27,360 --> 00:00:29,640
+这是否是侵略性的投标离一个水平（主动买入）
+whether it's an aggressive bid away from a level.
+
+7
+00:00:30,140 --> 00:00:31,760
+我们来看看这些例子。
+We'll have a look at some of these examples.
+
+8
+00:00:32,720 --> 00:00:34,820
+我给你举几个Alex课程的例子
+I'll give you a couple of examples from Alex's course.
+
+9
+00:00:35,480 --> 00:00:41,420
+他有一套关于价格阶梯交易策略的课程详细得多
+He's got a whole course on price ladder trading strategies, so
+goes into much more detail as to the
+
+10
+00:00:41,420 --> 00:00:46,900
+使用价格阶梯进行交易而无需使用图表的准确方法。
+exact ways you can use the price ladder to implement trades
+without even needing the use of a chart.
+
+11
+00:00:47,640 --> 00:00:49,780
+让我们去看看它实际上展示了些什么。
+So let's go and have a look at what it actually shows you.
+
+12
+00:00:50,620 --> 00:00:53,020
+左侧有投标专栏（买价栏）
+You've got a bid column on the left.
+
+13
+00:00:53,660 --> 00:00:57,320
+这是你的蓝箱右手边有一列要约（卖价栏）
+This is your blue boxes and a column of offers on your right.
+
+14
+00:00:57,720 --> 00:01:00,220
+中央灰色柱是价格。
+The central gray column is the price.
+
+15
+00:01:00,480 --> 00:01:02,360
+所以在这个例子中，
+So in this example, the
+
+16
+00:01:03,100 --> 00:01:06,520
+蓝色栏目显示您以每件价格竞标多少合同。
+The blue column shows you how many contracts are bid at each
+price.
+
+17
+00:01:07,140 --> 00:01:11,550
+所以这里我们有83个合同投标价为70
+So here we've got 83 contracts bid at 70,
+
+18
+00:01:11,550 --> 00:01:12,050
+46. 经济、社会和文化权利
+46.
+
+19
+00:01:13,860 --> 00:01:16,750
+这么说你有83份合约
+So you've got 83 contracts
+
+20
+00:01:17,400 --> 00:01:20,060
+愿意以这个价格来填补
+worth willing to be filled at that price.
+
+21
+00:01:20,560 --> 00:01:22,440
+并不一定意味着有83个人
+It doesn't necessarily mean there's 83 people.
+
+22
+00:01:22,840 --> 00:01:27,700
+这可以是一个人有80份合同，然后是三人有一份合同。
+This could be one person with 80 contracts and then three people
+with one contract.
+
+23
+00:01:28,040 --> 00:01:30,840
+你不知道，这就是价格阶梯没有告诉你。
+You don't know that and that's what the price ladder doesn't tell
+you.
+
+24
+00:01:31,580 --> 00:01:34,020
+关键在于它到达那里时的反应方式
+It's the way it reacts when it gets there that's key.
+
+25
+00:01:35,170 --> 00:01:36,990
+这就是你的本领
+So that's what you've got there.
+
+26
+00:01:38,000 --> 00:01:42,240
+换个交易，你要么休息，要么就休息
+In terms of actually putting a trade on, you can either rest an
+order and
+
+27
+00:01:43,050 --> 00:01:47,010
+等待市场到达它的方式这些标书坐在那里，
+wait for the market to reach it in the way that those bids are
+sitting there,
+
+28
+00:01:47,330 --> 00:01:50,250
+或者你可以去市场，我们马上就会知道的
+or you can hit market and we'll come onto that in a moment.
+
+29
+00:01:51,420 --> 00:01:54,600
+接下来，你有几个参考点
+So next up, you've got a few reference points.
+
+30
+00:01:55,200 --> 00:02:00,800
+你左上左上左侧的量告诉你到目前为止有多少合同交易
+You've got the volume up in the top left, tells you how many
+contracts have been traded so far in
+
+31
+00:02:00,800 --> 00:02:01,160
+一天，一天，一天。 一天。 日。
+the day.
+
+32
+00:02:01,940 --> 00:02:08,020
+再说一遍，这是你习惯了注意八点的预期值
+Again, this is something that you'll get used to noticing how
+much is expected by eight in the
+
+33
+00:02:08,020 --> 00:02:11,660
+上午10点，下午2点，在美国开放，
+morning, by 10, by two in the afternoon, on the US open,
+
+34
+00:02:12,700 --> 00:02:15,660
+构成一个更高或更低的体积日。
+what constitutes to a higher or lower volume day again.
+
+35
+00:02:16,140 --> 00:02:19,080
+给大家一些线索说明贸易将如何前进
+Gives you a little bit of clue as to the way trade is going to go
+forward.
+
+36
+00:02:19,620 --> 00:02:21,460
+然后，你得到了量以每一价格。
+You've then got the volume at each price.
+
+37
+00:02:21,840 --> 00:02:24,960
+这显示了您非常相似的信息与音量配置文件非常相似 （成交量分布）
+This shows you very similar information to a volume profile.
+
+38
+00:02:25,800 --> 00:02:28,940
+白天的低潮也是这条小线。
+And also the low of the day is that little line.
+
+39
+00:02:29,620 --> 00:02:32,320
+阴影和灰色在下面比较轻
+The shading and gray is lighter below it.
+
+40
+00:02:32,480 --> 00:02:36,100
+给大家一个视觉的表情高高低的一天。
+So just gives you a visual representation, highs and lows of the
+day.
+
+41
+00:02:37,210 --> 00:02:38,990
+所以继续说真正重要的
+So moving on to what's actually important.
+
+42
+00:02:40,010 --> 00:02:41,570
+你已经得到了你现在的位置。
+You have got your current position.
+
+43
+00:02:42,800 --> 00:02:46,400
+这个情况，我们有九批，红色，所以很短。
+In this case, we have got nine lots and it's red, so it is short.
+
+44
+00:02:47,040 --> 00:02:49,560
+还有你职位的平均价格
+And your average price of your position.
+
+45
+00:02:50,180 --> 00:02:53,040
+中间的小突出显示框显示了这一点 。
+This is shown by the little highlighted box in the center.
+
+46
+00:02:53,460 --> 00:02:57,840
+这显示了平均价格。 所以，它不一定是你拥有所有九大可以拥有的
+This shows the average price. So it's not necessarily where
+you've got all nine lots that could have
+
+47
+00:02:57,840 --> 00:03:01,670
+5 出售更高 4 出售较低
+been five sold higher up and four sold lower down,
+
+48
+00:03:01,810 --> 00:03:03,410
+也就是你的平均价钱
+which is giving your average price there.
+
+49
+00:03:04,080 --> 00:03:05,000
+但是，它仍然有效。
+However, it works.
+
+50
+00:03:06,160 --> 00:03:07,780
+这就是你所看到的
+That's how you see it.
+
+51
+00:03:08,580 --> 00:03:10,800
+这基本上只是你职位的平均数。
+And it is just basically an average of your position.
+
+52
+00:03:12,400 --> 00:03:15,020
+那时你还有一份工作投标
+You've also then got a working bid.
+
+53
+00:03:16,700 --> 00:03:20,160
+我们这里有的只是争取摆脱这个空头仓位
+What we've got here is a bid to get out of the short position.
+
+54
+00:03:21,030 --> 00:03:25,390
+如果市场交易下跌进入出价和交易一路通过出价，
+If the market trades down into that bid and trades all the way
+through the bid,
+
+55
+00:03:25,530 --> 00:03:29,750
+因此，在这种情况下，最高出价，被称为最优买价，
+so in this instance, that top bid, which is called the best bid,
+
+56
+00:03:29,990 --> 00:03:31,490
+以便最接近市场的人，
+so that the one closest to market,
+
+57
+00:03:32,560 --> 00:03:34,720
+最高出价有八批货
+that top bid has got eight lots on it.
+
+58
+00:03:35,120 --> 00:03:35,940
+其中一个是我们的
+One of them's ours,
+
+59
+00:03:37,150 --> 00:03:40,030
+所以我们需要8个交易才能填满这个填充
+so we need eight to trade to get that fill.
+
+60
+00:03:40,490 --> 00:03:45,790
+可能是我们是第一批人只需要一两个人来下楼
+It could be that we are the first lot and it only needs one or
+two to go down and it will get
+
+61
+00:03:45,790 --> 00:03:46,030
+填满。
+filled.
+
+62
+00:03:47,520 --> 00:03:52,200
+您可以监视此功能，并保留您在队列中的行踪的跟踪 。
+You can monitor this and keep a track of where you are in the
+queue.
+
+63
+00:03:53,200 --> 00:03:56,660
+所以，你明白你是否要很快地出来。
+So you get an idea of whether you're going to get out quite
+quickly or not.
+
+64
+00:03:57,140 --> 00:04:02,100
+但这就是你如何摆脱交易要么出价要么打到市场
+But that's how you can get out of a trade, either by having a bid
+or you can hit market.
+
+65
+00:04:02,540 --> 00:04:06,680
+要打到市场，你要做的是点击超过最优买价
+To hit market, what you would do is you would click above the
+best bid.
+
+66
+00:04:07,590 --> 00:04:12,640
+那样就能从最优卖价中省去一些东西，所以27块。
+And that would then take something off the best offer, so that 27
+lot.
+
+67
+00:04:12,820 --> 00:04:18,110
+所以如果你在市场上买到一份合同所以在50年代
+So if you... Bought one contract at market, so at 50s,
+
+68
+00:04:19,200 --> 00:04:21,560
+你会把27年代降到26岁
+you would take the 27s down to 26,
+
+69
+00:04:22,410 --> 00:04:24,730
+这就是市场如何提升。
+and that's how the market moves higher.
+
+70
+00:04:25,330 --> 00:04:29,490
+27个人都被干掉然后有人买下一价
+All of those 27 get taken out, and then someone buys the next
+price as well.
+
+71
+00:04:29,790 --> 00:04:32,550
+这就是市场如何向上移动，然后出价会跟着它更高。
+That's how the market moves up, and then the bids will follow it
+higher.
+
+72
+00:04:33,590 --> 00:04:36,960
+这就是市场如何旋转，如何移动，
+So that's how the market rotates, how it moves,
+
+73
+00:04:38,110 --> 00:04:40,390
+也表明了你们的所有立场
+and it also an indication of all of your positions.
+
+74
+00:04:40,910 --> 00:04:47,290
+最后，这是最后一个交易，框，在卷的栏中，它显示
+Finally, that is the last trade, the The box that's in the volume
+column and it shows
+
+75
+00:04:47,290 --> 00:04:52,890
+交易是上是下还是上是下交易量也是上是下
+whether a trade was up or down and also the volume of it.
+
+76
+00:04:53,030 --> 00:04:57,330
+所以在这个例子中，最后一个交易是卖出一大笔
+So in this instance, the last trade was one lot sold into the bid
+
+77
+00:04:58,660 --> 00:05:01,240
+49.5岁。
+at 49.5.
+
+78
+00:05:01,780 --> 00:05:05,700
+所以，这就是上一个交易。很明显，这个数目可能更大，它可能较小。
+So that's what the last trade was. Obviously that could be a
+bigger number, it could be a smaller
+
+79
+00:05:05,700 --> 00:05:06,120
+数字。
+number.
+
+80
+00:05:06,880 --> 00:05:12,260
+如果下一次交易又是另一场出价交易那盒子就会变白了
+If the next trade again was another sell into the bid, then that
+box would turn white.
+
+81
+00:05:13,060 --> 00:05:16,560
+因为它显示更多的交易已经进入了出价。
+Because it's showing that more trades have gone into that bid.
+
+82
+00:05:16,960 --> 00:05:21,830
+再一次，如果它交易到报价，盒子将是绿色的，显示交易额。
+Again, if it trades into the offer, the box will be green and
+show the amount traded.
+
+83
+00:05:22,690 --> 00:05:24,470
+所以，让我们现在去看看几个例子。
+So, let's go now and look at a couple of examples.
+
+84
+00:05:25,110 --> 00:05:28,310
+我有一个月末交易的例子
+I've got an example of a month -end trade.
+
+85
+00:05:28,730 --> 00:05:31,870
+这是在FTSI, 实际上是这个梯子的来源。
+This is in the FTSI and is in fact where this ladder is from.
+
+86
+00:05:33,060 --> 00:05:35,700
+流动类型贸易更具有侵略性
+Shows much more aggressive flow type trade.
+
+87
+00:05:36,160 --> 00:05:40,220
+当市场反弹回升时，报价就会出现，你就会看到，
+The offers come in and you see that as the market bounces back
+higher,
+
+88
+00:05:40,220 --> 00:05:45,560
+继续提供，直到您达到一个点，即一个水平，然后您开始看到
+offers continue to come in until you reach a point, which is a
+level and you then start seeing the
+
+89
+00:05:45,560 --> 00:05:49,980
+出价开始变强。因此，为了给大家一个市场流动的好例子，
+bids start getting stronger. So to give you a good example of the
+flow in the market,
+
+90
+00:05:50,740 --> 00:05:55,340
+然后我们再看看亚历克斯课程的一对夫妇吸收，
+we're then going to have a look at a couple from Alex's course on
+absorption,
+
+91
+00:05:55,360 --> 00:05:58,740
+更被动的买卖市场。
+so more passive buying and selling in the market as well.
+
+92
+00:05:59,200 --> 00:06:02,480
+给你一个想法如何你可以玩这些，还有
+Give you an idea of ways you can play these and also
+
+93
+00:06:03,590 --> 00:06:06,990
+它告诉你们市场当时在做什么。
+What it is telling you about what the market is doing at that
+point in time.
+
+94
+00:06:07,470 --> 00:06:09,070
+让我们来看看几个例子。
+So let's go and have a look at a couple of examples.
+
+95
+00:06:13,220 --> 00:06:17,560
+在我们直接进入视频实例之前我只想给你一些东西
+Before we get straight into the video examples, I just wanted to
+give you a few things to one,
+
+96
+00:06:17,600 --> 00:06:21,420
+更深入地了解梯子的好处，以及当你是
+understand the benefits of the ladder a little bit more and also
+things to consider when you're
+
+97
+00:06:21,420 --> 00:06:25,220
+所以首先，你有能力增加体积。
+actually watching it. So first up is your ability to increase
+size.
+
+98
+00:06:26,090 --> 00:06:32,170
+梯子显示你是什么当水流流入时你可以很快在区域上把你的体积迅速放大
+What the ladder shows you is as the flow comes in, you can bang
+your size up very quickly at areas
+
+99
+00:06:32,170 --> 00:06:36,670
+如果你看看图表似乎没有理由给你增加任何你的工作。
+that if you looked on a chart would appear to offer you no reason
+to add anything to your trade.
+
+100
+00:06:37,290 --> 00:06:41,610
+让你有机会快速添加并同时脱下来这样你就可以
+It gives you that opportunity to add very quickly and then also
+take it off as well so you can
+
+101
+00:06:41,610 --> 00:06:46,610
+管理您职位的大小，管理您的风险，不需要一个图表来确认
+manage the size of your position, manage your risk without
+actually needing a chart to confirm
+
+102
+00:06:46,610 --> 00:06:46,970
+任何东西。
+anything.
+
+103
+00:06:47,970 --> 00:06:51,890
+下一个，你还得到了模式播放，内部 - 手动，
+Next up, you've also got pattern plays, intra -candle,
+
+104
+00:06:51,990 --> 00:06:56,490
+如果你愿意的话。所以你不会在图表上再看到任何东西，但是这些东西就像
+if you will. So you don't actually see anything again on the
+chart, but these are things like
+
+105
+00:06:56,490 --> 00:07:00,510
+翻转和骗局，可以据此下大订单。
+flipping and spoofing, whereby a large order may be placed.
+
+106
+00:07:01,230 --> 00:07:03,370
+这是让人们提前买下它。
+This is to make people buy ahead of it.
+
+107
+00:07:04,040 --> 00:07:08,480
+然后就拉开了远超秩序的人突然间
+It's then pulled. The people who have got long ahead of the
+order, all of a sudden,
+
+108
+00:07:08,600 --> 00:07:11,690
+得出去，你再往另一边走
+have to get out. And you get the move back the other way.
+
+109
+00:07:11,950 --> 00:07:14,750
+这就是简单翻转的想法。
+So that's the idea of flipping very briefly.
+
+110
+00:07:15,250 --> 00:07:19,050
+如果你能再次认出这些模式，它会给你一些短期交易。
+If you can recognise those patterns again, it gives you some
+shorter term trades.
+
+111
+00:07:19,310 --> 00:07:23,190
+可能只有一滴两滴如果你能发现一个一致的规律
+It may only be one tick, two ticks, but if you can spot a
+consistent pattern,
+
+112
+00:07:23,970 --> 00:07:27,490
+赚一两两分一分钱得分非常快
+there's quite a lot of money in making one, two tick winners
+very, very rapidly.
+
+113
+00:07:28,600 --> 00:07:32,420
+并且它真正能带来很大好处的是它能增加一个动作的有效性。
+And also what it really does big benefit here is it adds validity
+to a move.
+
+114
+00:07:33,640 --> 00:07:37,820
+你可能有一个水平在一个图表上如果我们打破水平你期望加速度，
+You may have a level on a chart that if we break the level you
+expect acceleration,
+
+115
+00:07:38,120 --> 00:07:39,920
+您期望市场从此开始移动。
+you expect the market to move onwards.
+
+116
+00:07:41,150 --> 00:07:43,610
+梯子会告诉你这是否真的看起来可能。
+The ladder will tell you whether this is actually looking likely.
+
+117
+00:07:44,570 --> 00:07:49,980
+所以如果你得到的订单流量的加速说明你说得对
+So if you do get that acceleration of order flow volume, that
+tells you you're right.
+
+118
+00:07:50,780 --> 00:07:55,580
+并且只是提高你对交易的信心并且，再次，给你这个机会来增加规模
+And just adds to your confidence in a trade and, again, gives you
+that opportunity to increase size
+
+119
+00:07:55,580 --> 00:07:58,200
+如果这是你正在使用的策略的话休息
+on a break if that's the strategy that you're using.
+
+120
+00:07:58,940 --> 00:08:01,280
+接下来，我想给你一些考虑
+Next up, just want to give you a few considerations.
+
+121
+00:08:01,640 --> 00:08:06,080
+想想这些吧，记住这些在整个过程中，我们都要记住这些
+Now think about these. Keep these in mind all the way throughout
+this course because we're going to
+
+122
+00:08:06,080 --> 00:08:11,600
+在基本日，在央行日，也可以看到几个例子
+see quite a few examples on the fundamental day, on the central
+bank's day as well,
+
+123
+00:08:12,060 --> 00:08:19,540
+当您看到梯子的利用，特别是用于增加大小和变化时，
+where you see very good use of the ladder, particularly for
+increasing size and varying
+
+124
+00:08:19,540 --> 00:08:20,160
+职位。
+positions.
+
+125
+00:08:21,020 --> 00:08:24,140
+所以当你看到梯子的时候，需要考虑一些事情。
+So a few things to consider when you actually look at the ladder.
+
+126
+00:08:24,860 --> 00:08:25,620
+初上是
+First up is
+
+127
+00:08:26,850 --> 00:08:32,250
+考虑到订单是如何实际交易的，没有命令总是一直回到一个水平上。
+Considering how the orders actually trade, doesn't order
+consistently keep coming back at a level.
+
+128
+00:08:32,750 --> 00:08:35,550
+如果你看到了，那么它所展示的就是力量的象征。
+If you see that, then what it's showing you is a sign of
+strength.
+
+129
+00:08:35,830 --> 00:08:39,090
+在那一级买家的需求明显很大
+There's clearly quite strong demand to buy at that level.
+
+130
+00:08:39,770 --> 00:08:43,610
+所以，直到这个标书我使用在这个例子去，
+So until that bid I'm using in this example goes,
+
+131
+00:08:44,150 --> 00:08:46,070
+这一水平仍将相当强劲。
+that level will still remain quite strong.
+
+132
+00:08:46,290 --> 00:08:50,310
+所以重新加载一个位置显示市场有一点点力量。
+So that reloading of a position shows a bit of strength in the
+market.
+
+133
+00:08:50,950 --> 00:08:51,130
+相反，
+Conversely,
+
+134
+00:08:51,810 --> 00:08:54,820
+如果你接到追逐市场的订单
+if you get orders chasing the market,
+
+135
+00:08:55,590 --> 00:08:56,910
+这有点绝望。
+This is shown a bit of desperation.
+
+136
+00:08:58,170 --> 00:09:03,190
+人需要得到填满和他们愿意仅仅去任何价格以确保他们得到他们的
+People need to get filled and they're willing to just go to any
+price to make sure they get their
+
+137
+00:09:03,190 --> 00:09:03,490
+填满。
+fill.
+
+138
+00:09:04,570 --> 00:09:09,450
+这显示出有点绝望，也表明市场很可能被推到
+This shows a bit of desperation and also shows the market is
+quite possibly being pushed beyond
+
+139
+00:09:09,450 --> 00:09:12,380
+它需要达到的水平，在这种情况下...
+levels that it needs to be at, in which case...
+
+140
+00:09:12,650 --> 00:09:18,430
+等那些急迫的订单一满满等他们一追上市场
+As soon as that sort of rush of orders has got filled, as soon as
+they've chased the market and got
+
+141
+00:09:18,430 --> 00:09:25,110
+通常你会看到市场重新回到市场很明显，这只是一个命令尝试和执行
+their fill, often you'll see the market come back as clearly it
+was just an order to try and execute
+
+142
+00:09:25,110 --> 00:09:29,230
+a 职位。这本来可能是需要离开职位的经纪人。
+a position. This could have been a broker needing to get out of
+position.
+
+143
+00:09:29,990 --> 00:09:32,850
+任何动作都可能停止
+It could have been any sort of moves. It could have been stops as
+well.
+
+144
+00:09:33,050 --> 00:09:34,490
+你可以看到这里，你看到它非常快。
+You see this where you see it very fast.
+
+145
+00:09:35,210 --> 00:09:39,090
+价格不断下跌，这通常也是一种绝望的举动。
+Cutting through of prices. Again, this is usually a desperation
+type move.
+
+146
+00:09:39,530 --> 00:09:43,990
+停止和这些类型的移动一般都是这一点一般是相反的。
+Stops and these type of moves generally, and that is the point
+generally do reverse.
+
+147
+00:09:44,170 --> 00:09:48,670
+所以当你们开始在梯子上看到越来越多的东西时，注意这些图案。
+So watch out for these patterns as you start watching more and
+more stuff on the ladder.
+
+148
+00:09:49,950 --> 00:09:55,030
+再一次，如果你开始看到更多的贸易通过一个市场，这是一个信号，移动是
+Again, if you start seeing more trade going through a market,
+this is a signal that a move is
+
+149
+00:09:55,030 --> 00:09:56,630
+开始积累。
+beginning to build up.
+
+150
+00:09:56,790 --> 00:09:59,190
+市场势头有一点点改变的可能性
+There's more chance of a bit of a change in the market's
+momentum,
+
+151
+00:09:59,990 --> 00:10:00,830
+方向的更动
+more change of direction,
+
+152
+00:10:01,590 --> 00:10:07,310
+或从你所看到的更高水平上移动
+more chance of it breaking areas, breaking levels or moving away
+from levels as you see that greater
+
+153
+00:10:07,710 --> 00:10:11,930
+人们显然意识到，如果他们只是
+desire to hit market. People are clearly realizing they're not
+getting filled if they're just
+
+154
+00:10:11,930 --> 00:10:12,850
+服从他们的命令
+resting their orders.
+
+155
+00:10:13,980 --> 00:10:14,500
+最后，
+And finally,
+
+156
+00:10:15,490 --> 00:10:19,850
+如果你看到任何吸收在那里你应该看到加速度，这又是一个东西
+If you see any absorption where you should see acceleration, this
+again is something to be
+
+157
+00:10:19,850 --> 00:10:25,870
+考虑一下我在福利方面提出的一个等级点的有效性。
+considering. This going back to the validity of a level point
+that I made in the benefits.
+
+158
+00:10:26,990 --> 00:10:32,770
+如果你期望加速并开始看到实际吸收在那里你期望
+If you're expecting an acceleration and you start seeing actually
+an absorption where you expect
+
+159
+00:10:32,770 --> 00:10:34,490
+价格开始快速走动
+prices to start moving very quickly,
+
+160
+00:10:35,390 --> 00:10:39,450
+这说明你没有得到你所期待的模式类型
+what this is telling you is you're not getting the type of
+pattern that you were expecting from the
+
+161
+00:10:39,450 --> 00:10:42,470
+并给您一个退出行业的机会。
+chart and gives you the opportunity to get out of the trade.
+
+162
+00:10:42,940 --> 00:10:48,500
+在等待也许一丝蜡烛关闭前回来，把你挂在一边，然后确认
+Before waiting for perhaps a close of a candle to come back, put
+you offside and then confirm that
+
+163
+00:10:48,500 --> 00:10:53,620
+给了你这个机会可能只是出去或者至少亮光
+you are wrong on the trade. Gives you that chance perhaps just to
+get out or at least light in the
+
+164
+00:10:53,620 --> 00:10:58,740
+位置，如果它没有显示移动要继续要查看的特性。
+position if it's not showing the characteristics that you want to
+see for the move to continue.
+
+165
+00:10:59,460 --> 00:11:06,160
+所以，用这些想法，让我们去看看这些例子，并保持这些想法
+So with those things in mind, let's go and have a look at those
+examples and also keep these ideas
+
+166
+00:11:06,160 --> 00:11:11,440
+我们过去的时候，你会看到更多的例子，在以后的几天里。
+in mind as we go through. You'll see much more examples of this
+in some of the later days as well.
+
+167
+00:11:11,800 --> 00:11:12,760
+让我们开始吧。
+So let's crack on.
+
+168
+00:11:17,150 --> 00:11:24,290
+欢迎使用吸收模块价格阶梯分析，我们将在这里查看欧元币
+Welcome to the absorption module price ladder analysis, where
+we'll be looking at the Eurobund
+
+169
+00:11:24,290 --> 00:11:25,290
+第一，
+1st,
+
+170
+00:11:26,050 --> 00:11:27,910
+然后看看欧元股票，
+then looking at the Euro stocks,
+
+171
+00:11:28,850 --> 00:11:33,230
+我们将会在Bundund两场两场比赛中，吸收两场，
+and we'll be looking at two plays on the Bundund 2, absorption
+plays,
+
+172
+00:11:33,370 --> 00:11:38,590
+我们真正关注的是一个非常关键地区，也就是45年代，
+where we really look at a very key region, being the 45s,
+
+173
+00:11:38,690 --> 00:11:41,430
+46和47, 我们将从上下文来看待它。
+46s and 47s, and we'll be looking at it in context.
+
+174
+00:11:42,060 --> 00:11:47,800
+与梯子上将经历的数量和波动以及如何观察
+with the volume and volatility that will be going through on the
+ladder and how to observe various
+
+175
+00:11:47,800 --> 00:11:53,460
+模式类型类型。所以我要做的是，我要用四倍的时间来玩这个
+types of pattern. So what I'm going to be doing is I'm going to
+be playing this at four times the
+
+176
+00:11:53,460 --> 00:11:57,600
+开始速度，我们就可以到达关键区域，我们要分析。
+speed initially just so we can get to the critical region that we
+want to analyze.
+
+177
+00:11:58,300 --> 00:12:04,960
+然后我们再研究我们如何对待我们所有关于如何真正确定
+And then we'll be looking at how we approach all the rest of our
+videos of how to really determine
+
+178
+00:12:04,960 --> 00:12:07,520
+高概率吸收游戏。
+a high probability absorption play.
+
+179
+00:12:07,880 --> 00:12:09,640
+所以让我们开始寻找。
+So let's commence looking.
+
+180
+00:12:11,850 --> 00:12:18,070
+我们会监视这45 -47区域你可以看到异常点
+We'll be watching this 45 -47 area and you can see a rather
+anomaly
+
+181
+00:12:18,070 --> 00:12:24,350
+吸收区域是46 - 45 约9000份合同
+area of absorption being the 46 -45 where there's approximately
+9,000 contracts
+
+182
+00:12:24,350 --> 00:12:27,010
+被交易在这里。
+that have been traded over here.
+
+183
+00:12:27,170 --> 00:12:28,910
+让我提请你注意这一点。
+Let me just bring this to your attention.
+
+184
+00:12:29,730 --> 00:12:31,950
+我们来抽个抽吧
+Let's take a draw.
+
+185
+00:12:32,710 --> 00:12:36,830
+我们所看到的就是这里，这里的这个区域
+What we're looking at is right over here, this area over here.
+
+186
+00:12:37,150 --> 00:12:43,670
+如你所见这是44 45 46 但是这个45和46
+So as you can see, it's 44, 45, 46, but namely this 45 and 46
+
+187
+00:12:43,670 --> 00:12:44,390
+区域。
+region.
+
+188
+00:12:45,090 --> 00:12:49,770
+所以这就是我们非常非常密切地关注我们所看到的。
+So that's where we're keeping a very, very close eye on as we
+watched.
+
+189
+00:12:50,220 --> 00:12:54,720
+吸收中心。 现在请记住什么是最重要的当你在观看吸收的时候
+The absorption center. Now do remember what's very important when
+you are watching an absorption
+
+190
+00:12:54,720 --> 00:13:01,140
+了解市场的总体势头和速度，以及
+area is to know the general momentum and the velocity of your
+market and how
+
+191
+00:13:01,140 --> 00:13:04,380
+快速交换按每件价格发生。
+fast the exchange does happen at per price.
+
+192
+00:13:04,400 --> 00:13:07,880
+我还知道什么时候会有异常交易区
+I'm also knowing when there's an anomaly area of exchange.
+
+193
+00:13:08,580 --> 00:13:13,260
+当你观察异常交易区时，它肯定会打破市场。
+And when you observe that anomaly area of exchange, it definitely
+puts a break in the market.
+
+194
+00:13:13,700 --> 00:13:18,120
+当你看到断裂时，那么，什么类型的交易战略你将部署在
+And when you see that break, well, then what type of trading
+strategy are you going to deploy in
+
+195
+00:13:18,120 --> 00:13:18,980
+有效实现《公约》
+order to effectively
+
+196
+00:13:20,130 --> 00:13:24,210
+让我们再看看市场交易的情况
+So, let's have a look again and see how this market trades.
+
+197
+00:13:24,590 --> 00:13:28,670
+所以，我们现在观察到他们的潜力在它上，继续重新装载45s。
+So, we've observed now that their potential is on it, keeps on
+reloading the 45s.
+
+198
+00:13:28,750 --> 00:13:30,830
+你可以看到它一直在这里重新装货
+You can see it keeps on reloading here.
+
+199
+00:13:31,070 --> 00:13:33,750
+在45 -46年代我们刚跳到47岁
+At the 45 -46s, we've just jumped up to 47s.
+
+200
+00:13:34,290 --> 00:13:39,170
+再说一次，大约有9000份合同我们有一个错误的举动低于45码以下，
+Again, it's been about 9,000 contracts and we had a false little
+move below the 45s,
+
+201
+00:13:39,270 --> 00:13:39,790
+只是测试。
+just to test.
+
+202
+00:13:40,450 --> 00:13:41,590
+我们只是想看看
+We just wanted to see.
+
+203
+00:13:42,410 --> 00:13:48,970
+如果市场和你可以看到现在交易商正在46岁的地方下订单
+If the market and you can see now the trader is putting an order
+right in here at 46's.
+
+204
+00:13:49,170 --> 00:13:54,610
+观察一下一旦它通过45年代的交易我们在那里投入了530多块和600多块
+Observe that once it traded through the 45's and we put in a 530
+lot there and a 600 lot,
+
+205
+00:13:54,750 --> 00:13:57,630
+它又回到了价格之上
+it snapped straight back above the price again.
+
+206
+00:13:58,030 --> 00:14:02,050
+所以当它再次直直跌回到价格上方时，它自动告诉你，
+So the moment it snapped straight back above the price again, it
+automatically telling you that the
+
+207
+00:14:02,050 --> 00:14:03,670
+卖家真的在挣扎。
+sellers are really struggling.
+
+208
+00:14:04,240 --> 00:14:08,820
+他们确实在为将市场控制在低得多的地步而挣扎。
+They are really struggling to hold the market much below.
+
+209
+00:14:09,420 --> 00:14:14,980
+一开始我们注意到相当迅速的大量交换
+In the beginning we noticed a very large amount of exchange
+happening in fairly rapid
+
+210
+00:14:16,410 --> 00:14:22,090
+快速和快速的速度，确定在此情况下交易的批量数量
+Rapid pace and rapid pace being defined of how many lots have
+been traded in this instance per
+
+211
+00:14:22,090 --> 00:14:26,390
+第二。我们在这里看到的剧本是吸收剧本。
+second. So the play that we're looking at here is an absorption
+play.
+
+212
+00:14:27,030 --> 00:14:29,370
+模式类型是白天冰山的低位。
+The pattern type is a low of day iceberg.
+
+213
+00:14:29,790 --> 00:14:35,170
+所以永远要知道关键地区要么是高天天，要么是低天
+So always know at your critical areas, either your high or day or
+low day,
+
+214
+00:14:35,550 --> 00:14:41,890
+大量的体积看起来像什么或低量的体积看起来像什么
+what does a high amount of volume look like or what does a low
+amount of volume look like.
+
+215
+00:14:42,510 --> 00:14:44,970
+当你看到一个标记被交换，
+And when you see a mark being exchanged,
+
+216
+00:14:45,640 --> 00:14:51,560
+在邦德这个特定市场近一万个合同中
+Of almost 10,000 contracts in this specific market in the Bund,
+once it's traded from the highs to
+
+217
+00:14:51,560 --> 00:14:55,600
+你可以看到45和46年代的市场被封锁了
+the lows of day, and you see the market being blocked out of the
+45 and 46's.
+
+218
+00:14:57,460 --> 00:15:02,940
+我们打算执行一个潜在的交易策略叫做冰山合伙人
+We're looking to execute a potential trading strategy called the
+iceberg partner.
+
+219
+00:15:03,740 --> 00:15:07,840
+你和冰山合伙人要做的是分配你的弹夹尺寸
+And what you'll be doing with the iceberg partner is you're going
+to be distributing your clip size.
+
+220
+00:15:08,400 --> 00:15:13,160
+所以冰山合伙人是有效的，你会在冰山内部合作。
+So the iceberg partner is effectively, you're going to be
+partnering inside with the iceberg.
+
+221
+00:15:13,580 --> 00:15:18,120
+所以，你将把自己的位置放在你所看到的167.45和46的位置上
+So you're going to be positioning yourself where you're looking
+at the 167.45 and 46.
+
+222
+00:15:18,560 --> 00:15:21,940
+有可能是47号你会在这个区域散发你的剪辑
+And potentially the 47. And you'll be distributing your clip in
+this area.
+
+223
+00:15:22,420 --> 00:15:23,740
+现在，你对交易员的风险，有效，
+Now, you risk on the trader, effectively,
+
+224
+00:15:24,520 --> 00:15:30,810
+不应该比43码低，因为我们已经有一个小峰峰值在下面，市场崩溃了
+it shouldn't go lower than The 43, because already we had a
+little peak below and the market snapped
+
+225
+00:15:30,810 --> 00:15:35,730
+所以你就在这里监视这个区域
+straight back above. So you're watching this area here, watching
+this area over here.
+
+226
+00:15:35,830 --> 00:15:39,650
+你看，这里的地盘正在整理我们这里有四千三百块
+As you see, the lot's being curated. We had 4,300 lots over here,
+
+227
+00:15:39,710 --> 00:15:44,170
+这里还有近6000多块，市场为这次出价提供了条件。
+another almost 6,000 lots over here, as the market offers into
+this bid.
+
+228
+00:15:44,620 --> 00:15:46,800
+这边这个部分继续重新装货
+This bit over here keeps on reloading.
+
+229
+00:15:47,140 --> 00:15:48,820
+所以它消失了，但又重新装货。
+So it disappears but then reloads.
+
+230
+00:15:48,920 --> 00:15:52,840
+它消失和重新装载。所以它要么叫重新装货，要么叫冰山。
+It disappears and reloads. So it's either called a reloader or
+it's called an iceberg.
+
+231
+00:15:53,260 --> 00:15:59,560
+所以策略是一个冰山伙伴在那里你散发你的视频在45 -46年代
+And so the strategy is an iceberg partner where you distribute
+your clip on the 45 -46s and you're
+
+232
+00:15:59,560 --> 00:16:04,000
+雕塑在一、二、三滴之间可能还建了一个小核心位置
+sculpting between one, two, three ticks and maybe building one
+little core position.
+
+233
+00:16:04,320 --> 00:16:10,220
+这样你就可以把两块放进去，再加两块然后就为几滴滴子执行处决
+So you could put in two lot in, another two lot and then you're
+executing out for a couple of ticks.
+
+234
+00:16:10,780 --> 00:16:11,380
+所以记住
+So just remember
+
+235
+00:16:12,320 --> 00:16:16,200
+这就是你执行这个交易的方式，在那里你散发一个剪辑，
+That's how you want to execute this trade, where you're
+distributing a clip,
+
+236
+00:16:16,640 --> 00:16:21,760
+可能持有市场号召职位
+you're scalping a few as the market blips up and potentially
+holding a call position for the market
+
+237
+00:16:21,760 --> 00:16:23,680
+交易稍微高一点。
+to trade a little bit higher.
+
+238
+00:16:24,160 --> 00:16:27,140
+这就是你想要执行交易的方式
+And that's how you want to be executing a trade.
+
+239
+00:16:27,340 --> 00:16:29,360
+让我们看看这个交易是如何被执行的。
+So let's watch how this trade is being executed.
+
+240
+00:16:29,540 --> 00:16:33,600
+我们非常幸运看到这种交易在实时执行
+We're quite fortunate to see this trade being executed in a real
+time.
+
+241
+00:16:34,040 --> 00:16:39,780
+一旦经销商看到这种吸收他就会用两批的剪辑剪下来
+Once the trader has observed this absorption, he's clipping away
+with a clips of two lots.
+
+242
+00:16:40,240 --> 00:16:42,020
+现在让我们来看看这个。
+So now let's have a look at this.
+
+243
+00:16:42,600 --> 00:16:43,520
+这真的交易出来。
+This really trades out.
+
+244
+00:16:46,710 --> 00:16:48,630
+如你所见他在等着吃饱
+So, as you can see, he's waiting to get his full.
+
+245
+00:16:48,830 --> 00:16:54,160
+看，没了，训练得很多，但现在让我们看看
+Got his full now. Look here, it's gone. It's trained a lot
+offered, but let's watch now.
+
+246
+00:16:54,600 --> 00:17:00,820
+作为市场，你可以看到45年代之间的吸收在那里重新装货
+As the markets, you can see there's the absorption between 45s
+where the reloading
+
+247
+00:17:00,820 --> 00:17:03,240
+它发生时，它未能顺从到下滑。
+happens and it failed to follow through to the downside.
+
+248
+00:17:03,580 --> 00:17:08,540
+我们现在讨论过，我们来看看。所以现在，46岁时，我们想，
+Just what we discussed now, let's have a look. So it's turned a
+lot offered at 46s and we want to
+
+249
+00:17:08,540 --> 00:17:10,420
+看看冰山是否都保持了原状
+see if the icebergs all maintained itself.
+
+250
+00:17:10,680 --> 00:17:13,700
+现在它不见了，我们走了，它重新装满了46s。
+Now it's just gone, there we go, it's reloaded at 46s.
+
+251
+00:17:14,100 --> 00:17:16,200
+我们上楼了，现在有几滴滴子在旁边
+We've gone up now a couple of ticks on side,
+
+252
+00:17:16,960 --> 00:17:19,540
+三到四滴，麦克风边滑动，所以滑动。
+three or four ticks, mic side skilping, so just skilped.
+
+253
+00:17:19,880 --> 00:17:25,500
+在46岁的时候你会发现这个市场实际上继续更高一些
+At the 46's. Now, you'll see that this market actually continues
+a little bit higher.
+
+254
+00:17:26,180 --> 00:17:31,620
+首先，拖车刚刚进入吸收过程，剥皮了3个镜头。
+So in the first instance, the trailer just entered the
+absorption, scalped it for three takes.
+
+255
+00:17:32,160 --> 00:17:36,380
+但如果市场再次回到这里，你可以看到，它又回到了这里。
+But if the market comes back here again, as you can see, it's
+come back here again.
+
+256
+00:17:36,760 --> 00:17:42,020
+车上有6000块拖车在45号公路上越来越有攻击性了
+It's got 6,000 lots on it. The trailer's getting a little bit
+more aggressive over here at the 45's.
+
+257
+00:17:42,100 --> 00:17:46,340
+回来的通知，又回去了，已经买下
+The notice that came back down, went back again, has bought
+
+258
+00:17:47,160 --> 00:17:53,600
+两大，其实是雕塑，四大，雕塑两两分五十五分之二，现在去
+Two lots, actually sculpt, four lots, sculpt two out of 45s and
+now go
+
+259
+00:17:53,600 --> 00:17:57,820
+再说一遍现在已经吸收了很多了
+on site again. So again, already there's just a lot of absorption
+now.
+
+260
+00:17:58,710 --> 00:18:05,030
+吸收游戏可以从提供条件的高速度环境转移
+The absorption play can shift from high velocity environment
+where the offers are
+
+261
+00:18:05,030 --> 00:18:09,770
+被激烈地打中投标市场维持良好。
+being hit quite aggressively into the bid and the market holds up
+nicely.
+
+262
+00:18:10,630 --> 00:18:16,150
+现在，当市场真的开始向上移动并真正开始向上移动，
+Now, when the market really starts moving away and really starts
+moving towards the upside,
+
+263
+00:18:16,770 --> 00:18:23,450
+当市场开始向上向上向向上移动，如果上向下，速度
+so as the market starts moving towards the upside, if the up it
+comes back down and the velocity
+
+264
+00:18:23,450 --> 00:18:29,730
+与它所做的相比开始下降
+of the subtle what is going through the book start decreasing
+relative to what it was doing in
+
+265
+00:18:29,730 --> 00:18:33,710
+一审时，它首次开始45到46之间的交易。
+the first instance when it first started trading between 45 and
+46.
+
+266
+00:18:34,130 --> 00:18:39,920
+所以，我的意思是当有大约500大块穿过市场每30秒，
+So what I'm saying is when there were maybe 500 lots Going
+through the market per 30 seconds,
+
+267
+00:18:39,920 --> 00:18:44,560
+每一分钟500瓦。
+throws down to 500 watts per one minute.
+
+268
+00:18:44,940 --> 00:18:51,320
+卖家们慢慢开始失去力量和能力
+What we're going to set on the sellers are slowly starting to
+lose their power and the ability
+
+269
+00:18:51,320 --> 00:18:56,900
+来打出价而且，我的意思是，绝对打出价。
+to hit the bid and, I mean, to absolutely hit the bid.
+
+270
+00:18:57,040 --> 00:19:01,500
+所以，你在做什么在那个情况下，你开始说，好了，突然间这个市场是
+So what you're doing in that instance, you're starting to say,
+well, all of a sudden this market is
+
+271
+00:19:01,500 --> 00:19:06,440
+当它开始疲劳的时候，你购买时的信念水平
+tiring on the sell side. And as it starts tiring on the sell
+side, your conviction levels on the buy
+
+272
+00:19:06,440 --> 00:19:08,300
+侧开始实际增加 。
+side start actually Increasing.
+
+273
+00:19:08,640 --> 00:19:13,200
+所以首先，你被观察到在冰山上可能重新装货
+So in the first instance, you're observed that there's a
+potential reload on Iceberg,
+
+274
+00:19:13,340 --> 00:19:17,520
+但一旦卖方开始减速他就开始说
+so you're more scalping. But then once the seller starts slowing
+down, he starts saying, well,
+
+275
+00:19:17,620 --> 00:19:19,380
+买主有可能赢得这场战争
+potentially the buyer is going to win this battle.
+
+276
+00:19:19,840 --> 00:19:23,820
+在这个例子中，市场实际上可以开始旋转与销售商相比要高得多，
+And in that instance, the market can actually start rotating a
+lot higher as the sellers,
+
+277
+00:19:23,820 --> 00:19:27,140
+至少这回合，开始放弃。
+for at least this round, start giving up.
+
+278
+00:19:27,280 --> 00:19:31,360
+所以我们要开始观察如何开始交易。
+So we're going to start watching how this really starts trading
+out.
+
+279
+00:19:32,110 --> 00:19:35,810
+让我们继续观察吧
+So let's have a look as we continue watching.
+
+280
+00:19:36,840 --> 00:19:38,640
+正在监视这片区域
+Watching this area now over here.
+
+281
+00:19:39,020 --> 00:19:41,000
+所以，我们吸收了46个
+So we've got, been absorbed the 46.
+
+282
+00:19:41,580 --> 00:19:46,560
+你可以看到随着买家开始向上移动活动开始减慢
+You can see the activity has started to slow down as the buyers
+now start really moving upwards
+
+283
+00:19:46,560 --> 00:19:49,240
+沿着价格阶梯，开始上页。
+along the price ladder, start moving up the page.
+
+284
+00:19:49,400 --> 00:19:55,670
+很明显，我们有近1万5千份合同交易在46
+And you can see, look how, ops. Obviously, we have almost 15,000
+contracts trading at 46
+
+285
+00:19:55,670 --> 00:20:01,990
+45. 清晰的冰山，清晰的潜在体积切片顺序，
+and 45. So a clear iceberg, a clear potential volume slice order,
+
+286
+00:20:02,390 --> 00:20:05,810
+不是潜在的时间切片顺序，而是体积切片和冰山。
+not a potential time slice order, but a volume slice and an
+iceberg.
+
+287
+00:20:06,210 --> 00:20:09,350
+交易策略就是加入你所观察的冰山
+And so the trading strategy is you join the iceberg that you
+observe.
+
+288
+00:20:09,870 --> 00:20:12,870
+或者如果你是矮的，你开始离开你的位置。
+Or if you're a short, you start exiting your position.
+
+289
+00:20:13,430 --> 00:20:20,000
+了解你在哪里看到冰山高高或低的一天
+So ready, very key. To understand where you observe an iceberg at
+a high or a low of a day and
+
+290
+00:20:20,000 --> 00:20:23,000
+它帮助你更有效地管理你的职位。
+it helps you manage your position a lot more effectively.
+
+291
+00:20:23,810 --> 00:20:28,970
+所以我们现在要做的是把我们的观察转移到欧洲毒理学上
+So what we're going to do now, we're shifting our observation to
+the Eurostox.
+
+292
+00:20:29,150 --> 00:20:33,190
+你可以看到，只是短短在这里的欧洲毒剂，它会是另一个模式，我们将去
+You can see, just gone short here on the Eurostox, it's going to
+be another pattern that we're going
+
+293
+00:20:33,190 --> 00:20:37,170
+在欧罗斯托克斯的顶峰交换我们的吸收模式
+to be trading our absorption pattern at the high of day in the
+Eurostox.
+
+294
+00:20:37,410 --> 00:20:39,750
+这就是我们所看到的。
+Now, here is what we're looking at.
+
+295
+00:20:40,150 --> 00:20:44,330
+所以在欧罗斯托克斯，我们正研究高白天的吸收。
+So in the Eurostox, we're looking at an absorption at the high of
+day.
+
+296
+00:20:44,630 --> 00:20:48,910
+记住，你总是知道什么是吸收在高高或低低的一天是什么。
+Remember, you always know what an absorption at the high of day
+or the low of day is.
+
+297
+00:20:49,450 --> 00:20:52,570
+当你非常了解你的市场时
+When you understand your market intrinsically well.
+
+298
+00:20:53,090 --> 00:20:59,310
+因此，在石油市场，可能有300个大和400个大被分配在
+And so, in the oil market, it might be a 300 lot and a 400 lot
+being distributed at the high of
+
+299
+00:20:59,310 --> 00:21:04,090
+欧元股票在7到1万块之间
+day. In the Euro stocks, it's between 7 to 10,000 lots.
+
+300
+00:21:04,730 --> 00:21:08,570
+所以通过你的观察，通过你的杂志，当你看着你的市场日，
+So through your observations, through your journalising, as you
+watch your markets day in,
+
+301
+00:21:08,690 --> 00:21:13,230
+每天出去，你开始开始理解你市场的具体个性。
+day out, you start getting to understand the specific personality
+of your market.
+
+302
+00:21:13,530 --> 00:21:17,370
+当你开始了解自己市场的具体个性时你知道什么是
+And whilst you start understanding the specific personality of
+your market, you know what a
+
+303
+00:21:17,370 --> 00:21:19,090
+潜在的强大的冰山是。
+potential strong iceberg is.
+
+304
+00:21:19,150 --> 00:21:24,610
+并且考虑到市场拍卖订单的速度以及即将到来的订单
+And given the speed that the market is auctioning the orders and
+the orders that will be being
+
+305
+00:21:24,610 --> 00:21:30,890
+你可以更有信心地执行因为你理解你的
+traded on the book, you're able to execute a lot more confidently
+because you understand your
+
+306
+00:21:30,890 --> 00:21:34,730
+市场性格，所以我们又在找一个冰山合伙人
+market personality. So what we're looking for here again is an
+iceberg partner.
+
+307
+00:21:35,630 --> 00:21:37,530
+我们正在寻找一个冰山，一部分和分布。
+We're looking for an iceberg, part and distribution.
+
+308
+00:21:38,770 --> 00:21:42,730
+市场环境规模很大，转向低拍卖活动。
+The market environment is high volume, moving to low auction
+activity.
+
+309
+00:21:43,490 --> 00:21:48,430
+我的意思是，首先，首先，有大量的密集体积正在经历。
+So what I mean by that is, firstly, there's a lot of intense
+volume that's going through.
+
+310
+00:21:48,710 --> 00:21:52,630
+在那个阶段，你可能实际上等待因为V -POC已经转移，
+At that stage, you might actually wait because the V -POC has
+shifted,
+
+311
+00:21:52,790 --> 00:21:57,110
+或V -控制点，指控制量点（成交量控制点）
+or V -POC, meaning the volume point of control,
+
+312
+00:21:57,670 --> 00:21:59,650
+数量最多的交易领域。
+where the most area of volume has been traded.
+
+313
+00:21:59,950 --> 00:22:02,630
+因此大部分交易领域已经向上发展。
+So the most area of volume been traded has moved towards the
+upside.
+
+314
+00:22:03,570 --> 00:22:07,630
+随着订单交易量的速度
+And as it's moved towards the upside, With the volume velocity on
+the orders being traded,
+
+315
+00:22:08,590 --> 00:22:09,730
+以侵略的方式继续这样做，
+continues that in an aggressive manner,
+
+316
+00:22:10,410 --> 00:22:15,610
+冰山可能开始放弃他的地位市场可能继续向上倾斜
+the iceberg might start giving up his position and the market
+could continue towards the upside.
+
+317
+00:22:16,310 --> 00:22:22,190
+所以最好的交换方式就是看到冰山吸收和重新装填
+So the best way to trade this is you see the iceberg and the
+absorption happening or the reloading
+
+318
+00:22:22,190 --> 00:22:27,430
+突然间购买的侧边活动开始减少
+happening on the off the side, but then all of a sudden the buy
+side activity starts decreasing in
+
+319
+00:22:27,430 --> 00:22:30,270
+拍卖活动开始减少
+activity and the auctioning starts decreasing.
+
+320
+00:22:30,550 --> 00:22:33,430
+当你注意到拍卖速度开始下降的时候
+The moment you notice that the auctioning speed starts
+decreasing.
+
+321
+00:22:34,300 --> 00:22:39,180
+然后你知道吸收器开始赢得战斗，这就是你开始实际上
+Then you know that the absorber is starting to win the battle,
+and that's when you start actually
+
+322
+00:22:39,180 --> 00:22:44,900
+所以，你又想看什么，首先你想观察吸收器
+entering your trade. So what, again, you want to see, first you
+want to observe the absorber,
+
+323
+00:22:45,120 --> 00:22:47,520
+一旦你看见吸收器或冰山
+and once you observe the absorber or the iceberg,
+
+324
+00:22:48,180 --> 00:22:53,660
+相对汇率的相对汇率
+you want to see the velocity exchange on the prices start
+decreasing, the relative rate of exchange
+
+325
+00:22:53,660 --> 00:22:56,880
+交易开始减少，我们在这里寻找的东西
+start decreasing. And the trade, what we're looking for over
+here,
+
+326
+00:22:57,670 --> 00:23:01,770
+因为我们在找雕塑，你是风险管理一、二、三滴
+As we're looking for a sculpt, you're risk management, one, two,
+three ticks.
+
+327
+00:23:02,290 --> 00:23:07,610
+事实上，你的奖赏管理是在寻找82年代的低量节点
+Your reward management is, in fact, you're looking for the low
+volume node here at the 82s.
+
+328
+00:23:08,070 --> 00:23:13,890
+随着市场开始交易，你想知道市场是如何开始向这个方向回转的
+And as the market starts trading, you want to see how the market
+starts trading back towards this
+
+329
+00:23:13,890 --> 00:23:18,150
+年年区域。让我们来看看这个是如何继续交易的。
+area of year. So let's have a look how this continues to trade.
+
+330
+00:23:19,200 --> 00:23:23,160
+所以我们在看AT9,你可以看到，好吧
+So we're looking at the AT9s and you can see, okay,
+
+331
+00:23:23,160 --> 00:23:28,540
+我们还在AT9上被重新上市冰山上被重新下市是否有一万块
+we still get re -offed at the AT9s, gets re -offed at the
+iceberg, is there 10,000 lots being
+
+332
+00:23:28,540 --> 00:23:33,380
+在AT9上充电并不断改变，但突然发生的事情，
+charged at the AT9s and keeps on changing, but all of a sudden
+what is happening,
+
+333
+00:23:33,940 --> 00:23:37,500
+出价是一成五成又是一成
+that the bids are one lot, five lot on the bid, one lot again.
+
+334
+00:23:37,890 --> 00:23:42,450
+办公室里挣扎着或者是更强大一点 88岁的时候这里有一笔小买卖
+Really struggling in the office or a little bit stronger, there
+is a bit of a buy here at 88,
+
+335
+00:23:42,710 --> 00:23:46,550
+但是一旦他走出了道路如果他不能抬起89年代
+but once he steps out the way and if he can't lift the 89s,
+
+336
+00:23:46,890 --> 00:23:50,750
+然后它会开始开始说你可以突然看到一点点还在尝试
+well then it's going to start to say you can see all of a sudden
+the bit is still trying to
+
+337
+00:23:50,750 --> 00:23:55,250
+继续，700多条路已经过去，但又重新装货了
+maintain. There we go, 700 lots are gone through but the offer
+reloads again.
+
+338
+00:23:55,790 --> 00:23:59,630
+重新装货，他把一个不错的固态立木在那里另外800多块。
+Reloads and he puts a nice firm stump on there of another 800
+lots.
+
+339
+00:24:00,460 --> 00:24:06,720
+在这里损失了500美元出价还在努力向上走我们只是
+$500 loss over here and the bid is still struggling to go towards
+the upside and we're just
+
+340
+00:24:06,720 --> 00:24:11,900
+慢慢地观察。我们想看到的是你看到这个绿盒子和白盒子。
+slowly observing. What we want to see is you see this green box
+here and the white box.
+
+341
+00:24:12,260 --> 00:24:16,260
+你想看到这个速度开始减速因为当它开始减速的时候
+You want to see this speed start slowing down because the moment
+it starts slowing down,
+
+342
+00:24:16,400 --> 00:24:20,760
+拍卖市场理论表明拍卖市场开始减慢市场会想要拍卖
+the auction market theory suggests that as it starts slowing
+down, the market will want to auction
+
+343
+00:24:20,760 --> 00:24:25,580
+当我们看这里时市场一旦开始
+towards the other side. And as we watch over here, the market,
+once it starts,
+
+344
+00:24:25,960 --> 00:24:29,660
+我们讨论的时候速度真的减慢了
+it's really slowing down on the velocity as we discuss it.
+
+345
+00:24:29,710 --> 00:24:33,070
+在上一个市场速度模块中，我们真的
+In the previous module of market velocity, we really
+
+346
+00:24:33,890 --> 00:24:39,250
+开始看到市场，可能回落到V82。
+Starts seeing the market, potentially moving back down towards
+the V82.
+
+347
+00:24:39,570 --> 00:24:43,250
+所以，仍然在看它。所以，交易商现在，仍然坚持他的AD线，因为他喜欢
+So, still watching it. So, the trader at the moment, still
+holding his AD lines, because he's liking
+
+348
+00:24:43,250 --> 00:24:48,370
+他喜欢每次买家向AD线走来
+what he's seeing in AD lines. He's liking every time the buyer
+steps up towards AD line,
+
+349
+00:24:48,770 --> 00:24:51,030
+突然间，AD8失踪了
+he re -offers. Now, all of a sudden, the AD8s have disappeared.
+
+350
+00:24:51,670 --> 00:24:56,390
+现在，我们看看AD8的退缩了但他没有接受多少AD线
+So, now, we'll look at the AD8s have stepped back in, but he's
+not taking much of AD line.
+
+351
+00:24:56,930 --> 00:25:00,170
+AD线仍然坚固，现在，我们刚刚让它迅速走动
+AD line is still standing firm. Now, we've just had it gone
+quickly,
+
+352
+00:25:00,990 --> 00:25:03,680
+这里还有一些尺寸
+bit over. There's still some size here.
+
+353
+00:25:03,860 --> 00:25:05,900
+交易员们仍然坚持着他的AT9
+The traders still holding onto his AT9s.
+
+354
+00:25:06,580 --> 00:25:09,820
+这种贸易的风险可能发生在92年代
+The risk on this trade will potentially be at the 92s,
+
+355
+00:25:10,660 --> 00:25:14,880
+123秒，也许可以短一个但AT9再次保持固定。
+123 ticks, might be able to get a short but again the AT9s holds
+firm.
+
+356
+00:25:15,100 --> 00:25:17,900
+我们现在有两万份合同在88岁交易
+We've now had 20,000 contracts traded at 88.
+
+357
+00:25:18,520 --> 00:25:24,750
+我们有... 七千美金十三千美金合约交易以八千美金和六千美金以八千美元
+We've had... $7,000, $13,000 contract trade at $8,000 and $6,000
+contract trade at $8,000.
+
+358
+00:25:24,850 --> 00:25:27,930
+我的意思是，大量的量交易在这里。
+I mean, a significant amount of volume trading up here.
+
+359
+00:25:28,470 --> 00:25:32,550
+总会有麻烦的点。它总是能够收集哪里的麻烦点，
+And there's going to be a pinch point. It's always the ability to
+collect where the pinch point,
+
+360
+00:25:32,630 --> 00:25:36,690
+如果市场开始交易
+where the buyers will start feeding the pain. If the market
+starts trading, you know,
+
+361
+00:25:37,070 --> 00:25:38,990
+可能低于7.86美元。
+below $7.86, it will might.
+
+362
+00:25:39,530 --> 00:25:43,750
+买家们可能开始向这个低于数量模式的掩护
+The buyers will... Potentially start covering back towards this
+below volume mode.
+
+363
+00:25:44,190 --> 00:25:46,390
+再一次，AD线和90年代继续坚持下去。
+So again, AD lines and 90s keep on holding.
+
+364
+00:25:46,850 --> 00:25:49,230
+正如你所看到的，随着视频的继续。
+And as you see, as this video continues.
+
+365
+00:25:50,090 --> 00:25:53,890
+你会慢慢开始看到梯子上的速度和音量
+You'll slowly start seeing the velocity and volume on the ladder,
+
+366
+00:25:53,890 --> 00:25:56,450
+开始减速了
+really starting to slow down.
+
+367
+00:25:56,930 --> 00:26:02,070
+当我开始减速，开始暗示卖方开始赢得这场战斗。
+And as I start slowing down, start suggesting that the seller is
+starting to win at this battle.
+
+368
+00:26:02,550 --> 00:26:06,770
+我们还在看 89个锯子持枪 88个继续
+And we're still watching, 89 saw holding, 88s keeps on,
+
+369
+00:26:06,850 --> 00:26:09,250
+所以这是88和89的战斗
+so this is battle between 88s and 89s.
+
+370
+00:26:09,570 --> 00:26:13,670
+但是因为速度正在放慢，它开始真的，你知道，
+But because the velocity is slowing down, it's starting to
+really, you know,
+
+371
+00:26:13,770 --> 00:26:17,350
+88年代首次试图接受这个提议
+for the first time now, the 88s are trying to hold the offer.
+
+372
+00:26:17,590 --> 00:26:19,590
+你瞧，88年代的人来了，拿着
+You see now the 88s are coming and holding.
+
+373
+00:26:19,820 --> 00:26:22,660
+我们在那里提供了更多公司 87号已经撤了
+We offer a lot more company there. 87's have been taken out now.
+
+374
+00:26:23,080 --> 00:26:27,360
+88年代，87年代，现在，我们是不是要得到一点点更多的痛苦向下边？
+So the 88's, 87's, now are we going to get a little bit more pain
+towards the downside?
+
+375
+00:26:28,200 --> 00:26:32,260
+86号要被干掉吗？
+Are 86's going to be taken out? I'm doing almost a horse
+commentary for you right here,
+
+376
+00:26:32,620 --> 00:26:35,900
+但是我们可以开始看到86号已经被取走了
+but we can start seeing that the 86's have been taken out.
+
+377
+00:26:36,020 --> 00:26:38,240
+85号已经拆了
+The 85's have been taken out.
+
+378
+00:26:38,780 --> 00:26:43,320
+随着市场慢慢向...
+And as the market slowly starts moving towards the...
+
+379
+00:26:52,330 --> 00:26:56,790
+所以这其实是吸收游戏的两个关键插图
+So that's a really two key illustrations of absorption plays,
+
+380
+00:26:57,390 --> 00:27:00,130
+一天中，一个在欧罗斯特克斯，一个在日中，一个在邦德，在日中。
+one in the Eurostox at the high of day, one in the Bund at the
+low of day.
+
+381
+00:27:00,210 --> 00:27:03,490
+你可以看见现在的邦德，已经向上向52。
+You can see at the Bund now, has moved up towards the 52.
+
+382
+00:27:03,790 --> 00:27:09,550
+所以两个非常美丽的吸收游戏如何雕塑和交易以及如何
+So two really beautiful absorption plays and how to sculpt and
+trade around them and how to
+
+383
+00:27:09,550 --> 00:27:09,810
+潜在
+potentially
+
+384
+00:27:10,510 --> 00:27:16,970
+构建一个核心位置。 这对于如何定位潜在的批量切片非常重要
+Build a core position. And this is a really important on how to
+position on potential volume slice
+
+385
+00:27:16,970 --> 00:27:20,350
+冰山搭档的表演命令
+orders on iceberg partner plays.
+
+386
+00:27:39,090 --> 00:27:41,950
+好了，伙计们，我们这里是脚座近。
+All right guys, what we've got here is the foot seat close.
+
+387
+00:27:42,110 --> 00:27:45,650
+这是月底结束。 通常你期望看到相当多的波动。
+This is the month end close. Usually you expect to see quite a
+bit of volatility.
+
+388
+00:27:46,130 --> 00:27:49,770
+你一般都期望看到我们已经很短的时间头部有动静
+You generally expect to see a move down into our heads while
+we're already short.
+
+389
+00:27:50,370 --> 00:27:54,170
+有点先发制人，是的这是最后五分钟了
+A little bit preemptive, yes. This is the last five minutes as
+well.
+
+390
+00:27:54,350 --> 00:27:56,550
+从25岁到半岁
+So from 25 past until half past.
+
+391
+00:27:57,070 --> 00:28:00,470
+现在你要找的不是被动进入更积极
+Now what you're looking for is less of that passive entry and
+more aggressive.
+
+392
+00:28:00,470 --> 00:28:06,680
+你可以看到，你可以看到报价很快的到来然后当市场投标后
+What you can see here is you see the offers coming very quickly
+and then as the market bids back up
+
+393
+00:28:06,680 --> 00:28:13,010
+你就会看到报价被维持投标就消失了所以你就再也见不到了
+to them, you then see the offers hold and you see the bids
+disappear so you don't see any more
+
+394
+00:28:13,010 --> 00:28:15,790
+随着市场回升，买入这些报价。
+buying into those offers as the market comes back up.
+
+395
+00:28:16,230 --> 00:28:19,330
+所以我们已经从62年下降到57年
+So we've already moved down from 62s down to 57s.
+
+396
+00:28:19,780 --> 00:28:26,320
+再一次，你开始看到这些提议以40岁，50岁，60岁以57岁到59岁的速度出现。
+And again, you start seeing those offers come in look at 40s,
+50s, 60l coming in at 57s up to 59s.
+
+397
+00:28:26,680 --> 00:28:27,880
+这些人都想被填满。
+These all want to get filled.
+
+398
+00:28:30,210 --> 00:28:34,830
+你需要考虑的是如果你是想卖掉很多东西的人
+what you need to be thinking about is if you're someone who wants
+to sell quite a lot,
+
+399
+00:28:36,290 --> 00:28:41,810
+市场没有如此迅速的移动你可以坐在那里
+in the more passive areas where the market wasn't moving so
+quickly, you could sit there and just
+
+400
+00:28:41,810 --> 00:28:45,050
+继续重新上载我们前一段视频中看到的报价。
+continue to reload the offer that we saw in the previous video.
+
+401
+00:28:45,510 --> 00:28:50,450
+你看到人们只是慢慢地添加和添加和增加出价，他们得到了他们的填充。
+You saw people just slowly adding and adding and adding to the
+offer and they got their fill.
+
+402
+00:28:50,970 --> 00:28:55,170
+现在，如果市场移动更积极一点，更快一点，
+Now, if the market is moving a little bit more aggressively, a
+little bit faster,
+
+403
+00:28:56,420 --> 00:28:57,840
+你不一定想成为
+you don't necessarily want to be
+
+404
+00:28:58,990 --> 00:29:04,870
+体重过长，但同样，如果你卖，如果你继续只是打市场并保持
+Weighting too long, but equally, if you're selling, if you
+continue to just hit market and keep
+
+405
+00:29:04,870 --> 00:29:10,010
+卖到市场市场，每次卖到市场都把它推下去最终人们会棉花到
+selling into the market and driving it down every time you sell,
+eventually people will cotton onto
+
+406
+00:29:10,010 --> 00:29:14,890
+你会看到很多投标会消失并且人们不再接受你的销售
+this and you'll see a lot of the bids will disappear and people
+won't take your selling anymore,
+
+407
+00:29:15,270 --> 00:29:17,690
+意思是你们要卖得低得多
+meaning that you'll have to sell so much lower.
+
+408
+00:29:19,190 --> 00:29:23,610
+所以这个想法是，你会看到，你看到一点点销售，这就是为什么我们一直看到
+So the idea is what you'll see is you see a little bit of selling
+and this is why we keep seeing the
+
+409
+00:29:23,610 --> 00:29:25,590
+市场回流到54年代
+market drift back up to fifty -fourths.
+
+410
+00:29:26,270 --> 00:29:28,590
+起初我们看到向后退到56
+Initially we saw the drift back up to fifty -six.
+
+411
+00:29:29,320 --> 00:29:34,400
+但现在它又回到了54年代，当它回到了那里，你开始看到报价来了
+But now it's drifting back up to 54s, and as it gets back up
+there, you start seeing the offers come
+
+412
+00:29:34,400 --> 00:29:37,420
+他们又握着那四十个，五十个大块
+back and they hold those 40s, 50 lots again.
+
+413
+00:29:39,270 --> 00:29:41,330
+你看，一个交易正在得到走出一点点在这里。
+You see that a trade is getting out of a little bit here.
+
+414
+00:29:41,880 --> 00:29:46,220
+市场又回到了市场发现你看不到更多的人去市场了
+The market comes back up and notice you don't see any more people
+hitting markets,
+
+415
+00:29:46,580 --> 00:29:47,320
+很小的尺寸。
+very small size.
+
+416
+00:29:48,610 --> 00:29:51,870
+再说一次，回到54年代，报价又开始再次出现。
+And again, back up to 54s, the offer starts to come in once
+again.
+
+417
+00:29:52,450 --> 00:29:53,910
+这就是你卖的机会
+And that's your opportunity to sell.
+
+418
+00:29:54,700 --> 00:29:56,340
+因此，我们在这里认识到了某种模式。
+So we recognize a bit of a pattern here.
+
+419
+00:29:57,350 --> 00:30:03,130
+在如何进入贸易而不是销售方面，您可以如何进入贸易，而不是随着报价开始出现而出售。
+In terms of how you can enter a trade rather than sell as the
+offers start coming in and as the
+
+420
+00:30:03,130 --> 00:30:05,790
+市场开始崩盘，等待它反弹
+market starts coming off, wait for it to bounce.
+
+421
+00:30:06,010 --> 00:30:08,830
+你看到51分的报价被提拔了
+You see left an offer there at 51 is actually pulled up.
+
+422
+00:30:10,280 --> 00:30:14,800
+你可以在那些市场一直充斥的地方留下一份报价
+You can leave an offer at those areas where the market keeps
+bouncing up to.
+
+423
+00:30:15,550 --> 00:30:17,210
+我们现在看的是51
+So we're now looking at 51s.
+
+424
+00:30:18,270 --> 00:30:23,170
+注意时间，所以我们已经有三个蜡烛出现在页面上，所以我们进入了
+Keep aware of the time, so we've already had three candles coming
+down the page, so we're into the
+
+425
+00:30:23,170 --> 00:30:26,270
+持续两分钟否则我们就要接近最后两分钟了
+last two minutes now, or we're approaching the last two minutes.
+
+426
+00:30:26,770 --> 00:30:30,690
+这里一般是您看到音量的地方，注意图表上的底部直方图 。
+This is where generally you see the volume, watch the bottom
+histogram on the chart.
+
+427
+00:30:31,310 --> 00:30:35,350
+你看音量开始开始加速，你开始看到动作越来越快了一点，
+You see the volume start picking up, you start seeing the moves
+getting a little bit faster and a
+
+428
+00:30:35,350 --> 00:30:36,130
+更积极一点
+little bit more aggressive.
+
+429
+00:30:37,450 --> 00:30:42,250
+所以我们现在更进一步注意每次我们弹出时都无法到达51岁
+So we're now coming off further and notice every time we bounce
+we're not getting even to those 51s
+
+430
+00:30:42,250 --> 00:30:42,410
+现在
+now.
+
+431
+00:30:43,840 --> 00:30:49,580
+当月末同样结束的时候，即使在动荡的时期，也确实能保持思想水平。
+When it's month end as well, even during volatile times, do keep
+in mind levels.
+
+432
+00:30:50,000 --> 00:30:52,600
+你可以在图表上看到，我们达到了47岁之前的低点。
+You can see on the chart, we've reached that previous low at 47.
+
+433
+00:30:53,640 --> 00:30:59,120
+再一次，你会看到，在这种快速的冲洗中，这就是你已经相当强大的动作
+And once again, you'll see in this quick flush up, this is where
+you've had quite a strong move
+
+434
+00:30:59,120 --> 00:31:01,380
+会有很多人在交易这个
+down. There will be a lot of people trading this anyway,
+
+435
+00:31:02,420 --> 00:31:04,360
+试图进入，利用这种波动。
+trying to get in, take advantage of that volatility.
+
+436
+00:31:04,860 --> 00:31:08,560
+你现在得到这个快速投标之后的47。
+And you're now getting this quick bid up after those 47s.
+
+437
+00:31:09,480 --> 00:31:13,140
+首先，这可能是有人愿意买下那个地区，但也是
+Firstly, this could be someone willing to buy that area, but also
+
+438
+00:31:14,270 --> 00:31:18,790
+你进入最后一分钟，眼中的交易员开始离开他们的位置。
+You move into the last minute, now that the seeing traders
+starting to exit their position.
+
+439
+00:31:19,090 --> 00:31:21,070
+所以现在任何流动资金
+So any liquidity that comes in now,
+
+440
+00:31:21,720 --> 00:31:26,700
+而不是更早地说它在哪里被击中然后它就会开始追逐市场下滑
+rather than earlier on where it was getting hit and then it would
+start to chase the market down.
+
+441
+00:31:27,310 --> 00:31:33,590
+任何流动资金任何出价来然后会更受打击现在人们尝试
+Any liquidity, any offers that come in and then going to get hit
+harder now as people try
+
+442
+00:31:33,590 --> 00:31:39,710
+并离开他们的位置。再次，你看到它降到45到45 并且我们得到快速的位高，
+and exit their positions. And once again, you see it down to 45s
+and we get that fast bit up and
+
+443
+00:31:40,430 --> 00:31:42,890
+你看不到那些标书现在被收回了
+you're not seeing those bids getting taken back out now.
+
+444
+00:31:43,330 --> 00:31:46,550
+再说一次，我们刚刚看到一阵急速上升这就是你期待看到的
+Again, we've just seen a rush up and this is what you expect to
+see.
+
+445
+00:31:46,670 --> 00:31:50,770
+有这样的波动，有双向动作到最后一分钟。
+There's this volatility, there's two -way action into that final
+minute.
+
+446
+00:31:52,100 --> 00:31:55,200
+如你所知，立场，人们开始相互交流。
+As you know, positions, people start becoming exchanged in both
+directions.
+
+447
+00:31:55,960 --> 00:31:58,440
+再一次，你可以看到，我们达到45
+Once again, you can see that we get to 45s.
+
+448
+00:31:59,200 --> 00:32:03,000
+你得到这个快速冲洗起来，44s, 和再次推升。
+And you get this quick flush up, 44s, and push up again.
+
+449
+00:32:03,240 --> 00:32:05,880
+很明显有人愿意买下它
+So clearly, there's someone willing to buy it.
+
+450
+00:32:06,000 --> 00:32:09,880
+即使这些几百个，他们追逐它，你注意到，它也被取出。
+And even these hundreds as they chase it down, you notice that
+that gets taken out as well.
+
+451
+00:32:10,540 --> 00:32:14,560
+这给了你一个线索现在也许你不想再坚持下去了
+This is giving you a clue now that you perhaps don't want to be
+trying to hold on to anymore.
+
+452
+00:32:15,280 --> 00:32:18,040
+是的，我们有相当短在底部和有点侵略性，
+Yes, we've got quite short at the bottom and a little bit
+aggressive,
+
+453
+00:32:19,410 --> 00:32:21,630
+但你不会再得到任何报酬了
+but you're not getting any pay for it again.
+
+454
+00:32:21,870 --> 00:32:27,000
+幸运的100倍被抢走。我们现在可以清楚地看到，市场不可能再进一步推了。
+That 100 luck gets taken. We can clearly see now that the market
+isn't likely to push any further.
+
+455
+00:32:27,600 --> 00:32:32,200
+我们也正进入最后一分钟所以现在该好好思考了
+We're right into the last minute as well, so this is now time to
+be thinking right.
+
+456
+00:32:33,030 --> 00:32:35,350
+我们能换一个吗？
+Can we get a reverse one? This is the expected move.
+
+457
+00:32:35,550 --> 00:32:36,970
+我们看到市场下滑，
+We've seen the market drive down,
+
+458
+00:32:37,900 --> 00:32:41,360
+所以，你知道，寻找快速的反转并移动到页面上。
+so you know looking for a quick reversal and move back up the
+page.
+
+459
+00:32:42,040 --> 00:32:46,740
+我们转过身，你可以看到蜡烛转过身来，我们现在已经过了市场近门，然后你
+We've turned, you can see the candles turn. We're now past the
+close of the market and then you
+
+460
+00:32:46,740 --> 00:32:51,500
+当那些短裤走出阵地时开始举行这次救援集会
+start to get this relief rally as those shorts get out of their
+positions and
+
+461
+00:32:52,380 --> 00:32:55,340
+冲破市场高点就会有一百多人追逐
+Smash the market higher, you then get a hundred lot chasing up.
+
+462
+00:32:55,600 --> 00:32:57,880
+也许这人还在试图保持原位
+Perhaps this is someone still trying to hold on to a position.
+
+463
+00:32:58,590 --> 00:33:03,790
+当他们追逐时，你正在寻找他们得到充填和市场倒转相当快
+As they chase it up, you're then looking for them to get filled
+and the markets come back off quite
+
+464
+00:33:03,790 --> 00:33:05,850
+很快，我们随时都会看到
+quickly, which we do see in any moment.
+
+465
+00:33:12,370 --> 00:33:17,590
+所以，我们在这里看到的是一个更具侵略性的价格行动。
+we go. So what we've seen here is a lot more of an aggressive
+type price action.
+
+466
+00:33:17,850 --> 00:33:22,170
+其它你想要在梯子上留意的东西当你看到那些快速的动作
+Something else you want to be watching out on the ladder for when
+you see those fast moves, those
+
+467
+00:33:22,170 --> 00:33:22,870
+连续连续
+continual
+
+468
+00:33:24,170 --> 00:33:29,390
+向市场下订单，他们取出下一个价格然后他们继续低价进来
+Putting orders into the market, they take out the next price and
+then they keep coming in at a lower
+
+469
+00:33:29,390 --> 00:33:33,770
+价格。 价格行动有些更具攻击性，并且有些东西你可以更快一点。
+price. There's some more aggressive type of price action and
+something where you can be a bit faster
+
+470
+00:33:33,770 --> 00:33:34,430
+市场。
+at market.

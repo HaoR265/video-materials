@@ -1,0 +1,5668 @@
+1
+00:00:01,130 --> 00:00:04,250
+这是你们可以交易的资产类别。
+So here's a run through of the asset classes that you can trade.
+
+2
+00:00:05,080 --> 00:00:07,380
+首先我们先看看资本市场
+We're going to first start off by having a look at the capital
+markets.
+
+3
+00:00:07,900 --> 00:00:12,100
+这些是股票和债券的市场，最终是公司的一个场所，
+These are the markets for stocks and bonds, ultimately a place
+for companies,
+
+4
+00:00:12,400 --> 00:00:13,380
+以筹集资金。
+governments to raise capital.
+
+5
+00:00:14,240 --> 00:00:15,300
+我们一会儿再谈这个
+We'll move on to that in a moment.
+
+6
+00:00:15,980 --> 00:00:17,780
+除此之外，我们将进入货币市场，
+Beyond that, we'll move on to currency markets,
+
+7
+00:00:18,740 --> 00:00:21,280
+可能你听过很多特别是在零售区
+probably something that you've heard a lot of, particularly in
+the retail space.
+
+8
+00:00:21,500 --> 00:00:23,780
+这是最促销的贸易产品。
+This is the most promoted product to trade.
+
+9
+00:00:24,290 --> 00:00:29,070
+之后，我们再去看看商品市场以及期货和选择
+Beyond that, we'll then go and have a look, finally, at commodity
+markets and futures and options,
+
+10
+00:00:29,070 --> 00:00:32,210
+最终你们将在那里交易。
+which ultimately is where you will actually trade.
+
+11
+00:00:34,030 --> 00:00:38,710
+因此，对未来和选择方案与基本市场的关系的理解显然非常清楚
+And so an understanding of how futures and options relate to the
+underlying market is obviously very
+
+12
+00:00:38,710 --> 00:00:39,130
+很重要的。
+important.
+
+13
+00:00:39,950 --> 00:00:43,550
+在这个范围内，我们将经历每一个市场的一些关键影响。
+Within this, we'll go through some of the key influences on each
+market.
+
+14
+00:00:43,830 --> 00:00:48,910
+每个市场各不相同，但你会看到一些非常常见的主题贯穿所有市场。
+Each market varies, but you'll see some very common themes that
+run throughout all of the markets.
+
+15
+00:00:49,490 --> 00:00:51,930
+我们还会看看谁特别利用市场
+We'll also have a look at who uses the markets in particular.
+
+16
+00:00:52,580 --> 00:00:54,320
+以及它们是如何相互联系的。
+And how they're all interlinked.
+
+17
+00:00:55,520 --> 00:01:01,160
+很难在不理解货币市场发生什么的情况下交换债券
+It's very difficult to trade say bonds without understanding
+what's going on in the currency market
+
+18
+00:01:01,160 --> 00:01:01,800
+例如。
+for example.
+
+19
+00:01:02,800 --> 00:01:06,980
+所以我们先看一看其中的一些然后我们再消除一些神话
+So we'll have a look through some of those and then we'll dispel
+a few myths.
+
+20
+00:01:07,220 --> 00:01:09,180
+这个行业有很多神话
+There's a lot of myths that go around in this industry.
+
+21
+00:01:09,860 --> 00:01:14,390
+有些事情你也许很想知道也许有些你觉得很傻
+And some of the things that you perhaps may have wondered,
+perhaps some of them you feel are silly
+
+22
+00:01:14,390 --> 00:01:18,970
+如果你有一个愚蠢的问题可能是因为没有人
+questions but they're not always. If you've got a silly question,
+chances are it's because no one
+
+23
+00:01:18,970 --> 00:01:20,030
+其他人也愿意问。
+else is willing to ask it.
+
+24
+00:01:21,770 --> 00:01:25,070
+同任何市场一样，资本市场以供求为基础。
+Like any market, capital markets are based on supply and demand.
+
+25
+00:01:25,410 --> 00:01:30,110
+在资本市场上，你有现金供应，然后对现金有需求。
+In the capital markets, you have a supply of cash and you then
+have a demand for cash.
+
+26
+00:01:30,610 --> 00:01:34,690
+供应来自个别的储蓄者超额现金的公司
+The supply comes from individual savers, companies who excess
+cash.
+
+27
+00:01:35,270 --> 00:01:38,350
+他们想让这工作，他们想赚点回报
+They want to put this to work. They want to earn some kind of
+return on it.
+
+28
+00:01:38,790 --> 00:01:42,530
+现金需求来自需要扩大生产以扩大生产的公司。
+The demand for cash comes from companies needing to expand to
+grow production.
+
+29
+00:01:43,390 --> 00:01:45,570
+所以市场就是这么运作的。
+So that's essentially how the markets work.
+
+30
+00:01:46,570 --> 00:01:47,870
+它们如何具体运作？
+How do they work specifically?
+
+31
+00:01:49,150 --> 00:01:51,610
+公司或政府基本上想借钱
+The company or government will essentially want to borrow money.
+
+32
+00:01:52,640 --> 00:01:56,410
+一个投资者，一个储蓄者，会借钱。
+And an investor, a saver, will lend the money.
+
+33
+00:01:56,790 --> 00:02:00,670
+所以当你把钱放进银行账户时，你实际上是把钱借给银行。
+So when you put your money in a bank account, you're essentially
+lending the money to the bank.
+
+34
+00:02:01,090 --> 00:02:02,770
+这就是为什么你得到一个利率回来。
+That's why you get an interest rate back.
+
+35
+00:02:03,450 --> 00:02:05,710
+所以让我们快速地看一看，分享从头开始。
+So let's have a quick look, shares to start with.
+
+36
+00:02:06,400 --> 00:02:11,460
+你有公司，他们想卖一些股票他们想扩张到亚洲
+You've got a company, they want to sell some shares, they want to
+expand into Asia,
+
+37
+00:02:11,900 --> 00:02:15,340
+他们想要开发新产品不管是什么，他们想要现金
+they want to develop a new product. Whatever it is, they want
+some cash.
+
+38
+00:02:15,760 --> 00:02:19,260
+因此，他们要放弃公司的所有权
+So to do that, they're going to give up a bit of ownership of the
+company.
+
+39
+00:02:19,520 --> 00:02:21,620
+你在龙穴看到过这种想法
+You've seen this on Dragon's Den, that kind of idea.
+
+40
+00:02:21,980 --> 00:02:26,630
+他们要把公司的所有权交给股票买主
+They're going to give up some ownership of the company to the
+buyer of the shares and also
+
+41
+00:02:27,870 --> 00:02:30,670
+随着它们的进步，你有机会获得红利。
+As they progress, chances are you may well get a dividend.
+
+42
+00:02:31,370 --> 00:02:35,970
+现在股票的买家，他们得到的是他们在一家公司拥有所有权，但是这也是
+Now the buyer of the shares, what they get is they get ownership
+in a company but this is also a
+
+43
+00:02:35,970 --> 00:02:39,410
+你不知道公司将来会怎样
+risk. You don't know how the company is going to fare in the
+future.
+
+44
+00:02:39,830 --> 00:02:42,950
+很明显如果你在公司买股票你觉得他们会做的很好
+Obviously if you're buying shares in a company, you think they're
+going to do quite well.
+
+45
+00:02:43,630 --> 00:02:49,850
+但基本上你承担的风险是你股票的价值会波动
+But you are essentially taking on a risk that the value of your
+shares is going to fluctuate and
+
+46
+00:02:49,850 --> 00:02:51,450
+你可能得到还是得不到红利
+you may or may not get a dividend.
+
+47
+00:02:52,370 --> 00:02:55,190
+作为回报，公司得到他们需要的现金
+In return, the company gets the cash that they need to
+
+48
+00:02:59,300 --> 00:03:05,640
+股票和债券的区别在于我们有债券
+The difference between shares and bonds is that we have a bond
+
+49
+00:03:05,640 --> 00:03:08,570
+你们是购买者，
+you are gaining as a buyer,
+
+50
+00:03:09,940 --> 00:03:13,140
+a 担保权益。
+a security and interest.
+
+51
+00:03:13,880 --> 00:03:18,560
+资产的安全性来自于你将得到偿还的事实
+The security of the asset comes from the fact that you're going
+to get repaid.
+
+52
+00:03:20,770 --> 00:03:26,130
+基本上，你会得到偿还你购买的债券金额
+Buy a bond. Essentially, you will get repaid the amount of money
+that you purchase that bond for at
+
+53
+00:03:26,130 --> 00:03:28,010
+未来预设的时间 。
+a preset time in the future.
+
+54
+00:03:28,430 --> 00:03:32,050
+您还将每年获得固定利率。
+You will also get a set interest rate on a yearly basis as well.
+
+55
+00:03:32,790 --> 00:03:39,180
+同样，另一种方式的转帐方式是向需要现金的公司或政府的现金。
+Again, the transfer the other way is cash to the company or
+government who needs the cash
+
+56
+00:03:39,180 --> 00:03:42,880
+不论出于什么原因但它可能是一个更短期的事情
+for whatever reason it is. But it's perhaps a more short -term
+thing.
+
+57
+00:03:43,140 --> 00:03:44,900
+他们知道他们打算还钱
+They know that they're intending on pay it back.
+
+58
+00:03:45,360 --> 00:03:49,900
+公司将利用未来收入偿还债务。
+The company will pay it back by using revenues from the future.
+
+59
+00:03:50,720 --> 00:03:55,970
+政府将从经济中获得税收收入，以此偿还这一损失。
+Government will pay this back by tax revenues that they bring in
+from the economy.
+
+60
+00:04:00,470 --> 00:04:03,930
+让我们来看看公司如何通过出售股票来筹集资本。
+So let's have a look at how a company actually raises the capital
+by selling shares.
+
+61
+00:04:04,670 --> 00:04:06,970
+将会发生的事情是，你将有一个首个公开的公开提议。
+What will happen is you'll have an initial public offering.
+
+62
+00:04:07,550 --> 00:04:13,770
+公司将在此出售股份，最终这些股份将转到
+This is where a company will sell its shares and ultimately these
+shares will then move on to an
+
+63
+00:04:13,770 --> 00:04:15,130
+交易交易。
+exchange to be traded.
+
+64
+00:04:15,850 --> 00:04:20,040
+所以他们怎么处理这件事？他们不只是打电话来看看你是否想要一些股份。
+So how do they go about this? They don't just Phone people up and
+see if you want some shares.
+
+65
+00:04:21,000 --> 00:04:27,200
+公司会联系一家银行也许几家银行来建议如何
+What happens is the company will contact a bank, maybe a couple
+of banks that will advise on how
+
+66
+00:04:27,200 --> 00:04:30,260
+公司的价值公司的价值。
+much they can get for the shares, how much the company is valued
+at.
+
+67
+00:04:31,170 --> 00:04:33,170
+然后银行将承兑股份。
+The banks will then underwrite the shares.
+
+68
+00:04:34,110 --> 00:04:39,770
+这意味着银行将保证公司出售他们想要的所有股份
+What this means is that the bank will guarantee the company to
+sell all the shares that they want
+
+69
+00:04:39,770 --> 00:04:41,990
+并赏赐他们X数额的钱。
+and give them X amount of money.
+
+70
+00:04:42,590 --> 00:04:45,270
+所以银行现在承担了这个责任
+So the banks have now taken on this liability.
+
+71
+00:04:45,850 --> 00:04:50,390
+这是在初级市场你不能在初级市场交易任何东西
+This is in the primary market. You can't trade anything in the
+primary market.
+
+72
+00:04:50,530 --> 00:04:57,030
+这是创造新证券的工作然后把现金送到需要的公司
+This is the job of creating new securities and then getting the
+cash to the companies that need
+
+73
+00:04:57,030 --> 00:04:57,250
+它。 它。 。 。
+it.
+
+74
+00:04:57,920 --> 00:05:00,120
+银行现在已经得到了所有这些股份。
+So the banks have now got all of these shares.
+
+75
+00:05:00,900 --> 00:05:04,940
+他们要做的就是把他们卖给养老基金共同基金
+What they'll do is they will then sell them off to pension funds,
+mutual funds,
+
+76
+00:05:05,480 --> 00:05:05,860
+投资者，
+investors,
+
+77
+00:05:06,860 --> 00:05:09,600
+所有的客户，他们都会把股票都卖掉
+all of their clients. They will get rid of all these shares.
+
+78
+00:05:10,400 --> 00:05:12,440
+现在，一旦他们卖掉所有股票
+Now, once they've sold all of the shares,
+
+79
+00:05:13,220 --> 00:05:16,670
+然后，他们可以公开交换交易。
+they can then be traded on a public exchange.
+
+80
+00:05:17,350 --> 00:05:22,050
+纽约证券交易所纽约证券银行
+This is where the shares are listed on LSE, the NYSE,
+
+81
+00:05:22,450 --> 00:05:26,130
+NASDAQ,不管公司决定他们的股票上市
+NASDAQ, whatever exchange the company decides that they want
+their shares listed on.
+
+82
+00:05:26,570 --> 00:05:30,810
+很明显，这取决于你身处哪个国家
+Obviously, it depends on what country you're in.
+
+83
+00:05:31,130 --> 00:05:31,990
+不一定
+You can't necessarily
+
+84
+00:05:32,870 --> 00:05:36,550
+如果你是一家英国公司的话卖掉你在纽约证券交易所的所有股份
+Sell all your shares on the New York Stock Exchange, if you're a
+UK company.
+
+85
+00:05:37,030 --> 00:05:40,990
+但最终，股票将存在交易所交易。
+But ultimately, the shares will be there on an exchange to be
+traded.
+
+86
+00:05:41,490 --> 00:05:47,410
+在那里，任何人都可以来买股票，你的联系人经纪人，你就可以买
+That is where anyone can then come and buy the shares, your
+contact broker and you'll be able to buy
+
+87
+00:05:47,410 --> 00:05:48,310
+卖股票
+and sell the shares.
+
+88
+00:05:49,010 --> 00:05:50,890
+那时公司已经拿到钱了
+The company by then has already got the money.
+
+89
+00:05:51,190 --> 00:05:56,850
+当然，他们仍然对股份感兴趣，因为公司业主维持一些股份。
+They are still interested in the shares, of course, because the
+owners of the company maintain some
+
+90
+00:05:56,850 --> 00:05:59,570
+股份持有程度。
+degree of shareholding.
+
+91
+00:06:00,960 --> 00:06:05,960
+从而赋予他们决定公司如何前进的权利只要他们已经接管
+Which gives them the rights to decide how the company has moved
+forward as long as they've got over
+
+92
+00:06:05,960 --> 00:06:10,610
+50%。这就是股票如何出售。
+50%. So that is how shares get sold.
+
+93
+00:06:11,930 --> 00:06:15,870
+归根结底，除非在二级市场和交易中，否则不能交易任何东西。
+Ultimately you can't trade anything until it is in the secondary
+market and on an exchange.
+
+94
+00:06:17,090 --> 00:06:20,150
+这对政府公司债券来说也是一个非常相似的过程
+It's a very similar process for government corporate bonds as
+well.
+
+95
+00:06:21,750 --> 00:06:26,560
+公司债券将与一家银行存放。
+Corporate bonds will be placed with a bank.
+
+96
+00:06:27,300 --> 00:06:32,980
+然后银行会打来电话基本上在债券发行前获得各种价格
+The bank will then phone around and essentially get a variety of
+prices for these bonds before they
+
+97
+00:06:32,980 --> 00:06:38,060
+然后出售给一个非常类似的过程，然后在拍卖中出售债券。
+are then sold to a very similar process and the bonds are then
+sold off in an auction.
+
+98
+00:06:38,860 --> 00:06:45,350
+公司会通过股票销售或公司来筹集资本
+So that is how... Companies will raise capital via share sales or
+via corporate
+
+99
+00:06:45,350 --> 00:06:49,390
+最终，你将无法交易它们直到它们进入二级市场。
+bond. Ultimately, you are not going to be able to trade them
+until they're in the secondary market.
+
+100
+00:06:49,970 --> 00:06:54,950
+这也是一个市场，它衍生出价格，也就是所谓的基础市场。
+And this is also the market that derivatives the price from, what
+is known as the underlying market.
+
+101
+00:06:55,150 --> 00:07:00,750
+因此，实际股份的市场，公司的实际所有权被称为基础市场
+So the market for the actual shares, the actual ownership of
+company is called the underlying market
+
+102
+00:07:00,750 --> 00:07:02,250
+或二级市场。
+or the secondary market.
+
+103
+00:07:05,600 --> 00:07:10,600
+政府债券略有不同，由政府拍卖给主要经销商
+Government bonds are slightly different. They're auctioned by the
+government to primary dealers.
+
+104
+00:07:11,080 --> 00:07:16,540
+现在，主要经销商是政府挑选的银行机构组成的一个小组。
+Now, primary dealers are a certain panel of banks institutions
+selected by the government.
+
+105
+00:07:17,190 --> 00:07:18,990
+这是相当特权的地位。
+This is quite a privileged position to be in.
+
+106
+00:07:19,580 --> 00:07:25,790
+如果你是主要经销商你有可能去买新的政府发行
+If you're a primary dealer... You are there to potentially buy
+any new issuance of government
+
+107
+00:07:25,790 --> 00:07:26,090
+债券。
+bonds.
+
+108
+00:07:26,750 --> 00:07:30,590
+政府债券通常被视为你能够购买的最安全的资产。
+Government bonds are generally considered the safest asset you
+can buy.
+
+109
+00:07:31,130 --> 00:07:37,190
+理由是他们得到政府的支持，政府拥有巨大的税收收入，因此他们可以
+The reason being that they are backed by a government who has
+enormous tax revenues so they can
+
+110
+00:07:37,190 --> 00:07:41,110
+几乎保证偿还你的投资。
+virtually guarantee to pay you back your investment.
+
+111
+00:07:42,760 --> 00:07:47,440
+所以一旦债券卖给了主要经销商
+So, once the bonds have been sold to the primary dealers,
+
+112
+00:07:48,230 --> 00:07:52,850
+然后，他们又可以再次被出售到二级市场，这就是他们可以销售的地方。
+They can then, once again, be sold into the secondary market and
+that is where they can be
+
+113
+00:07:52,850 --> 00:07:53,230
+购买。
+purchased.
+
+114
+00:07:56,170 --> 00:08:00,610
+政府债券、公司债券与股票交易方式不同。
+government bonds, corporate bonds do not trade on an exchange in
+the same way as shares.
+
+115
+00:08:01,210 --> 00:08:03,490
+他们完成了 OTC, 这意味着在柜台。
+They're done OTC, which means over the counter.
+
+116
+00:08:04,230 --> 00:08:09,030
+这意味着他们通过银行交易具体金额。
+This means that they're traded via banks for specific amounts.
+
+117
+00:08:09,670 --> 00:08:13,130
+将不会有一套固定的汇率交易价格。
+There will not be one set exchange traded price.
+
+118
+00:08:13,970 --> 00:08:17,150
+我更会卖掉你
+It will be more the case that I will sell you.
+
+119
+00:08:17,920 --> 00:08:23,860
+这些英国政府债券中价值500万英镑的X价债券
+Five million pounds worth of these UK government bonds at X
+price.
+
+120
+00:08:24,740 --> 00:08:26,940
+然后，它变成了关于价格的谈判。
+It then becomes a negotiation on the price.
+
+121
+00:08:27,900 --> 00:08:30,200
+所以，你有排序拍卖过程。
+So you have sort of an auction process.
+
+122
+00:08:30,360 --> 00:08:36,650
+你有一个出价和债券的报价而不是交换，你可以非常
+You have a bid and an offer for the bonds as opposed to in an
+exchange where you can very
+
+123
+00:08:36,650 --> 00:08:39,170
+清楚地看到出价和报价是什么。
+clearly see what the bid and offered price is.
+
+124
+00:08:40,750 --> 00:08:44,770
+以政府债券，它都是单项交易。
+With government bonds, it is all done individually in individual
+trades.
+
+125
+00:08:46,940 --> 00:08:49,100
+甚至可以出售到二级市场。
+They can even be sold into the secondary market.
+
+126
+00:08:49,620 --> 00:08:55,620
+然而，作为主要经销商的另一个特权是，你可以借债或使用
+However, the other privilege of being a primary dealer is that
+you can lend the bonds or use the
+
+127
+00:08:55,620 --> 00:08:56,460
+作为担保品的债券。
+bonds as collateral.
+
+128
+00:08:58,080 --> 00:09:00,740
+如果你想借一笔大贷款的话
+So if you want to take out a very large loan.
+
+129
+00:09:01,380 --> 00:09:04,020
+或短期过夜贷款。
+Or a shorter term overnight loan.
+
+130
+00:09:04,580 --> 00:09:06,900
+然后，债券可以用作贷款的抵押。
+Bonds can then be used as collateral for that loan.
+
+131
+00:09:07,240 --> 00:09:09,660
+所以保证你会还给他们
+So it's a guarantee that you'll pay them back.
+
+132
+00:09:09,900 --> 00:09:14,300
+和抵押贷款的运作方式相似银行持有抵押贷款的地契
+It's similar to how a mortgage works that the bank holds the
+deeds for the mortgages,
+
+133
+00:09:14,400 --> 00:09:15,020
+他们的担保品。
+their collateral.
+
+134
+00:09:15,880 --> 00:09:16,980
+你再还吧
+You then pay it back.
+
+135
+00:09:17,720 --> 00:09:20,340
+这就是政府债券略有差异的原因。
+So that is how government bonds differ slightly.
+
+136
+00:09:20,900 --> 00:09:22,820
+以及使用它们的方式。
+And also a little bit of how they're used.
+
+137
+00:09:23,970 --> 00:09:29,730
+由主要经销商银行和其他银行经手的银行，以及一旦获得这些债券的其他银行，
+By the banks that are primary dealers and also other banks once
+they have acquired these bonds as
+
+138
+00:09:29,730 --> 00:09:35,000
+他们不只是因为这些原因被卖掉和搬家
+well. They're not just there to be sold on and moved around for
+those reasons.
+
+139
+00:09:37,250 --> 00:09:39,490
+所以股票在二级市场里
+So the shares are out in the secondary market.
+
+140
+00:09:39,910 --> 00:09:40,790
+他们在那里交易。
+They're there to be traded.
+
+141
+00:09:41,510 --> 00:09:43,470
+所以你要买公司的一些股份
+So you're going to buy some shares in the company.
+
+142
+00:09:43,710 --> 00:09:47,130
+你不可能在不知道什么会影响这些股票的情况下这么做的
+You're not going to do this without knowing what's going to
+influence these shares.
+
+143
+00:09:48,670 --> 00:09:52,570
+所以首先你需要看的是季度收入。
+And so the first thing that you need to be looking at is
+quarterly earnings.
+
+144
+00:09:53,050 --> 00:09:54,670
+上面写着，他们每季度放一次
+As it says, they're released quarterly.
+
+145
+00:09:55,490 --> 00:09:58,490
+您想要寻找的关键是每股的收入（每股收益）
+The key thing that you want to be looking for is the earnings per
+share.
+
+146
+00:09:58,990 --> 00:10:01,490
+现在显然还有更多东西进入其中。
+Now obviously there's a lot more that goes into it as well.
+
+147
+00:10:01,710 --> 00:10:06,600
+你可以从公司的角度来看待收入比如说苹果
+You can be looking at the revenues in terms of companies say
+Apple for example,
+
+148
+00:10:07,520 --> 00:10:08,020
+键之一
+one of the key
+
+149
+00:10:09,090 --> 00:10:13,190
+收入释放的一部分是单位成本（财报发布）
+Part of the earnings release is the cost per unit,
+
+150
+00:10:13,190 --> 00:10:15,750
+iPhone售出多少钱。
+i.e. how much an iPhone sells for.
+
+151
+00:10:16,610 --> 00:10:19,330
+但是，这些是某些公司固有的。
+But those are intrinsic to certain companies.
+
+152
+00:10:19,950 --> 00:10:25,190
+最终，衡量公司与其他公司相比最容易的方法是每股收益。
+Ultimately the easiest way to gauge a company compared to any
+other is the earnings per share.
+
+153
+00:10:25,670 --> 00:10:29,670
+现在，这是这个季度的收入除以股份数量。
+Now this is the earnings for that quarter divided by the number
+of shares.
+
+154
+00:10:30,890 --> 00:10:32,470
+所以这就是你想要被看出来。
+So that's what you want to be looking out for.
+
+155
+00:10:33,670 --> 00:10:36,550
+关键公司，我们留意当我们在这里交易。
+Key companies that we look out for whilst we're trading here.
+
+156
+00:10:37,130 --> 00:10:40,550
+在英国，真的有三四个人。
+In the UK, there's really three or four.
+
+157
+00:10:41,190 --> 00:10:45,570
+指数里有大公司但最终是葛兰素
+You've got the very big companies in the index, but ultimately
+Glaxo,
+
+158
+00:10:46,600 --> 00:10:50,220
+汇丰银行和两个石油主要公司，壳牌公司和英国石油公司。
+HSBC and the two oil majors, Shell and BP.
+
+159
+00:10:51,060 --> 00:10:52,960
+这些都是对FTSE的重大影响。
+These are the big influences on the FTSE.
+
+160
+00:10:53,980 --> 00:10:58,020
+我之所以列出这些也是因为他们被释放的时间
+The reason that I've listed these as well is because of the time
+that they're released.
+
+161
+00:10:58,500 --> 00:11:00,380
+Glaxo的收入大约在中午左右释放出来。
+Glaxo earnings are released around about midday.
+
+162
+00:11:00,740 --> 00:11:06,220
+欧洲公司的大部分收入在市场现金开放之前就发放。
+The majority of European company earnings are released prior to
+the cash open of the market.
+
+163
+00:11:06,500 --> 00:11:09,040
+所以它实际上并没有给你一个贸易机会，
+So it doesn't actually give you necessarily a trade opportunity,
+
+164
+00:11:10,100 --> 00:11:12,280
+但它会影响市场开放的地方
+but will influence where the market opens.
+
+165
+00:11:13,460 --> 00:11:17,560
+所以重要的是收入在市场时间可以实际交易。
+So the important thing is the earnings that can actually be
+traded during market hours.
+
+166
+00:11:18,340 --> 00:11:23,080
+因此，正如我所说的，这排除了大部分欧洲份额。
+So that, as I say, excludes the majority of European share.
+
+167
+00:11:24,680 --> 00:11:28,450
+在美国方面，他们所做的略有不同。
+Reports. In terms of the US, they do it slightly differently.
+
+168
+00:11:29,310 --> 00:11:34,610
+一些公司在市场时间或一定的时段报告我们可进行交易。
+Some companies report during market hours or certainly during
+hours that we can trade.
+
+169
+00:11:34,830 --> 00:11:41,260
+这在美国被称为预市场因为他们在市场实际开放前一小时就被释放了
+It's called pre -market in the US because they are released an
+hour before the markets actually open
+
+170
+00:11:41,260 --> 00:11:44,920
+在那里，但是它们会影响期货市场。
+over there, but they will impact on the futures markets.
+
+171
+00:11:46,090 --> 00:11:48,410
+因此，有一个机会交易他们在那里。
+So there's an opportunity to trade them there.
+
+172
+00:11:48,910 --> 00:11:51,630
+然后有少数，特别是
+And then there are a few, particularly the
+
+173
+00:11:52,830 --> 00:11:55,390
+释放后市场的技术公司
+Tech companies that release post market.
+
+174
+00:11:56,070 --> 00:12:00,390
+但是，未来仍然是开放的，因此仍然有机会进行这些股票的交易。
+But again, futures are still open, so there is still an
+opportunity to trade these shares.
+
+175
+00:12:01,090 --> 00:12:03,750
+现在在美国这些公司的影响更大
+Now in America, these companies have a bigger influence.
+
+176
+00:12:05,120 --> 00:12:08,050
+美国股市是世界上最大的。
+The US stock market is the biggest in the world.
+
+177
+00:12:08,570 --> 00:12:11,690
+美国经济是世界上最大的经济体，因此影响到一切。
+The US economy is the biggest in the world. So this affects
+everything.
+
+178
+00:12:12,190 --> 00:12:14,450
+所有的一切都与美国有关
+Everything is linked to the US.
+
+179
+00:12:16,500 --> 00:12:22,940
+因此，任何股票价格的变动在那里将有一个打击效果，
+And so any movement in share prices over there will have a knock
+on effect and
+
+180
+00:12:22,940 --> 00:12:24,360
+将拖累其他市场。
+will drag around other markets.
+
+181
+00:12:25,020 --> 00:12:31,260
+因此，关键的事情注意在那里，银行，这是一个重要的焦点相当
+So the key things to be watching out for over there, the banks,
+this was a major focus quite a
+
+182
+00:12:31,260 --> 00:12:33,480
+几年前，它仍然可以回来。
+few years ago and it still can come back.
+
+183
+00:12:34,440 --> 00:12:38,320
+所有股份都会在和不集中的焦点进出，
+All shares will swing in and out of focus in and out of,
+
+184
+00:12:38,620 --> 00:12:41,180
+我猜，人们所观看的节目很受欢迎
+I guess, popularity of what's being watched.
+
+185
+00:12:41,940 --> 00:12:46,520
+两家最大的银行或两家主要银行摩根大通和高盛
+The two biggest banks or the two key banks to watch, JP Morgan
+and Goldman Sachs.
+
+186
+00:12:46,920 --> 00:12:48,320
+故你应当注意他们的营收。
+So keep your eyes out for their earnings.
+
+187
+00:12:49,020 --> 00:12:55,370
+收入不是在特定时间释放的但有一个预计划日期和大约
+Earnings aren't released at a specific time, but there is a pre
+-planned date and an approximate
+
+188
+00:12:55,370 --> 00:12:57,010
+他们将获释放。
+time that they will be released.
+
+189
+00:12:57,430 --> 00:13:01,750
+这两件事大约在英国时间下午1点左右。
+So both of these come around about one o'clock in the afternoon
+UK time.
+
+190
+00:13:02,400 --> 00:13:05,080
+除此之外，你还有不少科技公司
+Beyond that, you've then got a lot of the tech companies.
+
+191
+00:13:05,400 --> 00:13:07,460
+目前这些非常非常受欢迎。
+These at the moment are very, very popular.
+
+192
+00:13:07,640 --> 00:13:11,680
+现在，这一切都可能改变未来，但大有 Facebook,
+Now, this could all change in the future, but the big ones there
+are Facebook,
+
+193
+00:13:12,060 --> 00:13:14,240
+亚马逊、谷歌、苹果和微软。
+Amazon, Google, Apple and Microsoft.
+
+194
+00:13:14,960 --> 00:13:19,420
+所以，请注意这一点。除此之外，你还看到大雇主，
+So do keep your eyes on that. Beyond that, you're then looking at
+large employers,
+
+195
+00:13:20,220 --> 00:13:24,240
+被称为Bellwether的公司，一些公司他们的手指在很多馅饼。
+companies known as Bellwether, some companies that have their
+fingers in a lot of pies.
+
+196
+00:13:24,940 --> 00:13:27,880
+所以请对经济作一个清晰的总体观察。
+So give a good overall view of the economy.
+
+197
+00:13:28,640 --> 00:13:33,290
+沃尔玛是美国最大的雇主，如此重要和如此重要。
+Walmart. is the biggest employer in America, so extremely
+important and there.
+
+198
+00:13:33,770 --> 00:13:36,270
+更能衡量整个经济
+More to give a gauge on the economy as a whole,
+
+199
+00:13:37,460 --> 00:13:40,380
+特别是在就业方面。
+particularly in relation to employment.
+
+200
+00:13:41,180 --> 00:13:41,940
+通用电气，
+General Electric,
+
+201
+00:13:42,880 --> 00:13:49,140
+它们跨越各种不同的行业所以任何类型的运动
+they are across all sorts of different industries, so any kind of
+movement in
+
+202
+00:13:49,140 --> 00:13:55,700
+一般电力公司的收入至少可以作为整个经济的合理指标。
+General Electric's earnings could be at least a reasonable
+indicator of the whole economy
+
+203
+00:13:55,700 --> 00:13:57,880
+以及波音之外的地方。
+and also beyond that Boeing.
+
+204
+00:13:58,780 --> 00:14:02,240
+波音，由于他们的业务性质飞机，
+Boeing, because of the nature of their business, aircraft,
+
+205
+00:14:03,840 --> 00:14:07,360
+他们的销售量很大因而对GDP的贡献很大
+contributes a lot to GDP because the size of their sales are
+enormous.
+
+206
+00:14:08,060 --> 00:14:10,340
+飞机不会卖一小笔钱
+A plane does not sell for a small amount of money.
+
+207
+00:14:11,200 --> 00:14:13,560
+波音的收入也备受关注
+So, Boeing's earnings are also very well watched.
+
+208
+00:14:13,780 --> 00:14:16,100
+她们还是一个相当大的雇主。
+Again, they are a rather large employer.
+
+209
+00:14:17,110 --> 00:14:20,110
+那么，还有什么影响股票回购？
+So, what else influence shares buybacks?
+
+210
+00:14:21,020 --> 00:14:27,340
+发生回购或回购的一个原因是公司可能有多余的钱
+A buyback happens or a reason for a buyback is that a company
+perhaps has excess money on
+
+211
+00:14:27,340 --> 00:14:30,840
+他们的资产负债表，他们需要用掉一部分现金
+their balance sheet. They need to use up some of their cash.
+
+212
+00:14:31,080 --> 00:14:33,920
+再说一遍，这是现金第一需求的供应。
+And again, this is that supply of cash first demand for it.
+
+213
+00:14:34,500 --> 00:14:37,400
+所以他们能做的是他们可以买回一些股票
+So what they can do is they can actually buy back some of their
+shares.
+
+214
+00:14:38,100 --> 00:14:44,360
+这样做是让公司或公司拥有更多的所有权。
+What this does is this brings more ownership back to the company
+or to the company as
+
+215
+00:14:44,360 --> 00:14:44,700
+整个。
+a whole.
+
+216
+00:14:45,380 --> 00:14:50,940
+但通常也至少在短期内做一些事情，这就是对
+But what it also generally does at least short term, and this is
+the difference between looking at
+
+217
+00:14:50,940 --> 00:14:53,980
+这是一项长期的任务也是一次贸易机会
+this as a longer term thing and a trading opportunity.
+
+218
+00:14:54,680 --> 00:14:59,400
+贸易机会在于如果公司宣布回购
+The trading opportunity lies in that if a company announces a
+buyback,
+
+219
+00:14:59,740 --> 00:15:01,660
+然后他们得去买这些股票
+they've then got to go and buy those shares.
+
+220
+00:15:03,270 --> 00:15:08,370
+这会抬高股票的价格当它们进入市场买卖时
+And that is going to drive up the price of the shares as they
+come into the market and buy and buy
+
+221
+00:15:08,370 --> 00:15:10,710
+并推高股票价格。
+and push the price of the shares up.
+
+222
+00:15:11,330 --> 00:15:13,070
+所以要非常清楚这一点。
+So be very aware of that.
+
+223
+00:15:13,650 --> 00:15:15,670
+在贸易和指数方面，
+In terms of trading and index,
+
+224
+00:15:16,350 --> 00:15:19,410
+所以脚C,S &P 500,
+so the foot C, the S &P 500,
+
+225
+00:15:20,590 --> 00:15:25,390
+只会是那些大公司拥有巨大的回购
+it's only going to be the very large companies with extremely
+large buybacks.
+
+226
+00:15:25,670 --> 00:15:27,830
+它们实际上会影响整个市场
+They're actually going to influence the whole market.
+
+227
+00:15:28,290 --> 00:15:32,050
+他们必须拖整个市场才能做到
+You know, they've got to drag the whole market to be able to do
+that.
+
+228
+00:15:32,190 --> 00:15:38,110
+所以，你将再次关注上述公司及其收入。
+So again, you are going to be focused on the aforementioned
+companies and their earnings.
+
+229
+00:15:40,010 --> 00:15:43,670
+他们的收入和公司回购
+Oh well, their earnings and their company buybacks.
+
+230
+00:15:44,930 --> 00:15:51,230
+除了合并和收购之外，合并和收购的关键在于，你需要了解
+Beyond their M &A, the key thing with M &A is that you need to
+know the components of
+
+231
+00:15:51,230 --> 00:15:54,290
+你指数，没有意义听
+your index. There's no point in hearing
+
+232
+00:15:55,270 --> 00:15:56,750
+我，我，
+the, I
+
+233
+00:15:57,880 --> 00:15:58,240
+不知道，我还不知道
+don't know,
+
+234
+00:15:59,050 --> 00:16:02,570
+那些哭声会买下宝马却不知道该用它做什么
+cries that are going to buy BMW and not knowing what to do with
+it.
+
+235
+00:16:03,110 --> 00:16:09,070
+通常情况下，在这种情况下会发生什么情况是，作为一般规则，对股票的下跌进行哀号，因为它们
+What would happen in that instance is, as a general rule, cries
+the shares would fall because they
+
+236
+00:16:09,070 --> 00:16:11,910
+在那里有一笔大笔现金。
+have got a major cash outgoing there.
+
+237
+00:16:12,290 --> 00:16:13,570
+他们必须筹集资金，
+They've got to raise capital,
+
+238
+00:16:14,330 --> 00:16:17,750
+因此，这将采取更多的公司借贷的形式。
+so this is going to come in the form of more corporate borrowing.
+
+239
+00:16:18,090 --> 00:16:22,850
+他们可能不得不发行更多的股票，这将压低他们的股票价格。
+They may have to issue more shares and that is going to depress
+their share price.
+
+240
+00:16:23,290 --> 00:16:26,850
+另一边这笔钱总是流向宝马
+On the other side, this money is always going to flow towards
+BMW.
+
+241
+00:16:27,690 --> 00:16:30,750
+通常他们也会买股票
+They're going to want to buy the shares. Usually they would also
+
+242
+00:16:31,560 --> 00:16:34,420
+说明他们愿意付出的代价
+Given indication that the price that they're willing to pay for
+them.
+
+243
+00:16:34,700 --> 00:16:41,070
+说宝马股票在200美元交易哭喊着进来说
+So say BMW shares are trading at 200 and cries that come in and
+say
+
+244
+00:16:41,070 --> 00:16:47,230
+股价会很快上升因为如果你能买到股票
+we will pay 300. The share price is very quickly going to move up
+because if you can buy the shares
+
+245
+00:16:47,230 --> 00:16:48,030
+210岁时
+at 210,
+
+246
+00:16:48,710 --> 00:16:54,910
+220,你已经知道哭喊声很可能会以80块的300家银行的价格买下你
+220, you already know that cries that is very likely to buy them
+off you for 300 bank in you an 80
+
+247
+00:16:55,180 --> 00:16:56,740
+点赢。
+point win.
+
+248
+00:16:58,570 --> 00:17:00,750
+这就是为什么并购非常重要。
+That is why M &A is very important.
+
+249
+00:17:01,210 --> 00:17:06,730
+了解你交易的指数中哪些公司是公司以及
+It's extremely important to understand what companies are in the
+index that you're trading and also
+
+250
+00:17:06,730 --> 00:17:08,870
+这些公司的规模也很大。
+the size of those companies as well.
+
+251
+00:17:09,450 --> 00:17:13,150
+再一次，公司越大指数的影响就越大
+Once again, the bigger the company, the bigger the influence on
+the index.
+
+252
+00:17:15,140 --> 00:17:15,540
+第二次发放。
+Secondary issuance.
+
+253
+00:17:16,240 --> 00:17:22,620
+我只是从一个公司买另一家公司需要筹集更多
+I just covered this in the sense of a company buying another
+company needing to raise more
+
+254
+00:17:22,620 --> 00:17:25,280
+创造额外产品的资本。
+capital to create additional products.
+
+255
+00:17:26,020 --> 00:17:28,840
+所以第二批发行他们将出售更多的股票
+So secondary issuance, they will be selling more shares.
+
+256
+00:17:29,340 --> 00:17:29,940
+这能做什么？
+What does this do?
+
+257
+00:17:30,890 --> 00:17:33,490
+它冲淡了市场上的股份总数。
+It dilutes the total number of shares in the market.
+
+258
+00:17:33,850 --> 00:17:39,030
+任何被稀释的东西都会降低个人股票的价值
+Now, anything that gets diluted brings the value of those
+individual shares down.
+
+259
+00:17:39,390 --> 00:17:41,550
+它不得改变公司的实际价值。
+It may not change the actual value of the company.
+
+260
+00:17:42,420 --> 00:17:49,230
+公司出售股票就会损失一大笔钱
+What will happen is the company selling the shares will just lose
+an amount of
+
+261
+00:17:49,230 --> 00:17:50,270
+拥有所有权
+ownership
+
+262
+00:17:50,950 --> 00:17:55,850
+公司公司，但冲淡了发行股份的总数，从而产生了价值
+of the company, but it dilutes the total number of shares in
+issuance and that brings the value
+
+263
+00:17:55,850 --> 00:17:56,470
+向下，向下。
+down.
+
+264
+00:17:57,760 --> 00:18:04,140
+作为一般规则，这再次表明，作为一般规则，向前推进的公司试图
+As a general rule, again, this does indicate that a company going
+forward is trying to
+
+265
+00:18:04,140 --> 00:18:08,800
+进步，正在筹集资本如果这对公司是好事
+progress, is raising capital and if this is deemed as a good
+thing for the company,
+
+266
+00:18:09,040 --> 00:18:11,060
+如果这被认为是一个合理的商业决定
+if it's deemed as a sound business decision,
+
+267
+00:18:12,190 --> 00:18:14,850
+当然，股票最终会回升。
+then of course the shares will eventually rise back up.
+
+268
+00:18:15,090 --> 00:18:17,770
+但起初，作为一个贸易机会，
+But initially, as a trading opportunity,
+
+269
+00:18:18,860 --> 00:18:24,440
+附加二次发行通常被视为股价的负值。
+an additional secondary issuance is generally seen as a negative
+thing for the share price.
+
+270
+00:18:25,600 --> 00:18:27,140
+最后，情绪。
+And finally, sentiment.
+
+271
+00:18:28,060 --> 00:18:30,100
+这是不可忽视的。
+This is something that really cannot be overlooked.
+
+272
+00:18:30,780 --> 00:18:35,420
+因为公司做得非常好销售额也不错
+Just because the company is doing absolutely fine, their sales
+are good,
+
+273
+00:18:36,660 --> 00:18:38,040
+他们似乎是一个非常好的公司
+they seem to be a very good company.
+
+274
+00:18:38,740 --> 00:18:43,450
+它们可以被本部门其他公司拖下水，这些公司也许正在发挥一些作用。
+They can be dragged down by other companies in their sector that
+are perhaps performing a little bit
+
+275
+00:18:43,450 --> 00:18:49,870
+更差因为它有潜力他们的潜力
+more poorly because it has the potential that they're
+
+276
+00:18:49,950 --> 00:18:50,470
+将跟随。
+going to follow.
+
+277
+00:18:51,200 --> 00:18:57,120
+不论公司在挣扎中都得领先，这是会敲门的吗？
+In the lead of whatever company is struggling, is this something
+that's going to knock on?
+
+278
+00:18:57,480 --> 00:19:00,980
+还是说只有一家公司做得特别不好？
+Or is it just that one company is just not doing particularly
+well?
+
+279
+00:19:02,670 --> 00:19:09,010
+最近这方面的最佳例子是暴力侵害妇女问题和另一个德国人
+The best example of this recently was VAW and the other German
+
+280
+00:19:09,010 --> 00:19:15,310
+VW公司有一个丑闻，他们有可能前往
+car makers. VW had a scandal whereby they were potentially going
+
+281
+00:19:15,310 --> 00:19:21,610
+被美国政府起诉或肯定在集体诉讼组。
+to be sued by the American government or certainly in a class
+action set.
+
+282
+00:19:23,230 --> 00:19:27,410
+并发现相当严重的情况欺骗
+Situations and find quite heavily for tricking
+
+283
+00:19:28,220 --> 00:19:34,340
+他们的汽车里有电脑化设备来欺骗
+the emissions regulations. They got computerized devices in their
+cars that trick the amount of
+
+284
+00:19:34,340 --> 00:19:40,320
+释放出它们正在排放的气体。所以它们有可能得到一个非常巨大的
+emissions that they were giving out. And so they were potentially
+going to be given a very hefty
+
+285
+00:19:40,320 --> 00:19:40,700
+罚款。
+fine.
+
+286
+00:19:42,530 --> 00:19:45,470
+很明显，它非常有害于VW股价。
+Obviously, it was very detrimental to VW share prices.
+
+287
+00:19:46,090 --> 00:19:51,850
+价格下跌非常严重，但它也做了拖慢了宝马和戴姆勒的股价，
+They dropped very heavily, but what it also did was drag down the
+share prices of BMW and Daimler,
+
+288
+00:19:52,050 --> 00:19:54,670
+也居住在德国股票市场上
+who are also in the German stock market
+
+289
+00:19:55,610 --> 00:19:59,290
+汽车行业汽车行业
+and in obviously the same sector, the automobile sector.
+
+290
+00:20:00,010 --> 00:20:02,070
+所以我们去看一下那张图表
+So we'll go and have a quick look at that chart.
+
+291
+00:20:04,700 --> 00:20:05,260
+在这里，你可以看到它。
+Here you can see it.
+
+292
+00:20:06,640 --> 00:20:13,040
+VW是底部的橙色线然后上2号绿色是宝马紫色是
+VW is the orange line at the bottom and then the top two, green
+is BMW and purple is
+
+293
+00:20:13,040 --> 00:20:13,840
+戴姆勒
+Daimler.
+
+294
+00:20:14,530 --> 00:20:18,990
+你所看到的是丑闻开始于9月18日。
+What you can see is at the beginning of the scandalous is on the
+18th of September.
+
+295
+00:20:20,760 --> 00:20:23,040
+VW股份被完全挤压。
+VW shares got absolutely slammed.
+
+296
+00:20:23,780 --> 00:20:30,060
+你看到的横向线线正在重排，所以所有的股份都从
+The horizontal line you see is rebasing so all the shares started
+at the
+
+297
+00:20:30,060 --> 00:20:31,640
+同一水平的明智度。
+same level percentage wise.
+
+298
+00:20:33,040 --> 00:20:39,440
+你可以看到，VW在这里被打得非常惨，但它也击落了BMW
+What you can see is VW got really slammed here but it did also
+bring down BMW
+
+299
+00:20:39,440 --> 00:20:41,320
+和梅赛德斯戴姆勒
+and Mercedes Daimler.
+
+300
+00:20:43,390 --> 00:20:48,830
+因为这有可能展开你可以看到监管者在惩罚
+Because of the possibility that this could roll out and you could
+see the regulators punishing
+
+301
+00:20:50,770 --> 00:20:52,190
+这两家公司都是。
+both of those companies.
+
+302
+00:20:53,270 --> 00:20:55,910
+然后我们开始看到一些恢复。
+What then happened is we started to see a bit of recovery.
+
+303
+00:20:56,950 --> 00:21:02,490
+后来我们又看到可能对退伍军人提起两起集体诉讼
+Later on we then saw the possibility of two class action lawsuits
+against VW,
+
+304
+00:21:03,310 --> 00:21:08,370
+他们再次拉着VW股票直接回到了近低，以前看到。
+which again dragged the VW shares straight back down nearly to
+the lows that were previously seen.
+
+305
+00:21:09,690 --> 00:21:12,350
+之后11月你又去了后期。
+Beyond that you then got later on in November.
+
+306
+00:21:13,710 --> 00:21:16,430
+德国正在对其他制造商进行调查。
+Other manufacturers were being investigated in Germany.
+
+307
+00:21:17,160 --> 00:21:21,160
+所以，一旦宣布这件事，你知道他们是谁，那是宝马，
+So, as soon as this was announced, you knew who they were, that
+was BMW,
+
+308
+00:21:21,840 --> 00:21:27,410
+因为VW股票已经被击中很多了
+that was Daimler. Now, because VW shares had already been hit so
+much,
+
+309
+00:21:27,410 --> 00:21:29,610
+你会觉得这会是更坏的消息
+you would think this would be more bad news.
+
+310
+00:21:30,270 --> 00:21:32,850
+但如果你已经卖掉这些股票
+But what would happen is if you've already sold these shares,
+
+311
+00:21:33,890 --> 00:21:39,730
+那你最好买回它们卖掉戴姆勒和宝马股份
+You're better then to buy them back and sell the Daimler and BMW
+shares.
+
+312
+00:21:40,450 --> 00:21:44,410
+想想VW的股份还能进行多远的另一项调查？
+Think about how far can the VW shares go on another
+investigation?
+
+313
+00:21:45,150 --> 00:21:47,570
+会不会比他们已经遭遇的更糟？
+Is it going to be any worse than what's already happened to them?
+
+314
+00:21:48,270 --> 00:21:52,070
+而戴姆勒和宝马现在直接卷入其中。
+Whereas Daimler and BMW are now directly being implicated.
+
+315
+00:21:52,880 --> 00:21:59,390
+事情发生时...
+As it happened... This dragged on for quite a long time and all
+the shares did recover a little
+
+316
+00:21:59,390 --> 00:22:07,410
+位，但如你所见，VW离开的距离要低得多，而且这个可能还发育迟缓了BMW
+bit. But as you can see, VW left significantly lower and also
+this probably stunted BMW
+
+317
+00:22:07,410 --> 00:22:10,570
+戴姆勒的崛起正在发生。
+and Daimler's rises that were currently happening.
+
+318
+00:22:14,230 --> 00:22:17,970
+首先，你需要理解当交易债券市场是债券收益率。
+First thing you need to understand when trading bond markets is
+bond yields.
+
+319
+00:22:18,890 --> 00:22:24,910
+现在，债券出售时持有面值、到期日以及固定的优惠券。
+Now, a bond is sold with a par value, a maturity and a fixed
+coupon.
+
+320
+00:22:25,700 --> 00:22:31,400
+定期固定收入市场就是从这个固定收入市场获得固定回报率的地方。
+This is where the term fixed income market comes from that you
+are getting a fixed rate of return on
+
+321
+00:22:31,400 --> 00:22:32,380
+你购买的债券。
+the bond that you purchase.
+
+322
+00:22:33,040 --> 00:22:39,450
+比如，比如说，你购买了一千美元的政府债券到期5年，
+So, say for example you buy a thousand dollar government bond
+with a five year maturity and
+
+323
+00:22:39,450 --> 00:22:45,670
+4 % 的优惠券。 这意味着五年后，你会收到你的 1000美元回来加
+a 4 % coupon. This means that in five years time you will receive
+your thousand dollars back plus
+
+324
+00:22:46,230 --> 00:22:52,110
+同时，你每年将获得40美元的保证金利息。
+in the meantime you will receive $40 per year in interest on that
+bond.
+
+325
+00:22:52,680 --> 00:22:57,560
+产量从何而来？产量是根据债券的现价计算的。
+Now where does yield come in? The yield comes in based on the
+current price of the bond.
+
+326
+00:22:58,340 --> 00:22:58,500
+所以
+So
+
+327
+00:22:59,530 --> 00:23:05,770
+以折价券除以当期价格时计的百分比计算。
+essentially it comes in as percentage based on the coupon divided
+by the current price times
+
+328
+00:23:05,770 --> 00:23:07,030
+百分百给你百分比
+100 to give you the percentage.
+
+329
+00:23:08,140 --> 00:23:11,180
+现在票券记性没有改变，总是40美元。
+Now the coupon remember doesn't change, this will always be $40.
+
+330
+00:23:11,940 --> 00:23:16,240
+所以如果这个债券的现值跌到你说800美元的时候
+So if the current value of this bond then drops to you say $800,
+
+331
+00:23:17,480 --> 00:23:19,840
+你每年还拿回40美元
+you're still getting $40 back per year.
+
+332
+00:23:20,360 --> 00:23:25,160
+给你5%的收益率四十美元是800的5%
+Giving you a 5 % yield, $40 being 5 % of 800.
+
+333
+00:23:25,720 --> 00:23:28,760
+把这个更极端，
+Take this to a greater extreme and
+
+334
+00:23:29,890 --> 00:23:36,480
+如果政府债券为200美元，40美元的百分比为200美元
+$40 as a percentage of 200 if the government bond
+
+335
+00:23:36,480 --> 00:23:40,420
+远方的降水量将实际会给你20%的收益率。
+falls that far will in fact be giving you a 20 % yield.
+
+336
+00:23:41,180 --> 00:23:44,560
+变化如此巨大依据
+So pretty big change there based on the
+
+337
+00:23:46,030 --> 00:23:50,370
+你脑子里一直想的就是价格下跌
+The key thing always have in your mind is price falls,
+
+338
+00:23:51,110 --> 00:23:53,430
+产量会上升，正好相反 。
+yields will rise and the exact opposite.
+
+339
+00:23:53,970 --> 00:23:55,950
+他们永远不会朝同一方向前进。
+They will never move in the same direction.
+
+340
+00:23:56,980 --> 00:24:00,200
+同时，要记住产量图表。
+Also, do keep in mind yield charts.
+
+341
+00:24:00,760 --> 00:24:06,260
+关键收益率水平可能会阻止债券没有你而移动的价格。
+These are very, very important. Key yield levels may stop the
+price of a bond moving without you
+
+342
+00:24:06,260 --> 00:24:07,800
+真正真正地意识到了。
+actually really realizing.
+
+343
+00:24:08,520 --> 00:24:10,980
+为什么它可以停在无处可去的地方
+Why? It could stop in the middle of nowhere.
+
+344
+00:24:11,980 --> 00:24:16,080
+在你发现产量之前没有理由停下来
+There's no reason to stop here until you actually notice a yield
+level.
+
+345
+00:24:16,500 --> 00:24:20,060
+所以请注意关键产量水平。
+So keep your eyes on very key yield levels.
+
+346
+00:24:20,300 --> 00:24:22,600
+我不是说你需要一张一整天的图表
+I'm not saying you need a chart all day long,
+
+347
+00:24:23,380 --> 00:24:27,660
+但要非常清楚某些水平将会受到很好的观察，
+but just be very aware of certain levels that will be very well
+watched,
+
+348
+00:24:27,960 --> 00:24:30,760
+这些图表上每天都有大量的清晰、大量的图表。
+very clear, large daily levels on those charts.
+
+349
+00:24:32,100 --> 00:24:33,860
+这就是邦迪的产量
+So that is Bondi yields.
+
+350
+00:24:36,610 --> 00:24:42,350
+债券有三个主要影响，即货币政策、通货膨胀和信誉。
+Bonds have three main influences, the monetary policy, inflation
+and credit worthiness.
+
+351
+00:24:42,770 --> 00:24:44,650
+让我们先看看货币政策。
+Let's have a little look at monetary policy first.
+
+352
+00:24:45,610 --> 00:24:51,610
+许多政策影响短期，因为利益改变，所以最适用政策
+Much policy affects the short end. This is where it is most
+applicable because a change of interest
+
+353
+00:24:51,610 --> 00:24:54,350
+利率，如果你说交易 6个月的保证金，
+rate, if you say trading a six month bond,
+
+354
+00:24:55,290 --> 00:25:01,190
+相对于债券的价值而言，债券将产生最大的影响，而债券的价值将随着时间的流逝而受到侵蚀。
+is going to have the greatest influence as opposed to the value
+of that bond being eroded by time in
+
+355
+00:25:01,190 --> 00:25:02,290
+保证期较长。
+the case of a longer bond.
+
+356
+00:25:03,010 --> 00:25:06,910
+让我们来谈谈如果利率突然被削减，
+Let's have a little thing about if interest rates are suddenly
+cut,
+
+357
+00:25:08,260 --> 00:25:11,480
+这如何影响二级市场中已经未清偿的债券？
+How does this affect the bonds that are already outstanding in
+the secondary market?
+
+358
+00:25:12,240 --> 00:25:15,830
+高收益率的债券突然间更吸引人
+Well, bonds with a higher yield are suddenly a lot more
+attractive.
+
+359
+00:25:16,210 --> 00:25:17,070
+所以这些是买来的
+So these of them bought,
+
+360
+00:25:17,970 --> 00:25:23,250
+随着价格的上涨，这压低了收益率，使之与新的利率相一致
+and as the price rises, this depresses the yield and brings it in
+line with the new interest rate
+
+361
+00:25:23,250 --> 00:25:24,930
+这是央行确定的。
+that has been set by the central bank.
+
+362
+00:25:25,390 --> 00:25:28,170
+所以这就是影响最大的地方。
+So that is where the greatest influence is.
+
+363
+00:25:28,310 --> 00:25:31,150
+当然，它会一直影响曲线的连接。
+Of course, it will affect bonds all the way along the curve.
+
+364
+00:25:31,330 --> 00:25:34,350
+因此，更长的结局将再次受到利率的影响。
+So the longer end, again, will be influenced by this interest
+rate.
+
+365
+00:25:36,230 --> 00:25:40,190
+迪普，这将使所有债券总的来说更具吸引力。
+Dip and that will make all bonds generally more attractive.
+
+366
+00:25:41,160 --> 00:25:42,680
+在通货膨胀的情况下，
+In the case of inflation,
+
+367
+00:25:44,980 --> 00:25:46,260
+我们将在一瞬间获得它，
+which we will get onto in a moment,
+
+368
+00:25:47,150 --> 00:25:50,810
+量化宽松也是另一个主要增长
+QE is also the other main increase
+
+369
+00:25:51,620 --> 00:25:53,240
+短期终期债券价值。
+in value of shorter end bonds.
+
+370
+00:25:53,720 --> 00:26:00,280
+同样，这与降低利率的做法相同，而不是通过降低利率来这样做。
+Again, this does the same as a cut in interest rates, but rather
+than doing this by decreasing
+
+371
+00:26:00,420 --> 00:26:03,240
+使高收益率的债券更有吸引力，
+yield, making high yield in bonds more attractive,
+
+372
+00:26:03,970 --> 00:26:09,710
+它实际上向市场出价，因为央行实际上要购买
+What it does is it puts a bid into the market because the central
+bank is actually going to buy the
+
+373
+00:26:09,710 --> 00:26:13,590
+故他们保持购买的流向，
+bonds themselves. So they maintain a buying flow
+
+374
+00:26:14,340 --> 00:26:18,840
+这增加了债券的价值，使它们更有吸引力，因为你知道
+into the market. This increases the value of the bonds, makes
+them more attractive because you know
+
+375
+00:26:18,840 --> 00:26:21,040
+那边有人要从你那里买
+there is someone there to buy them from you.
+
+376
+00:26:22,290 --> 00:26:22,870
+通货膨胀也是
+So inflation.
+
+377
+00:26:23,710 --> 00:26:26,670
+正如我说过的那样，这对更长的结局的影响要多一点。
+As I said, this affects the longer end a little bit more.
+
+378
+00:26:26,810 --> 00:26:31,150
+所以，我看债券超过五年或到期超过五年。
+So I'm looking at bonds beyond five years or maturity beyond five
+years.
+
+379
+00:26:31,650 --> 00:26:33,590
+现在，发生这种情况的原因是
+Now, the reason that this happens is
+
+380
+00:26:34,500 --> 00:26:36,740
+想想你得到的回报吧
+Think about that yield that you're getting.
+
+381
+00:26:37,380 --> 00:26:42,190
+你得到的40美元在4%的产量，随着时间流逝，
+Those $40 that you're getting on that 4 % yield, as time goes on,
+
+382
+00:26:42,410 --> 00:26:45,090
+这是通货膨胀的影响。
+a worth less and less. That is the effect of inflation.
+
+383
+00:26:45,510 --> 00:26:47,510
+它会贬值你的钱的价值
+It depreciates the value of your money.
+
+384
+00:26:48,130 --> 00:26:54,630
+所以，我们都知道大众酒吧的想法曾经花费30美元，现在它花费65美元或过去花费40美元
+So we all know the idea of a mass bar used to cost $30p, now it
+costs $65 or used to cost $40
+
+385
+00:26:54,630 --> 00:26:55,890
+如果你比我年轻一点
+if you're a little bit younger than me.
+
+386
+00:26:57,570 --> 00:27:00,740
+所以这里发生的事情就是这些更长的债券
+So what happens here is these longer bonds
+
+387
+00:27:02,110 --> 00:27:08,150
+因为这个有效收成将来会越来越少买你将来，它们实际上会越来越少
+Because that yield effectively will buy you less and less in the
+future, they actually become less
+
+388
+00:27:08,150 --> 00:27:12,070
+收入会减少，所以有吸引力。
+attractive because your income is going to be diminished.
+
+389
+00:27:12,730 --> 00:27:15,750
+所以，那是什么使
+So what that does is that depresses the
+
+390
+00:27:16,530 --> 00:27:22,430
+其价值，然后将其产量提高到更高水平，然后补偿
+value of them and then brings their yield to a higher level and
+then that compensates for the
+
+391
+00:27:22,430 --> 00:27:23,470
+通货膨胀上升。
+increase in inflation.
+
+392
+00:27:24,290 --> 00:27:29,770
+越走越远，你开始寻找10年，30年，当然，你受到的影响更深。
+The further out you go, you start looking 10, 30 years, then of
+course you're affected even further.
+
+393
+00:27:30,690 --> 00:27:31,190
+现在终于
+Now finally,
+
+394
+00:27:32,160 --> 00:27:33,820
+我们稍微看看信誉。
+We have a little look at credit worthiness.
+
+395
+00:27:36,250 --> 00:27:42,290
+得到政府支持的债券拥有庞大的税收基础
+Bonds that are backed by governments that have a very large base
+to collect taxes from,
+
+396
+00:27:42,490 --> 00:27:46,070
+所以更富有的国家能够征收更多的税，
+so richer nations that can collect a larger amount of tax,
+
+397
+00:27:46,790 --> 00:27:50,730
+更有能力偿还保证金的价值。
+are more able to pay back the value of the bond.
+
+398
+00:27:52,130 --> 00:27:57,750
+和投资者一样，跟任何人一样，每个人都有信用信誉，这是根据评级来判断的
+And like an investor, like anyone, everyone has a credit
+worthiness and this is judged by ratings
+
+399
+00:27:57,750 --> 00:27:58,130
+各机构。
+agencies.
+
+400
+00:27:58,950 --> 00:28:02,270
+你在这里的债券评级AAA, 双B,
+You're here of bonds being rated AAA, double B,
+
+401
+00:28:04,000 --> 00:28:07,140
+所有这些评分都影响着人们
+All of these ratings do affect people's
+
+402
+00:28:08,850 --> 00:28:10,230
+愿意购买某些债券。
+willingness to buy certain bonds.
+
+403
+00:28:11,370 --> 00:28:14,350
+更多的债券，特别是美国债券，更有吸引力。
+More bonds, US in particular, are more attractive.
+
+404
+00:28:15,050 --> 00:28:17,230
+现在，你得到一个分布在不同国家。
+Now, you get a spread between different countries.
+
+405
+00:28:19,010 --> 00:28:25,830
+举个例子，如果德国人10年的交易率是1%, 西班牙的产量是4%,
+Give you an example, if the German 10 years are trading at 1 %
+and Spanish yields are 4%,
+
+406
+00:28:25,830 --> 00:28:27,470
+传播率是3%。
+you have a spread of 3%.
+
+407
+00:28:27,470 --> 00:28:33,350
+这是你购买西班牙债券以德国债券换取的风险溢价
+This is known as your risk premium that you gain for buying
+Spanish bonds over German bonds.
+
+408
+00:28:33,870 --> 00:28:38,610
+从根本上说，一个国家的信用价值越低，其债券的收益率就越高。
+Essentially, the less credit worthy a nation, the higher the
+yield their bonds will be.
+
+409
+00:28:38,730 --> 00:28:43,310
+这是一个极端的例子，不是目前两者之间的风险溢价，
+This is an extreme example that is not the current risk premium
+between the two,
+
+410
+00:28:43,470 --> 00:28:46,150
+但这只是其中的一个说明。
+but that is just there to illustrate it.
+
+411
+00:28:46,600 --> 00:28:49,540
+除此之外，你还有一次升至质量的飞行。
+Beyond that, you then also have a flight to quality.
+
+412
+00:28:50,770 --> 00:28:55,010
+这意味着在经济不稳定时期，
+What this means is in times of economic uncertainty,
+
+413
+00:28:57,110 --> 00:28:58,730
+人们希望他们的投资安全。
+people want to keep their investments safe.
+
+414
+00:28:59,250 --> 00:29:04,290
+如果你转向债券得到政府的支持值得信赖的政府，
+If you move towards bonds backed by a government that is very
+credit worthy,
+
+415
+00:29:04,870 --> 00:29:06,710
+然后把钱放在非常安全的地方
+then you are putting your money somewhere very safe.
+
+416
+00:29:07,330 --> 00:29:10,630
+是的，你不会得到大量的收益在它上。
+Yes, you will not get a great amount of yield on it.
+
+417
+00:29:10,950 --> 00:29:12,990
+例如，德国1%。
+Take for example, Germany 1%.
+
+418
+00:29:13,630 --> 00:29:17,190
+你赚不到大钱不管你的钱在那里很安全
+You won't get a great yield however your money is safe there.
+
+419
+00:29:17,390 --> 00:29:21,290
+你知道，你将会得到回报如果你持有这些债券随着时间流逝。
+You know that you will be paid back if you hold onto those bonds
+as time goes on.
+
+420
+00:29:21,830 --> 00:29:26,720
+因此，它们提供安全保障，而且一般而言，这也是一种概括。
+So they offer security and generally again this is a
+generalization.
+
+421
+00:29:27,800 --> 00:29:32,360
+随着不确定性的增加，债券将反向流入股票。
+Bonds will move inversely to stocks as uncertainty increases.
+
+422
+00:29:33,340 --> 00:29:39,320
+然后出售股票，并安排债券，以取得安全交易。
+Stocks are then sold and positioned to move into bonds to grab a
+deal of safety.
+
+423
+00:29:41,730 --> 00:29:47,190
+货币市场正是如此。它们是一个货币兑换市场的市场。
+Currency markets are exactly that. They're a market for the
+exchange of one currency into another.
+
+424
+00:29:47,710 --> 00:29:52,170
+所以每个货币都是以其他货币计价的，取决于你买什么。
+So every currency is valued in terms of another, depending upon
+what you're buying it in.
+
+425
+00:29:52,290 --> 00:29:57,700
+这样你就可以拥有一个欧元，也许相当于80便士在英国。
+So you could have one euro maybe equal to 80 pence in Britain.
+
+426
+00:29:58,220 --> 00:30:00,540
+不过，它可能在美国给你买1.10美元
+However, it might buy you $1.10 in America.
+
+427
+00:30:02,110 --> 00:30:04,910
+这就是关系运作的方式。
+That, that is the way the relationship works.
+
+428
+00:30:05,410 --> 00:30:10,290
+所以，如果你有欧元的英镑利率，那么有效，所以在这种情况下，
+So effectively, if you have a euro sterling rate, so in this
+case,
+
+429
+00:30:11,010 --> 00:30:12,410
+这将是0.8,
+it will be 0.8,
+
+430
+00:30:13,600 --> 00:30:17,160
+那么，你就会，这也有效欧元之间的扩散，
+you would then, that is also effective as spread between the
+euro,
+
+431
+00:30:18,160 --> 00:30:21,160
+美元对美元。
+dollar and the sterling against the dollar.
+
+432
+00:30:21,560 --> 00:30:26,420
+举例来说，如果你看到欧元和英镑对美元升值，
+So if you, for example, see the euro and sterling gaining against
+the dollar,
+
+433
+00:30:26,920 --> 00:30:31,820
+但欧元英镑汇率没有变动，也就是说美元正在变成美元
+but the euro sterling rate not moving, what that's telling you is
+that the dollar is becoming
+
+434
+00:30:31,820 --> 00:30:32,180
+较弱。
+weaker.
+
+435
+00:30:32,930 --> 00:30:35,590
+欧元和英镑都与之对立。
+And both the euro and the pound are moving against it.
+
+436
+00:30:35,850 --> 00:30:42,390
+所以您可以用一个速率来给您一个线索，提示哪些是后面的主移动器
+So you can use one rate to give you a clue as to what is actually
+the main mover behind
+
+437
+00:30:42,390 --> 00:30:43,470
+某些其他税率。
+some of the other rates.
+
+438
+00:30:45,420 --> 00:30:50,800
+就像债券一样，没有中央交换所，没有集中交换所。
+Just like bonds, there is no central clearing house, there is no
+centralized exchange.
+
+439
+00:30:52,460 --> 00:30:55,240
+大多数交易是通过东方木材公司进行的，
+Most transactions are done through OTC,
+
+440
+00:30:56,140 --> 00:30:59,840
+通过银行和EBS电子经纪系统。
+via banks and also through EBS, the electronic brokerage system.
+
+441
+00:31:00,020 --> 00:31:03,600
+这将占货币交易的25%。
+This will capture about 25 % of currency trading.
+
+442
+00:31:05,250 --> 00:31:09,530
+从每天投入的数量来看，它是世界上交易量最大的市场。
+It is the most traded market in the world in terms of volume put
+through daily.
+
+443
+00:31:10,390 --> 00:31:15,410
+这是经常引用的内容，但其中确实包括所有类型的交易。
+This is something very often quoted, but this does include all
+types of transactions.
+
+444
+00:31:16,170 --> 00:31:21,280
+包括你的现货交易，你的直线前行，
+So it includes your spot transactions, your outright forwards,
+
+445
+00:31:21,620 --> 00:31:23,600
+FX交换，等等等等，等等。
+FX swaps, et cetera, et cetera.
+
+446
+00:31:23,680 --> 00:31:27,080
+所以它使它听起来是一个非常令人印象深刻的市场并且非常，非常大。
+So it makes it sound a very impressive market and very, very
+large.
+
+447
+00:31:27,580 --> 00:31:29,320
+所以，让我们给你一些术语。
+So let's just give you a little bit of terminology.
+
+448
+00:31:30,240 --> 00:31:33,720
+现时价格是您目前看到的和这些交易的价格
+The spot price is the price that you currently see and these
+trades
+
+449
+00:31:34,690 --> 00:31:39,090
+如果你同意按现价交易
+Will be cleared within two days. So if you agree to trade at the
+spot price,
+
+450
+00:31:39,090 --> 00:31:42,570
+交易后两天内就能拿到钱
+you will get your money within two days of trading.
+
+451
+00:31:43,910 --> 00:31:47,830
+直接向前移动直接向后就像期货合约
+Move into an outright forward. An outright forward is very much
+like a futures contract.
+
+452
+00:31:48,250 --> 00:31:50,610
+不久就签了期货合约
+It's made futures contracts in a moment.
+
+453
+00:31:51,730 --> 00:31:57,730
+基本上，它是一种言语一致的合同，由两个人组成的一组人来交付X金额
+And essentially, it is a bespoke contract, a group between two
+people for the delivery of X amount
+
+454
+00:31:57,730 --> 00:31:59,650
+在特定时间。
+at a specific time.
+
+455
+00:32:00,330 --> 00:32:06,560
+所以这是一份言语合同你会看到它和A的期货合约非常相似
+So it's a bespoke contract and you'll see how it's very akin to a
+futures contract in a A
+
+456
+00:32:06,560 --> 00:32:08,920
+瞬间，然后你还有FX交换。
+moment and then you've also got FX swaps.
+
+457
+00:32:09,140 --> 00:32:13,360
+这三个公司是FX市场数量最多的三个公司。
+These are the three that account for the most volume in the FX
+markets.
+
+458
+00:32:13,960 --> 00:32:18,940
+FX互换是管理你的风险的一种方式，你现在的现金流动。
+FX swaps are a way of managing your risk, your cash flow at the
+moment.
+
+459
+00:32:19,180 --> 00:32:23,820
+因此，将进行现货交易和远期交易。
+So there will be a spot transaction as well as a forward
+transaction giving
+
+460
+00:32:24,660 --> 00:32:27,000
+每个政党都可以互换
+each party they can swap.
+
+461
+00:32:27,620 --> 00:32:32,560
+他们需要的货币，但也有远期合同。
+The currencies that they need, but also with a forward contract
+as well.
+
+462
+00:32:32,980 --> 00:32:39,620
+我们应保证他们今后还会用这笔钱换回来来达成协议
+We should guarantee them that they will also swap the money back
+in future for a agreed
+
+463
+00:32:39,620 --> 00:32:45,460
+所以这是道德交换的基础
+amount as well. So that's the basis of a ethics swap.
+
+464
+00:32:45,880 --> 00:32:51,210
+不一定真的影响你如何交易市场单独，
+Doesn't necessarily really influence the way you're going to
+trade the markets individually,
+
+465
+00:32:51,550 --> 00:32:53,170
+但却是值得注意的。
+but is worth being aware of them.
+
+466
+00:32:56,520 --> 00:32:59,880
+对，货币可能受到一系列因素的影响。
+Right, currencies can be influenced by a vast array of things.
+
+467
+00:33:00,240 --> 00:33:05,160
+显然，国家生产的商品是人们想要购买某些商品的主要原因。
+Obviously, the goods that the country produces is the main reason
+that people want to buy a certain
+
+468
+00:33:05,160 --> 00:33:05,400
+货币。
+currency.
+
+469
+00:33:06,380 --> 00:33:09,600
+现在，除此之外，你有货币政策和利率。
+Now, beyond that, you've got monetary policy and interest rates.
+
+470
+00:33:10,690 --> 00:33:14,130
+例如，如果一个国家的利率上升，
+If, say, for example, interest rates rising in a country,
+
+471
+00:33:15,260 --> 00:33:17,520
+这使该国的储蓄更具吸引力。
+then this makes savings in that country more attractive.
+
+472
+00:33:19,030 --> 00:33:22,870
+如果你把钱投资到利率高的国家的储蓄账户
+If you invest your money into a savings account in a country of a
+high interest rate,
+
+473
+00:33:23,330 --> 00:33:29,290
+然后... 你会得到更多的回报所以才会有一定的货币
+then... You're going to be getting a greater return on your money
+and that is why a certain currency
+
+474
+00:33:29,290 --> 00:33:32,670
+可能吸引更多的投资，并吸引更多的资金进入该国。
+may attract more investment and take more money into that
+country.
+
+475
+00:33:33,490 --> 00:33:37,310
+然而，电汇利率不断上升，这往往是通货膨胀造成的。
+However, wire interest rates rising, often this is because of
+inflation.
+
+476
+00:33:38,720 --> 00:33:42,560
+所以如果你的国家通货膨胀迅速上升
+So if you've got a country with very quickly rapidly rising
+inflation,
+
+477
+00:33:43,490 --> 00:33:48,970
+然后，你输入货币的钱将很快被侵蚀。
+Then the money that you are putting into that currency is going
+to be eroded quite quickly.
+
+478
+00:33:49,530 --> 00:33:54,490
+所以实际上你可以看到相反的效果人们会把钱从
+And so actually you can see the opposite effect where people will
+move their money out of a
+
+479
+00:33:54,490 --> 00:33:54,930
+货币。
+currency.
+
+480
+00:33:55,590 --> 00:34:01,870
+卖货币来买不同的货币因为你不能
+This selling of the currency to buy a different currency because
+you can't
+
+481
+00:34:02,300 --> 00:34:04,780
+一种货币，不出售另一种货币。
+own one currency without selling another.
+
+482
+00:34:06,530 --> 00:34:11,050
+出售货币以逃避迅速上升的通货膨胀
+This selling of the currency to get away from the rapidly
+increasing inflation,
+
+483
+00:34:11,150 --> 00:34:15,830
+货币贬值后，货币贬值后货币贬值后
+which is diminishing the value of your currency, will then
+depress the value of the currency
+
+484
+00:34:15,830 --> 00:34:16,410
+进一步。
+further.
+
+485
+00:34:17,340 --> 00:34:18,300
+因此，
+So that
+
+486
+00:34:19,050 --> 00:34:22,170
+是通货膨胀和货币政策的问题。
+is the issue with inflation and monetary policy.
+
+487
+00:34:22,710 --> 00:34:28,530
+这是货币政策被如何很好地用来管理通货膨胀的例子。
+It is a case of how well the monetary policy is being used to
+manage the inflation.
+
+488
+00:34:28,530 --> 00:34:30,250
+通货膨胀是不是失控了？
+Is the inflation getting out of control?
+
+489
+00:34:30,970 --> 00:34:31,410
+还是这样？
+Or is it?
+
+490
+00:34:32,890 --> 00:34:38,010
+预计，正常的通货膨胀类型，在这种情况下，额外利率，
+To be expected, normalish kind of inflation, in which case,
+additional interest rates,
+
+491
+00:34:38,330 --> 00:34:39,990
+超级货币更有吸引力
+mega -certain currency, more attractive.
+
+492
+00:34:42,220 --> 00:34:44,220
+干预，这里影响很大
+Intervention, big impact here.
+
+493
+00:34:44,940 --> 00:34:48,360
+目前，日本银行似乎一般都是这样。
+At the moment, generally does seem to come from the Bank of
+Japan.
+
+494
+00:34:48,820 --> 00:34:52,820
+国家之所以会介入，也许是为了保持货币疲软。
+The reason the country will intervene is, say, perhaps to keep
+their currency weak.
+
+495
+00:34:53,400 --> 00:34:59,850
+如果货币疲软，出口的货物对外国货物更具吸引力。
+If your currency is weak, then the goods that you are exporting
+become more attractive to foreign
+
+496
+00:34:59,850 --> 00:35:02,810
+买家，如果你是个大出口国
+buyers. Say, if you're a country that is a big exporter,
+
+497
+00:35:03,840 --> 00:35:05,060
+货币较弱，
+With a weaker currency,
+
+498
+00:35:05,880 --> 00:35:06,760
+或您的
+then your
+
+499
+00:35:07,760 --> 00:35:08,860
+货物更具吸引力。
+goods are more attractive.
+
+500
+00:35:09,660 --> 00:35:11,700
+因此，你得到更多的钱进入你的货币。
+Therefore, you get more money coming into your currency.
+
+501
+00:35:12,280 --> 00:35:14,340
+这样一来，就提高了你货币的价值。
+This then raises the value of your currency.
+
+502
+00:35:14,640 --> 00:35:19,680
+所以干预是用来维持这个较低的水平，这对你有好处。
+So the intervention comes in to try and maintain that lower
+level, which is beneficial to your
+
+503
+00:35:19,680 --> 00:35:20,240
+出口商。
+exporters.
+
+504
+00:35:21,170 --> 00:35:24,510
+如何做到这一点？要么国家可以使用其储备。
+So how is this done? Either the country can use its reserves.
+
+505
+00:35:24,930 --> 00:35:28,450
+这样它就能卖自己的货币买不同的货币。
+So it can sell its own currency to buy a different one.
+
+506
+00:35:28,950 --> 00:35:31,490
+因此，额外的货币供应会压抑其价值。
+Therefore, that extra supply of currency depresses the value.
+
+507
+00:35:32,160 --> 00:35:33,000
+或者换句话说
+Or alternatively,
+
+508
+00:35:33,760 --> 00:35:35,580
+他们可以使用口头干预。
+they can use verbal intervention.
+
+509
+00:35:36,480 --> 00:35:39,920
+他们威胁说他们将开始出售自己的货币。
+The threats that they will begin to sell their own currency.
+
+510
+00:35:40,460 --> 00:35:44,840
+也许不久的将来，它们会降低利率的威胁。
+The threat that perhaps they will reduce interest rates in this
+near future.
+
+511
+00:35:45,620 --> 00:35:51,520
+他们就是这样口头的说:他们的确说:他们或许能这样做。
+This is how they can do it verbally. And the fact that they are
+saying that they may well do it.
+
+512
+00:35:51,930 --> 00:35:53,770
+市场需要为此付出代价。
+The market does need to price this in.
+
+513
+00:35:54,030 --> 00:35:57,510
+你不会想假设他们不会那样他们就会这么做
+You wouldn't want to assume that they won't and then they do.
+
+514
+00:35:58,110 --> 00:36:02,250
+你从货币开始货币变得越来越少价值越来越小
+You'll start with currency that is very quickly becoming less and
+less valuable.
+
+515
+00:36:02,950 --> 00:36:05,710
+所以市场将开始通过口头干预来定价。
+So the market will start to price this in from a verbal
+intervention.
+
+516
+00:36:07,490 --> 00:36:09,170
+除此之外，你还有财政政策
+Beyond that, you've got fiscal policy.
+
+517
+00:36:09,690 --> 00:36:11,070
+该国增加了借款。
+The country increases borrowing.
+
+518
+00:36:11,810 --> 00:36:14,550
+它增加了它必须偿还借款的负担。
+It increases the burden that it has to pay this borrowing back.
+
+519
+00:36:15,210 --> 00:36:18,590
+这样，就有可能降低该国的信用程度。
+This could then potentially reduce the creditworthiness of the
+country.
+
+520
+00:36:19,600 --> 00:36:25,350
+但是，这种增加的借款也最终导致它增加了经济的货币供应，
+But this increased borrowing also ends up with a It increases the
+supply of money in the economy,
+
+521
+00:36:25,910 --> 00:36:27,010
+并且能再往上推
+which again can push up
+
+522
+00:36:27,890 --> 00:36:29,850
+通货膨胀率也很高。
+inflation rates as well.
+
+523
+00:36:30,210 --> 00:36:36,330
+这就是为什么扩张性财政政策有时不能对货币有利。
+So that's why expansionary fiscal policy can sometimes not be
+that beneficial to a currency.
+
+524
+00:36:36,950 --> 00:36:41,530
+但从另一面看，增长将增加国家的增长，
+But again, looking from the other side, it will increase growth
+in the country and so the
+
+525
+00:36:41,530 --> 00:36:47,190
+扩张性财政政策应被视为对货币的积极和驱动需求。
+expansionary fiscal policy that should be seen as a positive and
+drive demand for the currency.
+
+526
+00:36:47,790 --> 00:36:52,430
+所以，再次，这一切都归根结底国家的位置，
+So once again, It all comes down to the position the country's
+in,
+
+527
+00:36:52,890 --> 00:36:56,310
+也许在商业周期内，他们的市场现在的样子。
+perhaps within the business cycle, the way their markets
+currently are.
+
+528
+00:36:56,930 --> 00:36:58,190
+这就是影响它的原因。
+And that is what influences it there.
+
+529
+00:36:59,810 --> 00:37:02,550
+除此之外，你还有多样性和稳定性。
+Beyond that, you've then also got diversity and stability.
+
+530
+00:37:03,740 --> 00:37:08,360
+多种多样的国家并不受到特定商品的影响，但当我们审视
+Countries that are very diverse aren't affected by particular
+commodities, but when we look at
+
+531
+00:37:08,360 --> 00:37:13,660
+商品商品货币，我的意思是，某些货币受到某些商品商品商品
+commodity currencies, what I mean by this is currencies that are
+affected very strongly by certain
+
+532
+00:37:13,660 --> 00:37:14,140
+初级商品。
+commodities.
+
+533
+00:37:14,980 --> 00:37:19,880
+新西兰就是一个很好的例子，新西兰元深受牛奶价格的影响，因为:
+New Zealand's a good example, the New Zealand dollar is affected
+very much by milk prices because
+
+534
+00:37:19,880 --> 00:37:24,060
+他们是世界上最大的牛奶出口国之一。
+they are one of the world's biggest, where they are the biggest
+exporter of milk in the world.
+
+535
+00:37:24,560 --> 00:37:28,680
+因此，他们的经济与牛奶价格紧密相连。
+So their economy is very, very tied to the price of milk.
+
+536
+00:37:29,680 --> 00:37:30,380
+同样，加拿大
+Likewise, Canada
+
+537
+00:37:32,010 --> 00:37:38,470
+与石油关系密切所以石油价格的下跌意味着收入流入加拿大
+It's very linked to oil, so a drop in the oil prices means that
+the earnings going into Canada
+
+538
+00:37:38,470 --> 00:37:43,550
+因此，加拿大元的价值略低一点。
+are less and therefore Canadian dollar is worth a little bit
+less.
+
+539
+00:37:44,150 --> 00:37:49,090
+所以它们联系很好，某些商品货币与它是什么商品，
+So they're very well linked, certain commodity currencies to
+whatever commodity it is,
+
+540
+00:37:49,410 --> 00:37:54,940
+同样，澳大利亚和俄罗斯的矿物也与商品密切相关。
+likewise minerals in Australia and Russia are also very well
+linked to commodities.
+
+541
+00:37:57,220 --> 00:37:59,180
+最后，政治不稳定。
+Finally, political instability.
+
+542
+00:38:00,110 --> 00:38:02,590
+如果你突然在经济中遇到很多不确定因素
+If you suddenly get a lot of uncertainty within the economy
+
+543
+00:38:03,390 --> 00:38:08,150
+很快会去取你的钱因为你不知道那里会发生什么事
+There will be a rush to remove your money because you don't know
+what's going to happen there.
+
+544
+00:38:08,410 --> 00:38:10,830
+所以，你又可以卖掉某种货币。
+So again, you get selling off a certain currency.
+
+545
+00:38:12,310 --> 00:38:18,530
+2015年底南非兰德地区尤为普遍。
+This particularly prevalent in the South African Rand towards the
+end of 2015.
+
+546
+00:38:18,930 --> 00:38:21,810
+我一会儿就给你一个机会
+And I will just show you a chance of that in a moment.
+
+547
+00:38:24,100 --> 00:38:26,200
+因此，我们这里有一些干预的例子。
+So here we have a couple of examples of intervention.
+
+548
+00:38:27,220 --> 00:38:28,940
+首先，你有一个口头发言。
+Firstly, you have a verbal intervention.
+
+549
+00:38:29,740 --> 00:38:32,660
+这是日本银行的一个成员干的。
+This was done by one of the members of the Bank of Japan.
+
+550
+00:38:33,520 --> 00:38:38,780
+他说，新的干预措施仍然在工具包中。
+And what he came out and said, he said, new intervention is very
+much still in the toolkit.
+
+551
+00:38:40,180 --> 00:38:42,320
+因此，市场价格是它。
+Therefore, the market prices it in.
+
+552
+00:38:42,460 --> 00:38:45,140
+你看到的左边的图表是一美元对日元
+The chart that you're seeing on the left is a dollar against the
+yen.
+
+553
+00:38:46,740 --> 00:38:51,880
+美元坚挺是市场走势较强，也是日元的疲软（美元走强）
+Dollar strength is the market moving higher, which is also yen
+weakness.
+
+554
+00:38:52,360 --> 00:38:55,240
+所以，你可以看到日元随着美元买入而变弱。
+So you see the yen becomes weaker as the dollar gets bought.
+
+555
+00:38:56,350 --> 00:38:59,530
+再说一遍，在右手图上，你也看到了同样的东西。
+And again, you see the same thing on the right hand chart.
+
+556
+00:38:59,730 --> 00:39:01,690
+这是美元对南非回合。
+This is the dollar against the South African round.
+
+557
+00:39:02,700 --> 00:39:07,090
+当他们的财政部长被解雇后出现了不确定因素
+And when the uncertainty came from their finance minister being
+fired,
+
+558
+00:39:08,380 --> 00:39:13,380
+急着要从南非拿钱因为你不知道下一个谁来
+there was a rush to take money out of South Africa because you
+didn't know who was coming in next.
+
+559
+00:39:14,440 --> 00:39:20,140
+我们不知道他们的政策会是什么所以这造成了很多不确定因素
+We didn't know what their policies were going to be and so it
+creates an amount of uncertainty and
+
+560
+00:39:20,280 --> 00:39:24,380
+它压抑了货币的价值这就是你看到的在这两张图表。
+it depresses the value of the currency and that is what you're
+seeing in both of those charts there.
+
+561
+00:39:25,740 --> 00:39:26,460
+一项来自干预，
+One from intervention,
+
+562
+00:39:27,230 --> 00:39:28,170
+一种来自不确定因素。
+one from uncertainty.
+
+563
+00:39:32,100 --> 00:39:35,620
+商品市场是有形货物市场。
+Commodity markets, these are the markets for physical goods.
+
+564
+00:39:36,200 --> 00:39:38,580
+现在你有两个领域商品市场。
+Now you've got two areas to the commodity markets.
+
+565
+00:39:39,260 --> 00:39:45,520
+你拥有现货市场，而这是实际买卖实物商品的市场
+You've got the spot market and this is the market for actually
+trade in the physical goods right
+
+566
+00:39:45,520 --> 00:39:45,880
+现在
+now.
+
+567
+00:39:46,780 --> 00:39:50,320
+购买石油购买实际的石油桶现在
+So the buying of oil, buying the actual barrels of oil right now.
+
+568
+00:39:50,940 --> 00:39:52,560
+然后你就拥有了期货市场
+And you've then got the futures market.
+
+569
+00:39:52,880 --> 00:39:53,740
+期货市场
+The futures market.
+
+570
+00:39:54,630 --> 00:39:59,090
+这是在未来某个特定时间交付一定数量的货物
+It's for the delivery of a certain amount of goods at a specific
+time in the future.
+
+571
+00:39:59,450 --> 00:40:02,890
+正如我所说，我们马上就可以更深入地了解未来。
+And as I say, we'll get on to futures a little bit more in a
+moment.
+
+572
+00:40:03,190 --> 00:40:07,110
+这就是期货市场从初级商品市场发展的地方。
+And this is where futures markets develop from the commodities
+markets.
+
+573
+00:40:08,090 --> 00:40:10,650
+现在你有四个不同的领域商品市场。
+Now you've got four different areas of the commodity markets.
+
+574
+00:40:11,470 --> 00:40:11,670
+首先，
+Firstly,
+
+575
+00:40:12,390 --> 00:40:15,730
+你有能源市场，这是石油，天然气
+you have the energy market. This is oil, gas,
+
+576
+00:40:17,070 --> 00:40:19,610
+用来创造能源的产品。
+products that are used to create energy with it.
+
+577
+00:40:19,730 --> 00:40:21,830
+它还包括煤、供热油。
+It also includes coal, heating oil.
+
+578
+00:40:22,370 --> 00:40:25,330
+然后，你得到了农业，被称为Ags。
+You've then got the agricultural, known as Ags.
+
+579
+00:40:25,750 --> 00:40:26,870
+这是小麦，咖啡，
+This is wheat, coffee,
+
+580
+00:40:28,420 --> 00:40:29,980
+基本上你可以吃的东西。
+anything that basically you can eat.
+
+581
+00:40:31,140 --> 00:40:35,860
+虽然它也确实深入到棉花等一些方面，
+Although it does also extend a little bit further into things
+like cotton as well,
+
+582
+00:40:36,040 --> 00:40:37,060
+任何能生长的东西。
+anything that can be grown.
+
+583
+00:40:38,340 --> 00:40:40,140
+在那边，你有家畜
+Beyond there, you've got livestock,
+
+584
+00:40:41,700 --> 00:40:43,680
+这些猪肚、活牛、
+so these pork bellies, live cattle,
+
+585
+00:40:44,340 --> 00:40:47,200
+这些都是可以集中起来成为一些只是合同一样。
+these can all be bunched into a few just contracts as well.
+
+586
+00:40:47,980 --> 00:40:51,460
+最后，金属，金，银，白金，铜，等等。
+And finally, metals, gold, silver, platinum, copper, etc.
+
+587
+00:40:52,420 --> 00:40:58,900
+这两种金属在贵金属和工业金属之间也分为两度，前者更接近现金，后者更接近工业。
+These are also two -degree split between precious metals that are
+more akin to cash and industrial
+
+588
+00:40:58,900 --> 00:41:03,020
+金属实际用来制造锡、锌、锌、
+metals that are actually used for creating things like tin, zinc,
+
+589
+00:41:03,820 --> 00:41:04,280
+铜，铅，
+copper, lead,
+
+590
+00:41:05,540 --> 00:41:11,970
+市场。因此，这里略有差异，但所有商品市场基本上都在
+those kind of markets. So, slight difference there, but all
+commodity markets do work in essentially
+
+591
+00:41:11,970 --> 00:41:18,260
+现在，因为初级商品市场所处理的是有形资产而不是有形资产。
+the same way. Now, because commodity markets are dealing with a
+physical asset rather than
+
+592
+00:41:18,260 --> 00:41:20,780
+以库存和债券计的现金，
+cash in terms of stocks and bonds,
+
+593
+00:41:21,830 --> 00:41:23,670
+货币显然是现金。
+And currencies obviously being cash.
+
+594
+00:41:24,770 --> 00:41:27,570
+涉及承运费用。
+There is a cost of carry involved.
+
+595
+00:41:28,050 --> 00:41:32,170
+如果你有200吨的咖啡
+If you've got 200 tons of coffee,
+
+596
+00:41:32,530 --> 00:41:36,090
+你得把它放在某个地方你不能留着它
+you've got to put that somewhere. You can't just keep it.
+
+597
+00:41:36,530 --> 00:41:42,930
+如果是股票，你可以在某个地方把它们当作股票证书，但并不花费你
+If it's a stock, you can have them as a stock certificate
+somewhere and it doesn't really cost you
+
+598
+00:41:42,930 --> 00:41:46,470
+任何储存和后勤运输费用。
+anything in terms of storage and logistical transportation costs.
+
+599
+00:41:46,690 --> 00:41:50,750
+所以这也是价格中嵌入的所以这就是为什么
+So this is also embedded into the price and this is why
+
+600
+00:41:51,710 --> 00:41:58,100
+一般来说，商品未来将比现货价格成本更高因为它必须
+A commodity future in general will cost more than the spot price
+because it's got to
+
+601
+00:41:58,100 --> 00:42:02,520
+也考虑到如果你在六个月内拿到了什么东西，6个月后，有人必须支付
+also take into account that if you're getting something in six
+months time someone has got to pay
+
+602
+00:42:02,520 --> 00:42:07,280
+储存该商品，直到你收到。
+for the storage of that commodity until you receive it.
+
+603
+00:42:07,500 --> 00:42:12,240
+因此，在期货价格中就加上了运费。
+So that is where the cost of carry is added into the futures
+price.
+
+604
+00:42:13,680 --> 00:42:14,280
+最后
+And finally
+
+605
+00:42:15,450 --> 00:42:21,450
+这些市场的大多数人是生产者或最终用户。
+Who are they used by? The majority of people in these markets are
+the producers or the end users of
+
+606
+00:42:21,450 --> 00:42:27,650
+投向市场以获得最佳价格，同时将风险套到实际
+the products. Going to market to get the best prices and also to
+hedge their risk to actually
+
+607
+00:42:27,650 --> 00:42:31,070
+管理价格他们要去获得项目。
+manage the price that they're going to get the items at.
+
+608
+00:42:31,510 --> 00:42:33,390
+这就是高质量市场的目的。
+And that is the aim of the quality markets.
+
+609
+00:42:35,790 --> 00:42:39,570
+美元对商品价格有很大影响。
+The US dollar has a very big influence on commodity prices.
+
+610
+00:42:40,260 --> 00:42:43,400
+理由是大多数商品是以美元为价格的。
+Reason being the majority of commodities are priced in dollars.
+
+611
+00:42:44,320 --> 00:42:49,730
+如果美元升值了，你需要更多的货币来买美元
+So... If the dollar rises in value, you need more of your
+currency to buy dollars,
+
+612
+00:42:50,410 --> 00:42:53,790
+从而有效地使商品以本国货币的价格更高。
+which effectively makes commodities more expensive in your own
+currency.
+
+613
+00:42:54,980 --> 00:43:00,120
+这反过来又减少了对商品的需求，压低了商品的价格。
+This in turn then reduces demand for commodities and depresses
+the price of them.
+
+614
+00:43:01,010 --> 00:43:06,340
+这只能达到目前的程度，因为人们仍然需要这些商品。
+This can only go so far in the sense that people do still need
+the commodities.
+
+615
+00:43:06,740 --> 00:43:08,340
+因此，需求将继续存在。
+So demand will remain.
+
+616
+00:43:09,040 --> 00:43:14,120
+然而，从交易员的观点来看，美元坚挺的急剧增长（美元走强）
+However, from a trader's point of view, very sudden increase in
+strength of the dollar.
+
+617
+00:43:15,170 --> 00:43:18,070
+可以敲敲敲敲击下降
+Can have a knock on decreasing
+
+618
+00:43:19,130 --> 00:43:24,170
+商品价格，和同样的反面来保持你对事物的关注。
+price in commodities and likewise the other way around so
+something to keep your eyes on.
+
+619
+00:43:25,200 --> 00:43:27,720
+接下来是地缘政治和欧佩克
+Next up we've got geopolitics and OPECs.
+
+620
+00:43:28,100 --> 00:43:34,430
+首先，欧佩克是石油输出国的组织，是石油输出国政府的组织。
+Firstly OPEC is the organisation of petroleum exporting countries
+and this
+
+621
+00:43:34,430 --> 00:43:38,290
+以中东的少数国家为重点。
+is focused around a small group of countries predominantly in the
+Middle East.
+
+622
+00:43:39,110 --> 00:43:45,690
+欧佩克最大的石油输出国组织是沙特阿拉伯，其次是伊朗和伊拉克。
+The biggest of OPEC is Saudi Arabia followed by Iran and Iraq and
+
+623
+00:43:46,820 --> 00:43:52,900
+他们将就他们在一定时期内将从事多少生产达成协议。
+They will come to an agreement on how much production they are
+going to do over a certain period of
+
+624
+00:43:52,900 --> 00:43:53,160
+时间。
+time.
+
+625
+00:43:54,020 --> 00:43:57,720
+这显然对石油价格有非常大的影响。
+This obviously has a very big impact on the price of oil.
+
+626
+00:43:58,440 --> 00:44:03,600
+然后它们就会释放出增产还是减产
+They would then release whether they're going to increase or
+decrease production and consequently if
+
+627
+00:44:03,600 --> 00:44:07,240
+生产量下降价格一般会上涨
+you see a decrease in production the price is generally going to
+rise.
+
+628
+00:44:08,520 --> 00:44:15,540
+除此之外，由于一般而言在少数国家生产初级商品，
+Beyond that, because commodities are produced in generally a
+smaller number of countries,
+
+629
+00:44:16,560 --> 00:44:21,840
+这些国家的任何地缘政治问题将直接影响到
+any geopolitical issues in those countries is going to have a
+direct knock on impact to the
+
+630
+00:44:21,840 --> 00:44:22,660
+商品生产者。
+commodities producer.
+
+631
+00:44:23,700 --> 00:44:30,080
+所以当俄罗斯试图入侵乌克兰时，我们看到了乌克兰的这种情形。
+So we saw this with Ukraine when Russia was looking to invade
+them or annex parts
+
+632
+00:44:30,080 --> 00:44:30,560
+乌克兰。
+of Ukraine.
+
+633
+00:44:31,720 --> 00:44:36,900
+这对天然气价格产生了影响，因为有许多天然气管道可以泵。
+This had an impact on natural gas prices because there are a lot
+of natural gas pipelines that pump.
+
+634
+00:44:37,440 --> 00:44:43,700
+俄罗斯的天然气是欧洲最大的生产商之一，
+Gas from Russia, one of the largest producers to Europe, an area
+that doesn't produce a
+
+635
+00:44:43,700 --> 00:44:48,340
+大量的天然气。这就是地缘政治影响的来源。
+great deal of natural gas at all. So that's where geopolitical
+impact comes in.
+
+636
+00:44:49,990 --> 00:44:52,390
+接下来，你有供求关系然后是替代品
+Next up, you've got supply and demand and then substitutes.
+
+637
+00:44:53,440 --> 00:44:59,000
+在供求方面，随着国家、某些经济体的发展，这种变化。
+In terms of supply and demand, this changes as countries, certain
+economies advance.
+
+638
+00:44:59,760 --> 00:45:00,540
+我们在中国看到了这个
+We saw this in China.
+
+639
+00:45:01,660 --> 00:45:03,860
+随着中国成为一个富有和富裕的国家，
+As China became a richer and richer country,
+
+640
+00:45:04,800 --> 00:45:10,720
+通常肉类比谷物贵，所以你看到了
+demand for portbellies went up. Meat is generally more expensive
+than grain and so you saw an
+
+641
+00:45:10,720 --> 00:45:15,700
+随着中国消费力增长，对猪肉仁的需求增加，
+increased demand for pork bellies as China spending power
+increased and also a
+
+642
+00:45:16,350 --> 00:45:22,750
+粮食需求减少，因为粮食需求经常被用作肉类和课程的替代物
+decrease in demand for grain because that was often used as a
+substitute for meat and course
+
+643
+00:45:22,750 --> 00:45:25,410
+其价格要低得多。
+of the fact that it is that much cheaper.
+
+644
+00:45:26,150 --> 00:45:32,700
+您还有替代品，这又会影响
+Also you have substitutes and this can again have an impact on
+the price of
+
+645
+00:45:32,700 --> 00:45:34,200
+主要商品。
+the main commodity.
+
+646
+00:45:35,000 --> 00:45:37,420
+所以，如果你在看页岩气，例如，
+So if you're looking at shale gas for example,
+
+647
+00:45:38,210 --> 00:45:39,130
+还有页岩油
+And shale oil.
+
+648
+00:45:40,450 --> 00:45:47,120
+这可能对天然气油的价值产生影响，因为
+This can have an impact on the value of oil of gas because this
+
+649
+00:45:47,120 --> 00:45:51,040
+额外的生产进入市场将限制价格的上涨。
+extra production coming to market will limit the price increase.
+
+650
+00:45:51,700 --> 00:45:51,860
+不过
+However,
+
+651
+00:45:52,860 --> 00:45:58,460
+因为页岩气的生产成本比正常天然气高得多，
+because production costs of shale gas are that much higher than
+normal natural gas,
+
+652
+00:45:59,270 --> 00:46:03,710
+意思是它只成为超过一定价值的可行产品。
+it means that it only becomes a viable product above a certain
+value.
+
+653
+00:46:04,110 --> 00:46:06,070
+所以你需要价值才能超越它。
+And so you need the value to rise above that.
+
+654
+00:46:06,310 --> 00:46:08,350
+某种程度上，它可以有一点点的顶峰。
+And in a way, it can have a slight capping.
+
+655
+00:46:10,890 --> 00:46:11,570
+还有
+And
+
+656
+00:46:12,320 --> 00:46:13,720
+最后是库存。
+finally, inventories.
+
+657
+00:46:14,970 --> 00:46:16,690
+如你所知，商品是有形的。
+As you know, commodities are physical.
+
+658
+00:46:17,090 --> 00:46:23,310
+特别是农业期货或农产品
+And so, items that spoil, think in particularly agricultural
+futures or agricultural products,
+
+659
+00:46:24,180 --> 00:46:26,200
+如果有人有大库存
+if someone has got a very large inventory,
+
+660
+00:46:26,880 --> 00:46:29,140
+如果被握住，它就会腐烂。
+It is going to spoil if it is held onto.
+
+661
+00:46:29,860 --> 00:46:34,740
+这样存货就可以被倾销这会对市场产生非常压抑的影响
+So the inventory can be dumped and this can have a very
+depressive impact on the market.
+
+662
+00:46:35,000 --> 00:46:39,140
+实际上是卖火卖了很多东西
+It effectively comes a fire sale where you get a lot of selling,
+
+663
+00:46:39,400 --> 00:46:45,620
+有很多存货要上市因为如果他们现在不收钱
+a lot of inventory coming to market because if they don't take
+some money for it now effectively
+
+664
+00:46:45,620 --> 00:46:50,710
+它会腐烂，然后它将是一文不值。
+it will rot and then it will be worthless.
+
+665
+00:46:53,280 --> 00:46:56,340
+持有清单的地方也非常重要。
+Where the inventories are held is very important as well.
+
+666
+00:46:56,840 --> 00:47:00,690
+世界贸易倡议原油期货的主要枢纽，
+The main hub for WTI crude futures,
+
+667
+00:47:00,990 --> 00:47:06,290
+美国的主要石油期货是库希姆-奥-古拉荷马。
+so the main oil futures in the US is a Cushing -O -Clahoma.
+
+668
+00:47:06,870 --> 00:47:11,490
+这就是未来的价格来源。
+This is where the futures are priced from.
+
+669
+00:47:12,090 --> 00:47:14,250
+所以如果你在库辛有大供应
+So if you've got a big supply in Cushing,
+
+670
+00:47:15,090 --> 00:47:17,550
+即使生产正在下降，但一般而言，
+even if production is falling, which would generally
+
+671
+00:47:18,720 --> 00:47:23,180
+涨价是因为商品越来越少
+Increase the price because there's less and less of the commodity
+around.
+
+672
+00:47:23,540 --> 00:47:29,840
+大型供应商库兴(Cushing)总能被推入市场，并有效地维持
+The large supplier, Cushing, can always be pushed into the market
+and effectively can maintain
+
+673
+00:47:29,840 --> 00:47:34,180
+事实上，如果它突然被放入市场
+a lower price of oil. And in fact, if it is suddenly released
+into the market,
+
+674
+00:47:34,920 --> 00:47:39,300
+尽管削减了生产量，但实际上它仍能压低石油价格。
+then it can actually depress the price of oil despite the fact of
+production cuts.
+
+675
+00:47:40,520 --> 00:47:42,900
+所以我们要进入衍生品市场期货和选择
+So we're on to the derivatives market, futures and options.
+
+676
+00:47:43,200 --> 00:47:47,080
+我不会去其他复杂的衍生物涉及CDS,CDO,
+I'm not going to go into other complex derivatives involving
+CDSs, CDOs,
+
+677
+00:47:47,560 --> 00:47:50,300
+互换等，但随时可以阅读它们。
+swaps, et cetera, but feel free to read up on them.
+
+678
+00:47:51,280 --> 00:47:55,630
+当时机到来的时候，当它们相关的时候，再次与我们交易的市场有关，
+When the time comes that they are relevant, once again to the
+markets that we're trading,
+
+679
+00:47:55,830 --> 00:47:56,210
+当然，
+then of course,
+
+680
+00:47:56,910 --> 00:47:58,390
+在那上面将有许多流。
+there will be quite a few streams on that.
+
+681
+00:48:00,060 --> 00:48:01,920
+未来和选择来自何处？
+So where did futures and options come from?
+
+682
+00:48:02,160 --> 00:48:07,180
+其理念是，它们用来对冲基本资产，因此为什么它们衍生出其中之一
+The idea is they're used to hedge the underlying asset, hence why
+they are derivative of either
+
+683
+00:48:07,180 --> 00:48:10,200
+债券、商品和货币。
+stocks, bonds, commodities, and currencies.
+
+684
+00:48:11,040 --> 00:48:12,980
+它们都始于商品市场。
+They all started in commodity markets.
+
+685
+00:48:14,260 --> 00:48:20,500
+认为你和别人安排了合同交付一定数量的
+The idea being that you arranged with someone else a contract to
+deliver a specific amount of a
+
+686
+00:48:20,500 --> 00:48:23,790
+产品在一定日期的某一价格。
+product on a certain date for a certain price.
+
+687
+00:48:24,030 --> 00:48:26,070
+这是一份远期合同因为他们都是
+This was a forward contract because they were all
+
+688
+00:48:27,780 --> 00:48:30,280
+单独逐个谈判。
+Negotiated individually from person to person.
+
+689
+00:48:30,520 --> 00:48:31,820
+然后，它们成为标准化的。
+They then became standardized.
+
+690
+00:48:32,520 --> 00:48:38,160
+因此，比如说，每个石油合同，每一个黄金合同，都会达到一个标准金额。
+So every oil contract, for example, every gold contract would
+then be for a standard amount.
+
+691
+00:48:38,540 --> 00:48:43,920
+所以，然后会发生什么，合同可以交换交易因为每个人都知道
+So what could then happen is the contracts could then be exchange
+traded because everyone knew
+
+692
+00:48:43,920 --> 00:48:47,740
+如果你买一个合同，两个合同，三，四，
+exactly what you would get if you bought one contract, two
+contracts, three, four,
+
+693
+00:48:47,880 --> 00:48:52,260
+所以它们最终发展成交换贸易，
+five, et cetera. So that is how they eventually developed into
+exchange trade,
+
+694
+00:48:52,700 --> 00:48:53,340
+交易合同。
+traded contracts.
+
+695
+00:48:54,220 --> 00:48:55,200
+我们也看到了...
+And we also saw the...
+
+696
+00:49:00,480 --> 00:49:01,600
+就特定而言
+For a particular
+
+697
+00:49:02,800 --> 00:49:14,240
+价格，
+price,
+
+698
+00:49:16,060 --> 00:49:20,150
+价格是你在期货市场上在交易所上付出的价格
+the price being the price that you paid in the futures market on
+the exchange.
+
+699
+00:49:21,430 --> 00:49:25,150
+在期货合约中，也有很重要的事情值得注意，它们被利用。
+Also big thing to note with futures contracts, they are
+leveraged.
+
+700
+00:49:26,880 --> 00:49:31,430
+一项石油合同包括一千桶石油。
+One oil contract includes a thousand barrels of oil.
+
+701
+00:49:31,930 --> 00:49:32,390
+因此，
+Therefore,
+
+702
+00:49:33,070 --> 00:49:39,670
+如果你以每桶50美元购买合同，合同实际上价值50 000美元。
+if you buy a contract for $50 a barrel, effectively the contract
+is worth $50,000.
+
+703
+00:49:42,570 --> 00:49:47,790
+这意味着您不需要特别大涨价才能真正赚很多钱
+This means that you do not need a particularly big price increase
+to actually make quite a lot of
+
+704
+00:49:47,790 --> 00:49:52,490
+期货合约上的钱。您只需在期货合同上增加一分钱。
+money on a futures contract. You only need a one cent increase in
+the
+
+705
+00:49:53,410 --> 00:49:55,310
+WTI石油合同的价值。
+Value of a WTI oil contract.
+
+706
+00:49:55,890 --> 00:49:57,950
+这会给你10美元的利润
+And this will give you a $10 profit.
+
+707
+00:49:58,230 --> 00:50:00,610
+那比一分的一千倍
+That being a thousand times the one cent.
+
+708
+00:50:01,070 --> 00:50:06,490
+所以你可以看到如何通过期货合约很快地赚到和损失很多钱。
+So you can see how you can make and lose a lot of money very
+quickly with futures contracts.
+
+709
+00:50:07,850 --> 00:50:14,500
+这就是为什么他们交易很好，并且他们非常猜测的东西。
+And that is why they are very well traded and something that
+they're very well speculated on.
+
+710
+00:50:15,210 --> 00:50:17,750
+现在转到选项。 选项可以做什么？
+Now moving on to options. What do options do?
+
+711
+00:50:18,490 --> 00:50:22,050
+选择权，它们赋予选择权的买方。
+Options, they give the right to the buyer of the option.
+
+712
+00:50:23,230 --> 00:50:29,830
+但不是购买或出售未来或特定资产的义务
+But not the obligation to buy or sell a future or a specific
+asset
+
+713
+00:50:30,230 --> 00:50:32,410
+未来的具体价格。
+at a specific price in the future.
+
+714
+00:50:33,070 --> 00:50:37,930
+现在他们实际上不必选择当我们得到罢工价格，你会看到
+Now they do not actually have to take up the option when we get
+to the strike price as you will see
+
+715
+00:50:37,930 --> 00:50:42,730
+下一段影片中。你其实不必选择，你只是失去了对这段视频的溢价。
+in the next video. You don't actually have to take the option,
+you just lose the premium on the
+
+716
+00:50:42,730 --> 00:50:43,030
+选项。
+option.
+
+717
+00:50:43,970 --> 00:50:46,690
+另一方面，卖家则被称为作家
+The seller on the other hand, they're known as the writer,
+
+718
+00:50:47,370 --> 00:50:52,950
+所以保费基本上就是保证你能够
+they get paid the premium. So the premium is essentially your
+insurance to guarantee that you can
+
+719
+00:50:52,950 --> 00:50:58,510
+在选择到期时，以一定价格购买期货或资产。
+buy your futures or your asset at a certain price when the option
+expires.
+
+720
+00:50:59,490 --> 00:51:06,860
+作家得到这个溢价但是他们承担了目前的风险
+The writer gets that premium but they then shoulder the risk that
+the current
+
+721
+00:51:06,860 --> 00:51:12,400
+价格可能要高得多而且他们还是得按照最初的约定向你们提供资产
+price could be a lot higher and they still got to provide you
+with the asset at the original agreed
+
+722
+00:51:12,400 --> 00:51:15,360
+价格。所以，两种不同的选择。
+price. So, two different types of options.
+
+723
+00:51:15,980 --> 00:51:16,740
+你有一个呼叫选项。
+You have a call option.
+
+724
+00:51:17,460 --> 00:51:19,040
+这是购买的权利。
+This is the right to buy.
+
+725
+00:51:20,030 --> 00:51:25,730
+并且你有一个选择。这是销售的权利，再次，超过特定价格或
+And you have a put option. This is the right to sell, again,
+beyond a specific price or at a
+
+726
+00:51:25,730 --> 00:51:29,290
+这是未来和选择的关键
+specific strike price. And that's the key to futures and options.
+
+727
+00:51:34,380 --> 00:51:37,900
+期货市场是管理风险的市场
+Okay, the futures market is a market for managing risk.
+
+728
+00:51:38,870 --> 00:51:42,810
+举个例子，我们来看看农民和面包师
+Now, in this example, we're going to take a look at a farmer and
+a baker.
+
+729
+00:51:43,530 --> 00:51:46,530
+现在，一个生产小麦的农民的风险。
+Now, the risk for a farmer who's producing wheat.
+
+730
+00:51:47,300 --> 00:51:53,100
+是因为小麦的价值在他种植小麦并来出售小麦时下降。
+Is that the value of wheat falls by the time he harvises wheat
+and comes to sell it.
+
+731
+00:51:53,400 --> 00:51:59,380
+这对农民来说是个风险因为他已经得到了他的花费
+The value may well have dropped. That is a risk to the farmer
+because he's already had his outlay of
+
+732
+00:51:59,380 --> 00:52:00,220
+人事费，
+staffing costs,
+
+733
+00:52:01,500 --> 00:52:02,540
+给他的机器加油
+fueling his machinery.
+
+734
+00:52:03,870 --> 00:52:06,410
+所以他想要价钱维持不变面包师的风险
+So he wants the price to stay up. The risk for the baker.
+
+735
+00:52:07,580 --> 00:52:13,540
+他们已经同意了把面包卖给超市的价格
+It's at the price rises. They've already agreed a price to sell
+their bread out to a supermarket.
+
+736
+00:52:14,400 --> 00:52:16,100
+所以他们必须为此价格生产。
+And so they've got to produce it for that price.
+
+737
+00:52:16,440 --> 00:52:20,900
+如果小麦价格上上下上涨，它就会挤压他们的利润率。
+It is going to squeeze their profit margins if the price of wheat
+goes higher and higher.
+
+738
+00:52:21,460 --> 00:52:27,260
+那么，会发生什么，他们会签订合同
+So what happens is they will enter into a contract for
+
+739
+00:52:28,650 --> 00:52:30,650
+他们都对这个价格很满意
+a price that they're both quite happy with.
+
+740
+00:52:31,630 --> 00:52:32,730
+所以三个月后
+So in three months time,
+
+741
+00:52:33,930 --> 00:52:38,690
+农夫会给面包师送上一千桶小麦
+the farmer will deliver the baker a thousand bushels of wheat.
+
+742
+00:52:40,070 --> 00:52:41,730
+面包师将支付
+And the baker will pay
+
+743
+00:52:42,380 --> 00:52:45,980
+这个例子是，他们每辆巴士100美元。
+$100 a bus from for them in this example.
+
+744
+00:52:46,580 --> 00:52:50,930
+也就是说，他们两人的风险都降低了。
+Now what this means is that their risk for both of them is
+reduced.
+
+745
+00:52:51,330 --> 00:52:52,770
+他们两个都得到了什么
+They're both getting what
+
+746
+00:52:54,280 --> 00:52:59,530
+他们想要小麦，他们都得到一个价格
+they want for their wheat. They're both getting a price that
+they're happy with for the right
+
+747
+00:52:59,530 --> 00:53:05,990
+因此，合同开始时的小麦是否80和80
+amount. So it doesn't matter if wheat at the beginning of the
+contract was 80 and
+
+748
+00:53:05,990 --> 00:53:10,550
+它像这样移动不停地上下下下，最终下降。
+it moves around like this and keeps going up and down and
+eventually drops.
+
+749
+00:53:10,750 --> 00:53:11,490
+没关系
+It doesn't matter.
+
+750
+00:53:13,890 --> 00:53:18,050
+他们有一百个了，他们都非常满意
+They've got it for a hundred. They're both more than happy with
+that.
+
+751
+00:53:18,310 --> 00:53:19,930
+它满足了他们的需要。
+It meets both of their needs.
+
+752
+00:53:20,230 --> 00:53:26,230
+现实世界中发生的事情有点不同，因为它非常
+So that is fine. What happens in the real world though is a
+little bit different because it is very
+
+753
+00:53:26,230 --> 00:53:32,710
+难得你发现一个农民已经得到了确切的销售量面包师想要的
+rare that you find a farmer who has got the exact amount to sell
+that a baker wants and both for the
+
+754
+00:53:32,710 --> 00:53:38,450
+显然面包师想要的价格要比农民愿意的价格低得多
+exact price. Obviously the baker is going to want at a much lower
+price than the farmer is willing
+
+755
+00:53:38,450 --> 00:53:42,690
+所以在现实世界里会发生什么？
+to sell it out. So what happens in the real world?
+
+756
+00:53:44,000 --> 00:53:47,060
+两者，或者我们先看农民
+The two, or we'll look at the farmer to start with,
+
+757
+00:53:47,970 --> 00:53:50,070
+将签订期货合约。
+will enter into a futures contract.
+
+758
+00:53:52,380 --> 00:53:53,380
+所以他
+So he
+
+759
+00:53:55,120 --> 00:53:59,180
+与一个交易商订立期货合约（交易员）
+enters into a futures contract with a trader who
+
+760
+00:54:03,030 --> 00:54:04,970
+向农民购买期货合约。
+buys futures contract from the farmer.
+
+761
+00:54:05,330 --> 00:54:09,910
+所以这意味着农民现在很矮
+So what this means is that the farmer is now short,
+
+762
+00:54:12,870 --> 00:54:14,450
+他卖了合同，
+he has sold the contract and
+
+763
+00:54:15,100 --> 00:54:17,630
+交易商现在很长了（交易员）
+the trader is now long.
+
+764
+00:54:19,870 --> 00:54:25,990
+所以农民的风险价格会下跌现在好处他的期货合约。
+So the farmer's risk that prices would fall and now a benefit to
+his futures contract.
+
+765
+00:54:26,590 --> 00:54:30,790
+如果他在100和100岁时出售期货合约
+If he has sold a futures contract at 100 and
+
+766
+00:54:32,720 --> 00:54:36,300
+价格下跌他的期货合约价值增加
+the price goes down, his futures contract increases in value.
+
+767
+00:54:37,290 --> 00:54:37,450
+同样，
+Likewise,
+
+768
+00:54:38,330 --> 00:54:42,570
+同一份合同与交易员长期，如果价格下跌，
+the same contract to the trader who is long if the price goes
+down,
+
+769
+00:54:43,480 --> 00:54:45,520
+他的合同在损失钱
+his contract is losing money.
+
+770
+00:54:47,360 --> 00:54:48,220
+那又怎样？
+So what
+
+771
+00:54:49,480 --> 00:54:50,180
+实际
+actually
+
+772
+00:54:51,350 --> 00:54:51,790
+发生？
+happens?
+
+773
+00:54:53,230 --> 00:54:54,290
+随着价格的变动
+As the price changes,
+
+774
+00:54:55,140 --> 00:54:58,380
+随着时间的推移，说它最终会沉没。
+Over time, say it does end up dipping down.
+
+775
+00:54:59,980 --> 00:55:04,820
+交易商会得到1000桶小麦（交易员）
+The trader is going to get given the 1,000 bushels of wheat
+
+776
+00:55:08,130 --> 00:55:10,650
+他将支付
+and he is going to pay the
+
+777
+00:55:11,880 --> 00:55:13,600
+农民一百块给他们
+farmer 100 for them.
+
+778
+00:55:14,760 --> 00:55:17,280
+如果价格下跌到50
+Now, if the price has dropped down here to 50,
+
+779
+00:55:19,970 --> 00:55:23,410
+交易商现在得到1000桶，他可以卖掉（交易员）
+the trader now gets 1,000 bushels and he can sell them
+
+780
+00:55:24,260 --> 00:55:26,260
+给别人50元
+To someone else for 50.
+
+781
+00:55:27,100 --> 00:55:31,900
+所以他自己每灌木丛损失50美元
+So he is banking himself a $50 loss per bushel,
+
+782
+00:55:32,220 --> 00:55:38,390
+相当于相当不健康的50 000美元损失，
+equating to a rather unhealthy $50,000 loss,
+
+783
+00:55:38,930 --> 00:55:42,030
+而不是他想要的东西
+not something that he's going to want. So that
+
+784
+00:55:43,000 --> 00:55:49,460
+实际发生的事情是商人是那个最终不得不支付农民和（交易员）
+is what happens in reality that the trader is the one who ends up
+having to pay the farmer and
+
+785
+00:55:50,660 --> 00:55:54,680
+然后他能做的是交易商其实不必持有这份合同（交易员）
+What he can then do is the trader doesn't actually have to hold
+onto this contract.
+
+786
+00:55:55,160 --> 00:56:00,440
+然后他可以再卖给二号交易员
+He can then sell it once again onto trader two and
+
+787
+00:56:02,790 --> 00:56:05,590
+他也许不能把它卖给他，例如:
+he may not sell it to him for, say,
+
+788
+00:56:06,700 --> 00:56:09,840
+物价下跌他以98美元卖掉
+the prices dropping, he'll sell it for $98.
+
+789
+00:56:11,800 --> 00:56:14,820
+这比失去5万要好得多
+Now, that's a much better deal than losing 50,000.
+
+790
+00:56:15,120 --> 00:56:17,400
+他现在才损失了2000
+He's only now lost 2,000.
+
+791
+00:56:20,060 --> 00:56:23,880
+然后会发生什么这个交易商可能（交易员）
+And what may then happen is this trader may
+
+792
+00:56:24,850 --> 00:56:25,470
+卖了他们。
+sell them on.
+
+793
+00:56:27,240 --> 00:56:31,040
+但到那时价格实际上又回升到
+But by then the price has actually risen back up to the
+
+794
+00:56:32,440 --> 00:56:36,600
+价格现在回调到105。
+wrong colour. The price is now back up to 105.
+
+795
+00:56:37,980 --> 00:56:44,870
+所以他实际上已经为自己银行一个不错的7000元赢。
+So he has actually banked himself a nice $7,000 win.
+
+796
+00:56:46,040 --> 00:56:51,740
+一直到现在还没有人给农夫钱因为合同还没签订
+And all throughout this, no one has actually paid the farmer yet
+because the contract has not yet
+
+797
+00:56:51,740 --> 00:56:52,440
+已过期。
+expired.
+
+798
+00:56:53,090 --> 00:56:56,250
+到了到期日就要有人付出代价
+Come the expiry, that is when someone has to pay.
+
+799
+00:56:56,450 --> 00:57:00,310
+那么，如何运作呢？谁实际支付谁和谁得到
+So how does that work? Who actually pays and who gets the
+
+800
+00:57:03,930 --> 00:57:04,850
+生产？
+produce?
+
+801
+00:57:05,770 --> 00:57:10,750
+发生的情况是，所有交易都通过所谓的信息交换所来清除。
+What happens is all trades are cleared through what is known as a
+clearing house.
+
+802
+00:57:13,050 --> 00:57:19,490
+因此，这是信息交换所降低人们去的风险
+So what this does is the clearing house reduces the risk that
+someone could go
+
+803
+00:57:19,490 --> 00:57:25,740
+突然突然决定实际上我不会付你钱，所以你
+out of business and suddenly decide actually I'm just not going
+to pay you and so you
+
+804
+00:57:25,740 --> 00:57:26,520
+钱拿不到
+don't get the money.
+
+805
+00:57:28,420 --> 00:57:33,000
+发生的情况是合同在三个月后到期。
+What happens is come the expiry of the contract in three months
+time.
+
+806
+00:57:34,890 --> 00:57:41,030
+信息交换所会把所有长长和长长的人
+The clearing house will take all of the various people who are
+long and
+
+807
+00:57:43,700 --> 00:57:48,950
+他们必须按目前价格支付他们所签订的许多合同。
+they will have to pay for however many contracts they have at the
+current price.
+
+808
+00:57:49,690 --> 00:57:51,090
+所有矮子，
+All the people who are short,
+
+809
+00:57:51,930 --> 00:57:52,630
+即农民，
+i.e. the farmers,
+
+810
+00:57:55,340 --> 00:57:57,440
+将必须交付
+will have to deliver the
+
+811
+00:57:59,110 --> 00:58:05,030
+和交易商或者其他任何可能的人（交易员）
+bushels and the traders or whoever else it may be.
+
+812
+00:58:05,470 --> 00:58:10,010
+面包师会付钱交换所会付钱
+Could well be the bakers will pay for them and the clearing house
+will
+
+813
+00:58:11,720 --> 00:58:13,940
+传播产品。
+disseminate the products.
+
+814
+00:58:14,740 --> 00:58:15,720
+现在一
+Now one
+
+815
+00:58:16,470 --> 00:58:23,220
+最后最后一件事，这就是未来确实变得有点混乱
+final thing and this is where futures do become a little bit
+confusing is as
+
+816
+00:58:23,940 --> 00:58:30,350
+我说一开始我们谈的期货合约是一百
+I said at the beginning the futures contract that we were talking
+about was a hundred
+
+817
+00:58:30,350 --> 00:58:33,340
+每一丛林每
+dollars per bushel for
+
+818
+00:58:35,110 --> 00:58:36,730
+一千两
+a thousand bushels.
+
+819
+00:58:37,800 --> 00:58:39,000
+现在
+Now the
+
+820
+00:58:41,660 --> 00:58:47,480
+交易员不必为
+Trader doesn't have to actually pay a full 100,000 for
+
+821
+00:58:48,520 --> 00:58:49,260
+合同。
+the contract.
+
+822
+00:58:50,420 --> 00:58:53,300
+交易商要做的就是铺设所谓的保证金（交易员）
+What the trader has to do is put up what's called margin.
+
+823
+00:58:57,060 --> 00:58:58,580
+差值是
+the margin is
+
+824
+00:58:59,330 --> 00:59:05,950
+理论上应弥补价格一天波动的数额
+an amount that theoretically should cover the one day fluctuation
+in the price
+
+825
+00:59:06,210 --> 00:59:10,090
+假设差值是5%
+of wheat. So, say the margin is 5%.
+
+826
+00:59:10,090 --> 00:59:10,890
+下
+The
+
+827
+00:59:12,860 --> 00:59:15,680
+交易员实际上购买了10万
+trader is effectively buying 100,000
+
+828
+00:59:23,300 --> 00:59:24,700
+下
+The
+
+829
+00:59:55,460 --> 00:59:58,000
+给你5000美元
+Given you an outlay of 5000.
+
+830
+00:59:58,720 --> 01:00:03,960
+那么接下来会发生什么呢？你有效地做了一个
+So what happens then is you have effectively made a
+
+831
+01:00:04,710 --> 01:00:05,370
+数值 400
+400
+
+832
+01:00:06,920 --> 01:00:10,210
+赢你
+% win on your
+
+833
+01:00:11,120 --> 01:00:17,520
+合同合同或支出，尽管合同
+contract or on the expenditure despite the fact that the contract
+
+834
+01:00:17,520 --> 01:00:19,700
+仅上升20%。
+has only gone up by 20%.
+
+835
+01:00:19,700 --> 01:00:21,580
+所以这就是它所在的地方
+So that is where it
+
+836
+01:00:22,610 --> 01:00:26,210
+管理现金流，因为人
+manages cash flow because the person
+
+837
+01:00:27,270 --> 01:00:33,730
+如果你是这个例子的面包师，你就可以
+Buying it doesn't need to have the full expenditure, so if you're
+the baker in this example and you
+
+838
+01:00:33,730 --> 01:00:40,910
+买合同未来，你只需要花五千现在仅仅维持
+are buying the contract for the future, you only have to spend
+5,000 right now just to maintain the
+
+839
+01:00:40,910 --> 01:00:45,740
+在你出售合同之前
+position that you have until you either sell the contract
+
+840
+01:00:47,070 --> 01:00:50,010
+或者你接受送货。
+or you take delivery.
+
+841
+01:00:50,530 --> 01:00:55,990
+当你接货时，你得到你的利润回来，然后你得到推倒 - 后退。
+When you take delivery, you get your margin back and you then get
+the push -offs.
+
+842
+01:00:57,700 --> 01:01:03,000
+这就是杠杆在期货合约中是如何运作的，因为它
+So that is how the leverage works in a futures contract in that
+it
+
+843
+01:01:03,810 --> 01:01:07,430
+您可借此机会赚大一笔钱
+offers you the opportunity to make a huge amount more money.
+
+844
+01:01:07,870 --> 01:01:08,250
+但同样，
+But likewise,
+
+845
+01:01:09,670 --> 01:01:16,070
+五千五千美金可以很快地被吃掉实际的5%
+$5,000 can be eaten up very quickly by a move of only 5 % in the
+actual
+
+846
+01:01:16,070 --> 01:01:17,750
+数值的...
+value of the...
+
+847
+01:01:18,620 --> 01:01:23,080
+这就是期货交易和期货市场如何运作。
+So that is how futures trading and futures markets work.
+
+848
+01:01:26,740 --> 01:01:30,800
+期权市场与期货关系密切
+The options market very closely linked to the futures in...
+
+849
+01:01:31,040 --> 01:01:33,960
+这是一种不同的套期保值方式。
+The sense that it is a different way of hedging.
+
+850
+01:01:34,340 --> 01:01:38,860
+它也与未来有关，你可以用选项来对未来定位进行套期保值。
+It is also linked to the futures that you can actually hedge your
+futures positions with options.
+
+851
+01:01:39,800 --> 01:01:43,520
+让我们从一个纯粹的避险角度来看待它。
+So let's have a look at it from just purely a hedging point of
+view to start with.
+
+852
+01:01:44,760 --> 01:01:48,880
+我们回到贝克的老例子记得我们记得
+We'll go back to our old example of the Baker and as we can
+recall,
+
+853
+01:01:49,600 --> 01:01:52,220
+贝克的风险是价格上涨
+the Baker's risk was that price rises.
+
+854
+01:01:54,320 --> 01:01:58,080
+对不起，他们之前做的是买期货合约
+excuse me, what they did before is they bought a futures
+contract.
+
+855
+01:01:58,560 --> 01:02:03,060
+每一灌木丛100美元，这意味着市场做了什么并不重要。
+$100 per bushel, which meant that it did not matter what the
+market did.
+
+856
+01:02:03,300 --> 01:02:07,880
+市场范围可能扩大，趋势可能下降，趋势可能上升。
+The market could range, it could trend down, it could trend up.
+
+857
+01:02:08,530 --> 01:02:12,150
+他们消除了任何价格波动风险，支付了100美元。
+They eliminated any price fluctuation risk and paid $100.
+
+858
+01:02:12,530 --> 01:02:14,150
+这样我们就给这个100美元
+So we'll call $100 this
+
+859
+01:02:14,870 --> 01:02:15,150
+价格。
+price.
+
+860
+01:02:16,390 --> 01:02:17,110
+所以有100块
+So there's $100.
+
+861
+01:02:17,910 --> 01:02:23,190
+现在，如果当他们送小麦的时候，
+Now, if come when they take delivery of the wheat,
+
+862
+01:02:23,630 --> 01:02:26,110
+事实上，价格是50美元以下。
+the price is in fact down here at $50.
+
+863
+01:02:27,520 --> 01:02:31,940
+买下这些期货看起来不像一个好主意因为他们实际上可以
+Buying those futures is not looking like such a bright idea
+because they could actually,
+
+864
+01:02:31,940 --> 01:02:34,440
+他们基本上支付50美元胜过赔率
+they're paying basically $50 over the odds.
+
+865
+01:02:35,180 --> 01:02:37,460
+但是，如果你在130美元这里交易的话
+However, if you're trading up here at $130,
+
+866
+01:02:38,180 --> 01:02:42,520
+他们走了，拯救自己 30美元每灌木丛，
+they have gone and saved themselves $30 per bushel,
+
+867
+01:02:42,800 --> 01:02:47,750
+这真是一个巨大的储蓄。现在，他们怎么能不买期货而这样做呢？
+which is quite a significant saving. Now, how else could they do
+this without buying the futures
+
+868
+01:02:47,750 --> 01:02:50,230
+未来没有差价支出吗？
+without having that margin outlay for the futures?
+
+869
+01:02:50,790 --> 01:02:53,510
+他们能做的就是买一个选择
+What they could do is they could buy an option.
+
+870
+01:02:54,150 --> 01:02:57,450
+在他们的情况下，因为风险是价格上涨，
+In their case, because the risk is a price rise,
+
+871
+01:02:58,230 --> 01:02:59,730
+他们将购买一个呼叫选项。
+they will be buying a call option.
+
+872
+01:03:01,940 --> 01:03:03,740
+现在，调用选项给出
+Now, the call option gives
+
+873
+01:03:04,710 --> 01:03:06,330
+你们的权利，而不尽应尽的义务。
+you the right but not the obligation.
+
+874
+01:03:07,100 --> 01:03:12,160
+在选择到期时，以规定的罢工价格购买期货。
+To buy futures at a specified strike price when the option
+matures.
+
+875
+01:03:12,620 --> 01:03:18,540
+三个月后这个选择就成熟了我们叫他们100美元罢工价格
+So say the option matures in three months time and we'll call
+their strike price $100.
+
+876
+01:03:22,060 --> 01:03:23,560
+当这些选项到期时，
+So when the options expire,
+
+877
+01:03:24,550 --> 01:03:25,930
+他们可以，如果他们愿意，
+they can, if they wish,
+
+878
+01:03:26,650 --> 01:03:28,470
+买小麦100美元。
+buy the wheat for $100.
+
+879
+01:03:29,860 --> 01:03:33,790
+现在，如果选项在70岁时过期的话
+Now, if the options expire down here at 70.
+
+880
+01:03:34,950 --> 01:03:37,750
+他们的行为是，他们不择手段。
+What they will do is they will not exercise the option.
+
+881
+01:03:38,130 --> 01:03:43,750
+他们不会在100岁时买小麦，相反，他们只是按目前的价格买小麦
+They won't buy the wheat up at 100. Instead, they will just buy
+the wheat at the prices currently
+
+882
+01:03:43,750 --> 01:03:45,270
+交易额下跌70美元。
+trading down at 70.
+
+883
+01:03:46,170 --> 01:03:49,150
+但是，如果我们在130美元交易
+If, however, we are trading up here at 130,
+
+884
+01:03:50,130 --> 01:03:51,710
+他们可以选择，
+they can exercise their option,
+
+885
+01:03:52,550 --> 01:03:53,330
+你吃小麦吧！
+take the wheat,
+
+886
+01:03:55,190 --> 01:04:00,960
+期货100元然后按当期价130元卖掉
+futures at 100 and then sell them for the current price at 130,
+
+887
+01:04:01,440 --> 01:04:02,140
+银行本身。
+banking themselves.
+
+888
+01:04:03,660 --> 01:04:04,940
+30美元每灌木林。
+$30 per bushel.
+
+889
+01:04:05,950 --> 01:04:10,770
+这将包括现在支付130市价的成本。
+And that will cover the cost of now paying the market price of
+130.
+
+890
+01:04:12,380 --> 01:04:12,640
+不过
+However,
+
+891
+01:04:13,870 --> 01:04:15,610
+你不可能白白得到选择
+you're not going to get an option for nothing.
+
+892
+01:04:16,190 --> 01:04:19,290
+总得有人写给你这个选择并选择交易的另一边
+Someone's got to actually write you this option and take the
+other side of the trade.
+
+893
+01:04:20,160 --> 01:04:21,800
+那那个人想要什么？
+So what does that person want?
+
+894
+01:04:21,920 --> 01:04:24,680
+写此选项的人告诉你此选项
+The person writing the option, telling you the option,
+
+895
+01:04:25,830 --> 01:04:27,070
+需要加价
+will want a premium.
+
+896
+01:04:31,810 --> 01:04:34,510
+我们给他们5美元的保费
+And we're going to give their premium of $5.
+
+897
+01:04:34,910 --> 01:04:40,550
+举个例子，我不打算详细解释原因但我们要叫它5美元
+In this example, I'm not going to go into strict details on why,
+but we're going to call it $5 you
+
+898
+01:04:40,550 --> 01:04:47,310
+这个选项支付保险费这实际上意味着你30岁时
+paid a premium for this option, which in fact means that you
+don't make 30 while we're
+
+899
+01:04:47,310 --> 01:04:50,010
+交易130,因为你必须支付保险费。
+trading 130 because you've got to cover the premium.
+
+900
+01:04:50,510 --> 01:04:55,270
+所以只要交易超过105美元你就会更好了
+So you're actually only better off once it's trading above 105.
+
+901
+01:04:56,350 --> 01:05:00,230
+所以，如果你购买选择权，你必须考虑保险费成本。
+So if you are buying options, you've got to factor in the premium
+cost of it.
+
+902
+01:05:00,530 --> 01:05:01,730
+如果
+And so if
+
+903
+01:05:02,470 --> 01:05:05,430
+小麦交易量在130马克左右较高
+Wheat is trading higher around the 130 mark.
+
+904
+01:05:05,910 --> 01:05:11,110
+他们实际上已经支付了105美元他们的小麦，而不是100 如果他们通过
+They've actually paid 105 for their wheat, not the 100 that they
+would have if they'd done it via
+
+905
+01:05:11,110 --> 01:05:11,510
+未来。
+futures.
+
+906
+01:05:12,730 --> 01:05:17,510
+但是，这确实意味着你不必支付一个你已经同意的指定价格。
+However, it does mean that you don't have to pay a specified
+price that you've already agreed.
+
+907
+01:05:18,490 --> 01:05:22,820
+所以如果市场在三个月内以70的速度交易
+And so if the market is trading at 70 in three months time,
+
+908
+01:05:23,360 --> 01:05:27,510
+他们根本不会使用这个选项 70岁买小麦
+they will simply not exercise the option and buy the wheat at 70.
+
+909
+01:05:28,230 --> 01:05:33,890
+然而，他们必须加5美元因为这是他们已经得到的
+However, they will have to add The $5 to it because that's the
+premium that they have already had as
+
+910
+01:05:33,890 --> 01:05:34,310
+一项支出。
+an outlay.
+
+911
+01:05:35,730 --> 01:05:37,750
+溢价是从哪里来的？
+Now where does this premium price come from?
+
+912
+01:05:38,470 --> 01:05:40,870
+保费主要基于几件事情
+The premium is based on a few things chiefly
+
+913
+01:05:42,070 --> 01:05:46,990
+至期满为止的时间，因为你的时间越长，到期满为止，
+the time until expiry because the longer you have until expiry,
+
+914
+01:05:47,750 --> 01:05:54,000
+最高达到罢工价格的可能性越长或越大
+the longer or the greater the possibility of reaching the strike
+price on top
+
+915
+01:05:54,000 --> 01:05:54,440
+这一点。
+of that.
+
+916
+01:05:55,390 --> 01:05:58,170
+你和罢工的距离也很大
+You have got the distance from the strike as well.
+
+917
+01:05:58,750 --> 01:06:00,010
+如果我们交易下降50,
+If we're trading down 50,
+
+918
+01:06:00,810 --> 01:06:07,080
+罢工一百次可能是相当便宜的溢价而且你只能支付2美元
+a strike of 100 could be quite a cheap premium and you may only
+pay $2 when
+
+919
+01:06:07,080 --> 01:06:09,120
+五十岁，因为那路太远
+it's down at 50 because that is a long way.
+
+920
+01:06:09,260 --> 01:06:11,360
+价格要翻倍才能达到100
+It's got to double in price to get up to the 100.
+
+921
+01:06:12,640 --> 01:06:14,840
+不过，如果你在90岁时交易
+However, if you're trading up at 90,
+
+922
+01:06:16,660 --> 01:06:18,640
+保险金可能要花8美元
+the premium may cost you $8.
+
+923
+01:06:21,020 --> 01:06:26,060
+因为您离罢工价格非常接近所以您需要超过98
+Because you are very close to the strike price, therefore meaning
+that you need to get over 98
+
+924
+01:06:26,060 --> 01:06:28,300
+在实际获利之前，
+before you are actually in profit.
+
+925
+01:06:29,730 --> 01:06:33,520
+面包师也可以在这里使用
+And this is where the baker could also use
+
+926
+01:06:34,170 --> 01:06:39,350
+他的选择是当我们交易额低于70时
+his options that when we are trading lower than at 70,
+
+927
+01:06:41,410 --> 01:06:44,480
+他们可以购买90的通话选项，
+they could buy call options for 90,
+
+928
+01:06:45,790 --> 01:06:47,630
+支付8美元的保险费和
+pay the $8 premium and
+
+929
+01:06:48,310 --> 01:06:50,810
+因为他们的全额费用
+they're actually going to be better off because their full cost
+
+930
+01:06:51,870 --> 01:06:54,150
+如果他们这样做，如果价格确实继续上涨，
+If they do, if the price does keep rising,
+
+931
+01:06:54,830 --> 01:06:59,640
+他们以小麦和小麦，加小麦和大麦，加大麦和大麦，付98美元。
+they will pay 98 for their wheat, the 90 plus the premium,
+
+932
+01:07:00,240 --> 01:07:05,140
+如果罢工价格超过罢工价格，如果选择方案过期，则罢工价格高于罢工价格。
+if the strike price, if the options expire above the strike
+price.
+
+933
+01:07:05,900 --> 01:07:09,280
+现在，如果你想要更多细节如何选择定价。
+Now if you want a lot more detail on how options are priced.
+
+934
+01:07:10,960 --> 01:07:16,320
+从时间的波动来看，有很多东西会进入它。
+In terms of time volatility, there's quite a lot that goes into
+it.
+
+935
+01:07:16,640 --> 01:07:20,460
+查查黑秀或黑头骨
+Do have a read up on black shows or black skulls.
+
+936
+01:07:20,820 --> 01:07:22,200
+你想宣布吗？
+Have you wish to pronounce it?
+
+937
+01:07:23,960 --> 01:07:29,020
+他们有一个非常大的选择定价模式，非常技术性。
+And that they have a very big options pricing model, very
+technical.
+
+938
+01:07:29,360 --> 01:07:34,790
+他们想知道它的价格。所以请看看黑色显示的选项定价模式。
+They want to know about price for it. So look up on the black
+shows option pricing model.
+
+939
+01:07:35,650 --> 01:07:38,650
+但除了理论之外，这又有什么关系呢？
+But beyond the theory, why does this matter?
+
+940
+01:07:39,310 --> 01:07:41,790
+交易期货选择权又有什么关系？
+You're trading futures, why does it matter about the options?
+
+941
+01:07:43,650 --> 01:07:47,320
+当它被
+what matters is that when the
+
+942
+01:07:48,960 --> 01:07:50,640
+选项过期，
+options expire,
+
+943
+01:07:51,340 --> 01:07:55,200
+人民将接受未来交货，在这种情况下，以100 在罢工价格。
+people will take delivery of the futures, in this case at 100 on
+that strike price.
+
+944
+01:07:55,860 --> 01:07:57,140
+如果我们现在在130分交易
+If we're now trading up at 130,
+
+945
+01:07:57,940 --> 01:08:00,380
+他们如何获利？
+how do they take their profit? They sell the futures.
+
+946
+01:08:01,260 --> 01:08:05,800
+所以在期货市场上你就会受到卖方压力当人们从中获利的时候
+So you get selling pressure in the futures market as people take
+their profit on the options.
+
+947
+01:08:06,720 --> 01:08:12,260
+所以知道选择的快亡是何时这也是知道的难度比较小
+So knowing when option expirries are and also this is the
+slightly more difficult thing knowing
+
+948
+01:08:12,260 --> 01:08:18,540
+哪些选项最有兴趣向您表明会发生什么
+which options have the most interest in will indicate to you what
+could happen
+
+949
+01:08:18,540 --> 01:08:23,560
+过期后，您肯定会看到选项过期后的波动性更大一点
+come the expiry and you will certainly see a little bit more
+volatility around options expirries
+
+950
+01:08:23,560 --> 01:08:28,160
+因为在人们从中获利时重新定位
+because of this repositioning as people take their profit to
+
+951
+01:08:29,140 --> 01:08:31,700
+包括价格变化。
+cover the price variation.
+
+952
+01:08:32,640 --> 01:08:37,460
+因此，选择权市场非常重要，而且选择权的使用方式也非常重要。
+So that is why the options market is very important and also how
+options are used.
+
+953
+01:08:38,760 --> 01:08:42,800
+设置选项将完全相反，基本上我们翻转这个图表。
+Put options will be the exact opposite and basically we flip this
+chart over.
+
+954
+01:08:43,280 --> 01:08:48,060
+它看起来完全一样，但作为一个选项，你保护你的缺点。
+It would look exactly the same but for a put option where you're
+protecting your downside.
+
+955
+01:08:48,960 --> 01:08:51,340
+所以，让我给你一个
+So let me just give you a
+
+956
+01:08:52,090 --> 01:08:53,230
+快速夫妇
+quick couple
+
+957
+01:08:56,470 --> 01:09:01,130
+图表解释价格如何因调用和调用而变化。
+of charts which explain how price varies with puts and calls.
+
+958
+01:09:01,950 --> 01:09:04,670
+所以让我们来看看一个呼叫选项在这里蓝色的，
+So let's look at a call options over here in blue,
+
+959
+01:09:06,170 --> 01:09:07,830
+在这里放进去
+puts over here in
+
+960
+01:09:09,610 --> 01:09:09,770
+红色...
+red.
+
+961
+01:09:10,950 --> 01:09:15,490
+现在，P & L 和 P & L 被放置在此处的呼叫选项
+Now with a call option put here P &L and
+
+962
+01:09:17,670 --> 01:09:22,290
+市价，所以PNL从50,0,减去50,
+The market price, so PNL going from 50, 0, minus 50,
+
+963
+01:09:22,490 --> 01:09:22,930
+我们决定了
+we'll call it.
+
+964
+01:09:23,640 --> 01:09:24,580
+还有这个
+And this
+
+965
+01:09:25,390 --> 01:09:26,330
+是市场价格，
+is the market price,
+
+966
+01:09:27,510 --> 01:09:28,010
+数值 10,
+10,
+
+967
+01:09:30,140 --> 01:09:31,160
+数值 30, 40,
+30, 40,
+
+968
+01:09:32,580 --> 01:09:32,960
+50. 妇女50
+50.
+
+969
+01:09:33,870 --> 01:09:40,150
+现在，对于呼叫选择的买主他们将支付保险费正如我们在前一次展示的
+Now for the buyer of the call option, they will pay a premium as
+we showed you in the previous
+
+970
+01:09:40,150 --> 01:09:40,550
+示例。
+example.
+
+971
+01:09:41,430 --> 01:09:46,970
+所以说他们付了10美元的保险费罢工价格是20
+So say they pay a premium of $10 and the strike price is 20.
+
+972
+01:09:47,410 --> 01:09:49,820
+这就是罢工价格
+So this is the strike price on
+
+973
+01:09:50,540 --> 01:09:50,900
+选项。
+the option.
+
+974
+01:09:51,720 --> 01:09:56,360
+选择权的买主没有钱，直到20岁。
+The buyer of the option is out of the money until it gets 20.
+
+975
+01:09:57,120 --> 01:09:58,260
+等20岁时
+As soon as we pass 20,
+
+976
+01:09:59,740 --> 01:10:00,800
+开始
+they are starting
+
+977
+01:10:01,640 --> 01:10:03,500
+以支付他们的保险费和
+to cover their premium and
+
+978
+01:10:04,350 --> 01:10:05,410
+然后一次到30岁，
+then once through 30,
+
+979
+01:10:06,070 --> 01:10:07,930
+他们正在盈利。
+they are making profit.
+
+980
+01:10:08,510 --> 01:10:10,810
+所以一旦他们超过30岁钱就归他们了
+So they are in the money once they're above 30.
+
+981
+01:10:11,430 --> 01:10:11,610
+相反，
+Conversely,
+
+982
+01:10:12,490 --> 01:10:14,130
+卖主选择书的作者
+the seller, the writer of the option,
+
+983
+01:10:15,010 --> 01:10:17,810
+赚了大钱，直到20岁
+is making a profit until we get to 20.
+
+984
+01:10:19,160 --> 01:10:22,360
+一旦行使了选择权，他们就会损失。
+And as soon as the option is exercised, they are then making a
+loss.
+
+985
+01:10:23,100 --> 01:10:24,300
+他们有:
+And they have
+
+986
+01:10:25,020 --> 01:10:27,740
+可能无限制损失，损失将
+Potentially an unlimited loss. Their loss will
+
+987
+01:10:28,520 --> 01:10:33,400
+继续按照价格变动的方式进行。
+continue in line with how the price moves.
+
+988
+01:10:33,940 --> 01:10:39,950
+所以对卖方来说，这是你最大的风险，而买方只承担10个风险。
+So for the seller, that is your big risk, whereas the buyer will
+only ever risk the ten.
+
+989
+01:10:40,230 --> 01:10:44,430
+卖主会在20岁的时候将期货卖给你
+The seller will have to sell you the futures at 20,
+
+990
+01:10:45,090 --> 01:10:47,350
+无论你现在在哪里交易
+irrespective of where you're currently trading.
+
+991
+01:10:48,400 --> 01:10:50,500
+所以让我们来看看投注。
+So let's have a look at puts.
+
+992
+01:10:51,380 --> 01:10:53,400
+正好相反，工作却相反。
+Puts work the exact opposite.
+
+993
+01:10:54,940 --> 01:10:59,060
+所以，我们将再次回到你50,你的0,
+So we will once again go back to your 50, your 0,
+
+994
+01:10:59,280 --> 01:10:59,920
+减50
+your minus 50.
+
+995
+01:11:00,650 --> 01:11:03,030
+我不会把实际价格上这个，
+I'm not going to put the actual prices on this,
+
+996
+01:11:03,760 --> 01:11:04,600
+你知道他们是什么。
+you know what they were.
+
+997
+01:11:05,300 --> 01:11:09,040
+所以基本上我们倒着努力选择一个选项因为
+So basically we work backwards on a put option because
+
+998
+01:11:10,240 --> 01:11:13,560
+记住此图表没有显示时间，此图表显示价格 。
+remember this chart is not showing time, this chart is showing
+price.
+
+999
+01:11:14,540 --> 01:11:15,340
+所以
+So for
+
+1000
+01:11:16,250 --> 01:11:21,340
+买主选择权的买主您没有钱，直到
+the buyer of the put option you are out of the money until
+
+1001
+01:11:23,880 --> 01:11:26,880
+罢工价格，然后
+you hit the strike price and then
+
+1002
+01:11:27,780 --> 01:11:33,020
+一旦你付了保险金，你就会开始赚钱，因为价格下跌
+Once you've covered the premium, you are then starting to make
+profit as the price falls in
+
+1003
+01:11:33,730 --> 01:11:34,310
+该方向。
+that direction.
+
+1004
+01:11:35,410 --> 01:11:38,450
+再说一遍，对于写作者来说
+And again, for the person writing the option,
+
+1005
+01:11:39,840 --> 01:11:43,720
+价格下跌时，你得到的正好相反，
+you have then got the exact opposite whereby as the price falls,
+
+1006
+01:11:45,680 --> 01:11:49,560
+一旦你在这里经历了罢工价格就会遭受损失
+you incur losses once you have gone through the strike price
+here.
+
+1007
+01:11:50,100 --> 01:11:56,340
+所以，这是一个简短的解释或一个简要的图表，只是为了提醒你，谁在赚钱
+So that is a brief explanation or a brief chart just to remind
+you of who is earning what
+
+1008
+01:11:56,340 --> 01:11:58,040
+通过拥有
+by owning
+
+1009
+01:11:58,760 --> 01:12:03,060
+所有写作的某些选项，所以这就是选择的市场如何运作。
+All writing certain options, so that is how the options market
+works.
+
+1010
+01:12:05,060 --> 01:12:09,020
+那么，快速解释差值和杠杆。
+Okay then, quick explanation of margin and leverage.
+
+1011
+01:12:11,600 --> 01:12:13,460
+所以未来的原因
+So the reason that futures
+
+1012
+01:12:14,500 --> 01:12:17,260
+以利润率进行交易
+are traded with margin is
+
+1013
+01:12:18,650 --> 01:12:21,070
+你不必投资整笔金额开始。
+that you don't have to invest the whole amount to start with.
+
+1014
+01:12:21,230 --> 01:12:25,910
+如果你愿意以农民和面包师为例
+If you're willing in the example of the farmer and the baker,
+
+1015
+01:12:26,330 --> 01:12:29,470
+如果你愿意直接投资十万
+if you're willing to invest 100,000 straight up,
+
+1016
+01:12:30,290 --> 01:12:33,070
+为什么你不现在就买材料？
+why wouldn't you just buy the materials right now?
+
+1017
+01:12:33,570 --> 01:12:34,030
+那么
+So,
+
+1018
+01:12:34,950 --> 01:12:41,200
+是的，有一部分，你希望在未来的项目。
+yes, there is the part that you want the items in the future.
+
+1019
+01:12:41,800 --> 01:12:43,160
+你现在不想要他们所以
+You don't want them right now. So,
+
+1020
+01:12:44,050 --> 01:12:48,210
+如果你是面包师的话，你不会付钱的
+you're not going to pay, if you're the baker, the $1
+
+1021
+01:12:48,990 --> 01:12:52,590
+1000个直直直直视觉的 1000 或 100 000 美元
+,000 or $100,000 for the thousand visuals straight
+
+1022
+01:12:53,280 --> 01:12:58,740
+农民真的会...
+off now. There's no guarantee that the farmer is actually going
+to...
+
+1023
+01:12:58,760 --> 01:13:03,020
+拯救他们吧！他或许因任何原因，或只是决定，而收成不好。
+Deliver them. He may have a bad harvest for whatever reason or
+just decide,
+
+1024
+01:13:03,020 --> 01:13:06,100
+你知道什么，我不想送他们10万。
+you know what, I don't want to deliver them for a hundred
+thousand.
+
+1025
+01:13:06,640 --> 01:13:10,180
+所以，会发生什么是你有更清楚的，
+So what happens is you have a clearer,
+
+1026
+01:13:13,930 --> 01:13:16,890
+一个贫穷的信息交换所，但你去那里，这是一个信息交换所。
+a poor clearing house, but there you go, that's a clearing house.
+
+1027
+01:13:17,310 --> 01:13:22,020
+所以每一方都提出所谓的保证额。
+So what happens is each party puts up what is called margin.
+
+1028
+01:13:22,760 --> 01:13:28,850
+以这个例子来说，我们会用他们拿出5千元的保证金的例子。
+In this case, we'll use the example that they put up $5,000 of
+margin.
+
+1029
+01:13:29,890 --> 01:13:32,270
+5 000美元 5 000美元用于
+$5,000 represents
+
+1030
+01:13:34,020 --> 01:13:35,380
+占比为 5%。
+5 % of
+
+1031
+01:13:36,350 --> 01:13:38,690
+合同总价值。
+the total contract value.
+
+1032
+01:13:39,390 --> 01:13:39,590
+现在
+Now,
+
+1033
+01:13:40,760 --> 01:13:47,060
+理论上，这应该包括市场向上或向下移动
+what this should cover in theory is if the market moves up or
+down by
+
+1034
+01:13:47,060 --> 01:13:53,380
+5%, 以更清楚的差值表示的差值，将包含损失值
+5%, the amount of margin that you have with the clearer will
+cover the amount of loss to the value
+
+1035
+01:13:53,380 --> 01:13:54,500
+你的期货合约。
+of your futures contract.
+
+1036
+01:13:57,120 --> 01:14:02,180
+你总是保持一个信用价值从你总是有利润的意义上来说
+You're always maintaining a credit worthiness in the sense that
+you always have the margin,
+
+1037
+01:14:02,720 --> 01:14:05,220
+至少可以弥补当天的最初损失。
+at least to cover the initial loss for the day.
+
+1038
+01:14:05,860 --> 01:14:11,980
+如果差值开始下降，你将获得什么，然后你将获得一个差值调用，
+What you will then have should your margin start to dwindle, you
+will then get a margin call and
+
+1039
+01:14:12,440 --> 01:14:15,900
+你得多加点保证
+you'll have to put up some extra margin.
+
+1040
+01:14:16,160 --> 01:14:19,760
+所以说期货价格跌到96
+So say the futures price drops to 96,
+
+1041
+01:14:20,420 --> 01:14:23,530
+所以，它擦去4%。
+so that wipes off 4%.
+
+1042
+01:14:23,530 --> 01:14:26,110
+所以，你的差值现在是负4000。
+So your margin is now minus 4000.
+
+1043
+01:14:27,750 --> 01:14:31,290
+他们会要求你加四千倍的利润
+They will ask you to add 4,000 of margin to
+
+1044
+01:14:32,390 --> 01:14:36,170
+将平衡的差值带回来以维持你的功劳
+bring your margin balance back to maintain the credit that you
+have.
+
+1045
+01:14:36,860 --> 01:14:37,760
+那又怎样？
+So what
+
+1046
+01:14:38,670 --> 01:14:44,390
+也就是说，每个人都保持信用信誉，没有人直接接触
+this effectively means is that everyone maintains a credit
+worthiness and no one has direct exposure
+
+1047
+01:14:44,390 --> 01:14:50,910
+降低农民或面包师说出去的风险
+to each other mitigating the risk of say the farmer or the baker
+going
+
+1048
+01:14:50,910 --> 01:14:53,550
+未来破产无法支付。
+bust in the future and not being able to pay up.
+
+1049
+01:14:53,930 --> 01:14:55,510
+现在这个杠杆还能做什么呢？
+Now what else does this leverage do?
+
+1050
+01:14:56,480 --> 01:15:01,400
+从贸易的角度看，这就是为什么期货市场非常受贸易欢迎的原因，
+From the point of trading, and this is why futures markets are
+very popular to trade,
+
+1051
+01:15:02,160 --> 01:15:07,880
+杠杆还意味着，如果投资规模相当小，你可以控制大量的
+the leverage also means that with a reasonably small investment,
+you can control a large amount of
+
+1052
+01:15:07,880 --> 01:15:08,140
+钱
+money.
+
+1053
+01:15:08,800 --> 01:15:09,720
+如果
+So if
+
+1054
+01:15:10,690 --> 01:15:14,350
+在此示例中，您的差值为 5000 。
+in this example, you have a margin of 5,000.

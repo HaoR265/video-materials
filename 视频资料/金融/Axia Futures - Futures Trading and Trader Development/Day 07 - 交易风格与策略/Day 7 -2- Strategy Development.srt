@@ -1,0 +1,4054 @@
+1
+00:00:00,230 --> 00:00:02,310
+基本上有两种交易策略
+There's essentially two types of trading strategy.
+
+2
+00:00:02,990 --> 00:00:08,310
+你要么是想跟潮流走要么是想找反向交易
+You're either looking to go with the trend or you're looking for
+a contrarian trade to go against
+
+3
+00:00:08,310 --> 00:00:12,490
+之后，它细分为四种类型我将要看到的，
+the trend. After that, it then breaks down to the four types I'm
+going to be looking at,
+
+4
+00:00:12,930 --> 00:00:19,170
+进入和攻击的方式，如果采取
+break down into either a passive or a more aggressive style of
+entry and aggressive where taking the
+
+5
+00:00:19,170 --> 00:00:22,270
+首先，我们来看看一个突破性交易
+trade on. So first up, let's have a look at a breakout trade.
+
+6
+00:00:22,870 --> 00:00:24,150
+这是一种以趋势为基础的贸易。
+This is a trend -based trade.
+
+7
+00:00:24,970 --> 00:00:28,930
+突破交易的理念是你基本上是在尝试进入趋势的开始。
+The idea of a breakout trade is you're essentially trying to get
+on the beginning of the trend.
+
+8
+00:00:29,860 --> 00:00:34,600
+所以它需要在一个水平断裂时积极地进入市场
+So it's going to require an aggressive entry at market on the
+break of a level.
+
+9
+00:00:35,450 --> 00:00:38,530
+这是关键的事情你需要寻找。
+That's the key thing that you would need to be looking for.
+
+10
+00:00:39,050 --> 00:00:44,000
+现在，它需要的是一个非常清楚的对流动的理解，
+Now, what it requires is a very good understanding of flow,
+
+11
+00:00:44,690 --> 00:00:49,090
+这可以告诉你是否在休息
+of volume coming into the market. This is going to tell you
+whether the break is on,
+
+12
+00:00:49,430 --> 00:00:51,970
+断裂是否也会持续。
+whether the break is going to be sustained as well.
+
+13
+00:00:52,960 --> 00:00:58,360
+这种贸易的困难在于，市场实际上比市场范围小得多。
+The difficulty with this trade is that markets actually break a
+lot less often than they range.
+
+14
+00:00:59,970 --> 00:01:05,090
+无论是通过学习还是通过学习赢百分率都是一个很大的责任
+There is a big onus on win percentage here either by learning
+
+15
+00:01:06,380 --> 00:01:12,790
+如何在最可能可行的情况下或通过削减
+how to take the trade on at the optimal chance of it working or
+by cutting
+
+16
+00:01:12,790 --> 00:01:16,870
+你的损失很快并且理解当它不起作用的时候然后当它发生的时候
+your losses quite quickly and understanding when it's not working
+and then when it does,
+
+17
+00:01:17,310 --> 00:01:21,710
+坚持贸易，继续推动整个趋势，而不是玩得很快
+holding on to the trade and going for the whole trend rather than
+just trying to play the quick
+
+18
+00:01:21,710 --> 00:01:23,590
+休息为这个。
+break for that.
+
+19
+00:01:24,130 --> 00:01:27,650
+行动快，这就是你的突破策略
+Initiative quick move. So that's your breakout type strategy.
+
+20
+00:01:28,430 --> 00:01:31,990
+市场非常活跃，非常注重流量和数量。
+Very aggressive at market, very focused on flow and volume.
+
+21
+00:01:33,360 --> 00:01:37,260
+更消极的你一种趋势的被动版本遵循战略是
+Your more passive version of a trend following strategy is
+
+22
+00:01:38,530 --> 00:01:40,350
+一种继续型贸易。
+A continuation type trade.
+
+23
+00:01:40,910 --> 00:01:43,750
+这是你等待撤退的地方（回撤）
+This is where you wait for a pullback.
+
+24
+00:01:44,010 --> 00:01:49,070
+你等市场回到一个水平之后，它已经清楚显示你有一个趋势
+You wait for the market to come back to a level after it's
+clearly shown you that there is a trend
+
+25
+00:01:49,070 --> 00:01:52,030
+所以这是你要找的第二波动作
+on. So it's the second wave of the move you're looking for.
+
+26
+00:01:52,490 --> 00:01:57,450
+它的技术基础要多得多，而且确实需要有耐心来规划撤退地点（回撤）
+It is a lot more technical based and does require a bit of
+patience in planning where the pullback
+
+27
+00:01:57,450 --> 00:02:00,620
+你可以有相当明确的停止。
+should be coming to. You can have quite a defined stop.
+
+28
+00:02:01,630 --> 00:02:07,210
+这样，你也可以，当你得到第二次休息时，评估贸易是否将是一个好行业
+You can also then, as you get that second break, assess whether
+the trade is going to be a good one
+
+29
+00:02:07,210 --> 00:02:11,430
+是否要坚持下去。看看您的突破型策略。
+to hold on to or not. Looking at your breakout type strategy.
+
+30
+00:02:12,320 --> 00:02:17,320
+但它会做的是它会意味着你通常在休息前站在一边
+But what it's going to do is it's going to mean that you are
+generally onside before that break,
+
+31
+00:02:17,440 --> 00:02:18,040
+意指
+meaning that
+
+32
+00:02:18,760 --> 00:02:23,800
+如果这不按你的方式走，你实际上还是会出外赚钱，拿这个
+If it doesn't go your way, you're actually still going to be
+getting out for a profit by taking this
+
+33
+00:02:23,800 --> 00:02:24,660
+更被动的输入。
+more passive entry.
+
+34
+00:02:25,700 --> 00:02:30,460
+这种交易的风险在于在一个非常强大的动作中你会被抛在后面
+The risk with this type of trade is that on a very strong move,
+you're going to get left behind,
+
+35
+00:02:30,780 --> 00:02:36,220
+你得不到那些撤退，所以你就会看到一个非常，非常大的动作，而不是（回撤）
+you won't get those pullbacks and so you're then stuck seeing a
+very, very large move and not
+
+36
+00:02:36,220 --> 00:02:40,000
+实际上能够得到它或做任何事情出来。
+actually being able to get onto it or make any thing out of it.
+
+37
+00:02:41,060 --> 00:02:47,340
+其次，接下来，接下来，这就是你更反反向的逆向贸易类型，我们会看看
+So secondly, after that, this is then your more contrarian
+reversal type trade and we will look
+
+38
+00:02:47,340 --> 00:02:48,540
+立即倒转。
+at reversal straight away.
+
+39
+00:02:49,200 --> 00:02:50,420
+这是更积极的进入。
+This is the more aggressive entry.
+
+40
+00:02:51,120 --> 00:02:55,060
+这就是你试图在市场上选择一个转折点与目前情况相反的地方
+This is where you're trying to pick a turning point in the market
+and go against what is currently
+
+41
+00:02:55,060 --> 00:02:55,600
+发生。
+happening.
+
+42
+00:02:56,650 --> 00:03:01,230
+特别是在一个趋势日，这就是你使用这种交易的地方，或者你所看到的
+Particularly on a trend day, this is where you would be using
+this type of trade or where you see
+
+43
+00:03:01,230 --> 00:03:04,450
+趋势的开始，然后趋势开始失败。
+the beginnings of a trend and then that trend start to fail.
+
+44
+00:03:05,090 --> 00:03:08,200
+因此，既有技术方面，也有流动方面，都有一些重点。
+So there is a bit of Focus on technicals as well as flow.
+
+45
+00:03:08,840 --> 00:03:12,360
+你需要看到某种图表模式来告诉你，有一个逆转。
+You need to see some kind of chart pattern that tells you that
+there is a reversal on.
+
+46
+00:03:13,650 --> 00:03:17,650
+这一点很重要，它确实需要很多的信心才能对抗人群。
+Big thing with this, it does require a lot of confidence to go
+against the crowd.
+
+47
+00:03:18,150 --> 00:03:24,010
+你可以坐在这样的办公室你可以听到整个办公室都鼓励交易
+You could be sitting in an office like this and you can hear the
+whole office encouraging the trades
+
+48
+00:03:24,010 --> 00:03:27,870
+他们认为市场正在上升你必须选择转弯的点
+on. They think the market's going higher and you've got to pick
+the point where it's going to turn.
+
+49
+00:03:28,680 --> 00:03:34,580
+这可能非常令人感到非常不安，而逆向贸易往往难以扭转的是，一旦你
+That can be very unnerving and what is often difficult with a
+reversal trade is that as soon as you
+
+50
+00:03:34,580 --> 00:03:39,620
+开始站在一边，你非常倾向于摆脱它因为你觉得
+start going on side, you're very inclined to get out of it
+because of the fact that you feel like
+
+51
+00:03:39,620 --> 00:03:44,220
+所以，你必须非常自信的交易，采取逆转类型
+you've got away with it. So you've got to be very confident in
+the trades, take on the reversal type
+
+52
+00:03:44,220 --> 00:03:44,540
+贸易。
+trades.
+
+53
+00:03:45,330 --> 00:03:49,270
+还有，这是逆向贸易的重大失败之一
+Also, something, and this is one of the big downfalls of a
+reversal trade,
+
+54
+00:03:49,690 --> 00:03:51,070
+使用它的理由是正确的。
+use it for the right reason.
+
+55
+00:03:52,370 --> 00:03:56,330
+经常，如果你在玩一种更延续风格的行业你错过了，
+Very often, if you are playing a more continuation style trade
+and you miss out,
+
+56
+00:03:57,350 --> 00:04:02,040
+你经常会陷入逆向交易的陷阱因为你没能撑多久
+You can often fall into the trap of taking on reversal trades
+because you've not managed to get long
+
+57
+00:04:02,040 --> 00:04:06,300
+如果动作上升了，你就会想，对，这必须止步于此
+if the moves are up. And so you're then thinking, right, well,
+it's got to stop at this level.
+
+58
+00:04:06,440 --> 00:04:10,900
+下一站必须停下来保证你用它是出于正确的理由
+It's got to stop at the next one. So make sure you're using it
+for the right reasons.
+
+59
+00:04:11,380 --> 00:04:14,080
+这就是制定明确战略有助于解决问题的地方。
+And this is where building a clear strategy will help with that.
+
+60
+00:04:14,980 --> 00:04:16,880
+最后，你还有牧场乐队贸易
+And finally, you've got range band trade.
+
+61
+00:04:17,360 --> 00:04:20,060
+这是当你的市场类型变慢的时候
+This is when you've got a much slower type market.
+
+62
+00:04:20,440 --> 00:04:23,540
+想想我们谈论市场状况时的平衡日（市场轮廓）
+Think of the balance days when we were talking about market
+profile.
+
+63
+00:04:24,120 --> 00:04:26,360
+这就是你想要执行这些行业的地方。
+That's where you want to implement these type of trades.
+
+64
+00:04:27,560 --> 00:04:29,240
+关键是它会是被动的。
+Key is it is going to be passive.
+
+65
+00:04:29,880 --> 00:04:34,340
+你将会更多地关注市场的技术因素，而不是流动，因为将会出现
+You are going to be looking at technical elements of the market
+more than flow because there will be
+
+66
+00:04:34,340 --> 00:04:36,100
+这些日子的流量要少得多
+a lot less flow on these types of days.
+
+67
+00:04:36,900 --> 00:04:41,860
+所以这基本上就是进入，耐心，耐心，等待你的行业重新回到
+And so it's essentially about getting in, being patient and
+waiting for your trade to rotate back to
+
+68
+00:04:41,860 --> 00:04:43,220
+在那里你期待移动到。
+where you expected to move to.
+
+69
+00:04:44,260 --> 00:04:47,160
+这种类型的交易的关键是识别。
+Key to this type of trading is identification.
+
+70
+00:04:48,320 --> 00:04:50,820
+确定该范围将迅速建造到何处。
+Identify where that range is going to build quickly.
+
+71
+00:04:51,760 --> 00:04:55,960
+因为一旦你离开它，一旦一个范围开始建立，职位已经积累。
+Because the later you leave it, once a range is started to build,
+positions have accumulated.
+
+72
+00:04:56,980 --> 00:05:01,760
+如果它开始移动超出射程范围，那么他们就会改变这些位置
+If it starts to move outside the range, then they're going to
+shift those positions and all of a
+
+73
+00:05:01,760 --> 00:05:06,420
+因此快速识别对于范围 - 约束交易非常关键。
+sudden the range breaks. So fast identification is very key with
+range -bound trading.
+
+74
+00:05:07,340 --> 00:05:10,260
+让我们继续前进，我们去看看如何制定一些策略。
+So let's move on. We'll go and have a look at how to build some
+strategies.
+
+75
+00:05:10,800 --> 00:05:12,500
+这是你赚钱的地方
+This is where your money is going to be made.
+
+76
+00:05:15,210 --> 00:05:16,830
+正如我在培训班上很早就说过的那样，
+As I said very early on in the course,
+
+77
+00:05:17,560 --> 00:05:19,660
+交易中的一切都是过程
+everything in trading is all about process.
+
+78
+00:05:20,480 --> 00:05:24,320
+如果你能把过程正确，一切都变得容易得多和它没有什么不同与
+If you can get the process right, everything becomes a lot easier
+and it's no different with
+
+79
+00:05:24,320 --> 00:05:25,240
+创建策略 。
+creating a strategy.
+
+80
+00:05:26,160 --> 00:05:28,060
+这就是我使用的过程。
+So this is the process that I use.
+
+81
+00:05:28,520 --> 00:05:32,560
+记住这一点当我们经历它时每次你制定新战略时
+Keep this in mind as we go through it and every time you're
+developing a new strategy,
+
+82
+00:05:32,880 --> 00:05:33,980
+牢记这一进程。
+keep this process in mind.
+
+83
+00:05:35,070 --> 00:05:36,010
+有个交易的主意
+Have an idea for the trade.
+
+84
+00:05:36,780 --> 00:05:43,150
+测试它。 看看你的想法是否正确，或者你只是看到的东西因为你已经
+Test it. Find out if your idea is actually right or are you just
+seeing something because you've
+
+85
+00:05:43,150 --> 00:05:44,710
+贸易对你很有利
+seen a trade work well for you.
+
+86
+00:05:45,920 --> 00:05:48,360
+试探一下这个想法看看它有多有效
+To test the idea up, see how valid it is,
+
+87
+00:05:49,210 --> 00:05:49,990
+然后界定这一贸易。
+then define that trade.
+
+88
+00:05:51,180 --> 00:05:56,400
+把它钉在精确的标准上准确的你需要看到什么使这个交易是可行的。
+Nail it right down to exact criteria of what exactly you need to
+see for this trade to be viable.
+
+89
+00:05:57,340 --> 00:06:02,860
+确切知道你们要做什么，在哪里，在哪里，在哪里目标在哪里，
+Execute it. Know exactly what you're going to do, where your
+stops are, where your targets are and
+
+90
+00:06:03,670 --> 00:06:08,090
+一旦你做了交易，你就会开始找出是否有
+then start executing it. Once you're doing the trades, you'll
+then start finding out if there are
+
+91
+00:06:08,090 --> 00:06:13,390
+细微的细微细微的微小细微的可能你没有从图表中注意到，也许这些事情
+little nuances to it that perhaps you hadn't noticed from the
+charts, perhaps these were things that
+
+92
+00:06:13,390 --> 00:06:15,190
+你看见或想看见的
+you were seeing or wanted to see.
+
+93
+00:06:15,810 --> 00:06:18,630
+处决总是在这里有所帮助
+So this is where the execution is always going to help.
+
+94
+00:06:19,110 --> 00:06:23,270
+这也是你所想出来的蓄意的行业实践
+And this again is that deliberate practice of the trades that
+you've come up with.
+
+95
+00:06:24,040 --> 00:06:27,620
+评估你的行业，总是评估你的行业之后。
+Evaluate your trades, always evaluate your trades afterwards.
+
+96
+00:06:28,180 --> 00:06:30,420
+它会给你一些地方改善贸易。
+It's going to give you areas to improve the trade.
+
+97
+00:06:30,720 --> 00:06:35,420
+它会开始告诉你，如果它不工作之前，它开始变得有害你的
+It's going to start telling you if it's not working before it
+starts becoming detrimental to your
+
+98
+00:06:35,420 --> 00:06:35,760
+贸易。
+trading.
+
+99
+00:06:36,460 --> 00:06:39,360
+任何不起作用的交易都是机会成本
+Any trade that isn't working is an opportunity cost.
+
+100
+00:06:39,940 --> 00:06:45,120
+所以，你越快评估，并停止使用交易或退后一步，
+So the quicker you can evaluate that and stop using the trade or
+step back from it,
+
+101
+00:06:45,320 --> 00:06:51,290
+所以当我们继续前进，让我们继续前进时记住这个循环
+the better you're going to be. So keep this cycle in mind as we
+go on and let's start moving on with
+
+102
+00:06:51,290 --> 00:06:51,650
+想法。
+ideas.
+
+103
+00:06:54,760 --> 00:06:59,600
+没有想法，无法创造贸易这些想法可以来自不同的地方
+Can't produce a trade without an idea and these ideas can come
+from all sorts of different places.
+
+104
+00:06:59,920 --> 00:07:04,520
+所以我们要看看几个关键的地方来看看，但任何你认为的东西
+So we're going to have a look at a few key places to be having a
+look at but anything that you think
+
+105
+00:07:04,520 --> 00:07:09,880
+任何想到的东西都可以成为一个想法然后它只是站立测试它是否
+of, anything that comes to mind can all become an idea and then
+it just stands to test in whether it
+
+106
+00:07:09,880 --> 00:07:10,600
+是有效的。
+is a valid one.
+
+107
+00:07:12,030 --> 00:07:17,250
+看看市场的反应如果你开始看到不断发生的事情
+Look at reactions in the market. If you start seeing something
+consistently happen,
+
+108
+00:07:17,630 --> 00:07:22,690
+问题不在于会发生什么，你必须问问自己，之前发生了什么事，然后就在那里
+it's not about what happens. You've got to ask yourself, what
+happened before it was that are there
+
+109
+00:07:22,690 --> 00:07:24,790
+对这一贸易有何界定特征？
+any defining characteristics to this trade?
+
+110
+00:07:24,990 --> 00:07:29,790
+是否有东西继续，你可以告诉我，这是和它会给你一个
+Is there something that goes on that you can tell me that this is
+on and it's going to give you a
+
+111
+00:07:29,790 --> 00:07:35,310
+如何进入行业。所以这是一个更下一步会发生什么，之前发生了什么？
+way of getting into the trade. So it's a more question of what
+happens next or what happened before
+
+112
+00:07:35,310 --> 00:07:37,150
+而不是，
+this rather than,
+
+113
+00:07:37,930 --> 00:07:38,890
+我见过一些东西
+oh, I've seen something.
+
+114
+00:07:40,640 --> 00:07:42,340
+所以这就是你想看的方式
+So that's the way you want to be looking at it.
+
+115
+00:07:42,540 --> 00:07:45,240
+总是质疑之前发生了什么或为什么会发生这种事
+Always question what happened before or why did this happen.
+
+116
+00:07:45,980 --> 00:07:47,060
+记录一切
+Keep notes on everything,
+
+117
+00:07:47,740 --> 00:07:52,360
+任何你见过的进入市场的新事物任何新的模式
+any new things that you've seen coming into the market, any new
+patterns,
+
+118
+00:07:53,020 --> 00:07:55,440
+什么都行贴上笔记
+anything like that. Keep some notes on it.
+
+119
+00:07:55,720 --> 00:07:58,200
+这样你就能更快地认出他们
+This way you're going to start recognizing them a lot quicker.
+
+120
+00:08:00,250 --> 00:08:06,330
+对你来说这是故意练习但会让你更经常地思考事情
+it's deliberate practice for you, but it's going to get you
+thinking about things more often.
+
+121
+00:08:06,670 --> 00:08:11,230
+我每天写一张纸条写在报纸上在我面前
+I keep a note every day I just write down little things on my bit
+of paper in front of me,
+
+122
+00:08:11,250 --> 00:08:12,910
+任何我正在想的新东西
+anything new that I'm thinking of.
+
+123
+00:08:13,370 --> 00:08:15,270
+这些最终可能形成贸易。
+And these eventually may well build into trades.
+
+124
+00:08:15,630 --> 00:08:19,270
+你可能会看到它发生一次而且你已经几个月没记下来了
+You might see that it happens once and you've not noted it down
+again for months.
+
+125
+00:08:19,690 --> 00:08:21,250
+很明显，这只是一个关。
+Clearly that was just a one off.
+
+126
+00:08:22,050 --> 00:08:24,390
+和别人说话这很重要
+Speak with other people. It's really important.
+
+127
+00:08:24,730 --> 00:08:30,010
+想想他们的想法。他们已经开发出一个想法并不意味着它适合你，
+Get their ideas. Just because they've developed an idea doesn't
+mean that it's going to suit you,
+
+128
+00:08:30,050 --> 00:08:31,670
+但是你可以从中取取元素。
+but you can take elements from it.
+
+129
+00:08:32,110 --> 00:08:35,950
+他们可能会说，哦，是的，你有没有看到市场如何反应这些数字，
+They might say, oh yeah, have you seen the way the market reacts
+to these numbers,
+
+130
+00:08:36,190 --> 00:08:37,530
+和它这样做的方式，和另一个。
+the way it does this, that and the other.
+
+131
+00:08:38,200 --> 00:08:39,900
+那会给你点想法
+That's going to give you a little bit of an idea.
+
+132
+00:08:40,160 --> 00:08:43,080
+再说一遍，就是在那之前发生的事情。
+And again, it's then the case of what happens before that.
+
+133
+00:08:43,380 --> 00:08:46,580
+在搬家之前，你能找到做交易的理由吗？
+Can you actually find a reason to be in a trade before the move?
+
+134
+00:08:47,680 --> 00:08:52,600
+我知道Twitter可能有点危险，
+Look at Twitter as well. I know Twitter can be a little bit of a
+dangerous thing and people will
+
+135
+00:08:52,600 --> 00:08:55,460
+常常试图推广某些东西。
+often try and promote certain things.
+
+136
+00:08:55,740 --> 00:09:02,000
+但谁在提供实际交易，把它带走，并评估它是否是一个
+But anyone who is giving out an actual trade, take it away and
+actually assess whether it is a
+
+137
+00:09:02,000 --> 00:09:06,820
+交易是否有效，是否真的可以开始执行类似的东西
+trade that you think is valid and whether you can actually start
+implementing something similar or
+
+138
+00:09:06,820 --> 00:09:08,080
+以任何方式加以改进。
+improve on it in any way.
+
+139
+00:09:09,350 --> 00:09:12,910
+事件，我们已经在基本的事情上也谈到过这个问题。
+Events, we've already spoken about this as well in the
+fundamental things.
+
+140
+00:09:13,190 --> 00:09:15,550
+某些数字有特别细微的细微差别。
+Do certain figures have particular nuances.
+
+141
+00:09:15,970 --> 00:09:19,070
+这会给你们一种方法围绕他们制定战略
+This is going to give you a way of developing a strategy around
+them.
+
+142
+00:09:20,050 --> 00:09:26,300
+我说过了，我有一个想法，第一个 - 一分钟的蜡烛在邦德和S & P上
+As I said, I have the idea of the first -minute candle on the
+Bund and the S &P on
+
+143
+00:09:26,300 --> 00:09:32,040
+- 发薪单。这是我从注意到这些小东西发展出来的策略。
+non -parn payrolls. This is a strategy that I've developed just
+from noticing these little things
+
+144
+00:09:32,040 --> 00:09:34,960
+和试图解决是否有某种一致的数字。
+and trying to work out is there something consistent in a figure.
+
+145
+00:09:35,440 --> 00:09:40,100
+这对事件类型的交易也是有用的如果发生什么事情就能理解
+Again, this is going to work for an event type trade as well and
+understanding if something happens,
+
+146
+00:09:40,500 --> 00:09:41,940
+市场可能做什么。
+what the market's likely to do.
+
+147
+00:09:43,410 --> 00:09:45,390
+最后，看看教科书行业。
+And finally, have a look at textbook trades.
+
+148
+00:09:45,970 --> 00:09:49,350
+有很多教科书会告诉你如果你看到这个就会发生
+There's a lot of textbooks that will tell you if you see this,
+this will happen.
+
+149
+00:09:49,800 --> 00:09:54,900
+问这些是因为我知道有些行业已证明不起作用
+Go and question those because I do know that some of these trades
+have been proven not to work.
+
+150
+00:09:55,760 --> 00:10:02,150
+我举个好例子有一阵子工作不顺利
+I'll give you a good example which for quite a while was not
+working very well is an
+
+151
+00:10:02,150 --> 00:10:08,600
+面包面包的开盘式开盘交易，然后开下车，或
+open drive type trade in the buns that if you opened and then
+drove down or
+
+152
+00:10:08,600 --> 00:10:14,110
+所以开价是一天的高或低实际上是而不是转了
+up and so the opening price was the high or low of the day, it
+was actually rather than that turned
+
+153
+00:10:14,110 --> 00:10:19,290
+进入一个趋势日，这将是对开放驱动贸易的期望。
+into a trend day, which would be the expectation of an open drive
+trade.
+
+154
+00:10:21,000 --> 00:10:26,000
+实际发生的情况将表明市场极有可能倒回市场。
+What was happening is actually that would indicate that the
+market is highly likely to go back and
+
+155
+00:10:26,000 --> 00:10:32,300
+所以，教科书贸易实际上是完全相反的，
+take out that high or low. So a textbook trade there was in fact
+doing the complete opposite and
+
+156
+00:10:32,300 --> 00:10:36,860
+你有机会赚点钱通过实际反对这个想法。
+you had a much greater chance of making some money by actually
+going against that idea.
+
+157
+00:10:38,160 --> 00:10:41,580
+记住，在任何这些事情这是你的交易。
+Do remember in any of these things It's your trade.
+
+158
+00:10:41,920 --> 00:10:46,260
+如果你不是你开发它的人，你不会有信心当它涉及到
+If you are not the one who's developed it, you're not going to
+have the confidence when it comes to
+
+159
+00:10:46,260 --> 00:10:51,740
+事实上，把交易上因为你永远不会知道别人会做什么。
+actually putting the trade on because you're never going to know
+what someone else would do.
+
+160
+00:10:51,920 --> 00:10:56,770
+如果你接受别人的交易，你就会想，对，他们会进来，你不知道在哪里
+If you take someone else's trade and you think, right, they would
+get in here, you don't know where
+
+161
+00:10:56,770 --> 00:10:59,250
+你不知道他们要如何管理他们的交易
+their stop is. You don't know how they're going to manage their
+trade.
+
+162
+00:10:59,710 --> 00:11:04,350
+所以，你自己决定吧。只要你已经得到了它，你知道做那笔交易需要什么。
+So make it your own. As long as you've got it yours, you know
+what it takes to make that trade.
+
+163
+00:11:05,350 --> 00:11:08,060
+那你每次都会有信心的
+Then... You're going to have confidence in it every time.
+
+164
+00:11:08,740 --> 00:11:13,420
+你唯一要负责的人就是你自己你无法责怪某人
+And the only person you're accountable for then is to yourself
+you're not able to blame someone
+
+165
+00:11:13,420 --> 00:11:16,460
+所以这个案子你将拥有那笔交易
+else. So it's a case that you're going to own that trade.
+
+166
+00:11:16,780 --> 00:11:18,300
+这是关键的事做你的生意
+That's the key thing. Own your trades.
+
+167
+00:11:22,210 --> 00:11:25,590
+测试交易的关键是保持客观
+Key thing when testing trades is to remain objective.
+
+168
+00:11:26,390 --> 00:11:31,510
+别做交易，看好胜算然后假设这是个绝妙策略
+Don't put a trade on, see a good win out of it and then assume
+this is a foolproof strategy.
+
+169
+00:11:32,190 --> 00:11:36,770
+这有点像赌徒的谬误和我们所有来过酒吧的朋友
+It's a bit of that gambler's fallacy with all our mate who's been
+down the pub, 100 quid on the
+
+170
+00:11:36,770 --> 00:11:38,870
+水果机，告诉你一切。
+fruit machine and tells you all about it.
+
+171
+00:11:39,310 --> 00:11:42,390
+之后就不会告诉你50次你在那之前把5个房间放50次了
+Doesn't then tell you about the 50 times you put a 5 room before
+that.
+
+172
+00:11:43,140 --> 00:11:44,300
+所以，保持客观。
+So, just remain objective.
+
+173
+00:11:45,220 --> 00:11:50,180
+为了做到这一点，当你在图表中运行时，我总是开始，比如说，六个月前，向前走。
+To do this, when you run it through the charts, I always start,
+say, six months ago and run forward.
+
+174
+00:11:50,460 --> 00:11:55,120
+这样，你总是看到结果之前的模式，而不是回到你的图表，
+This way, you always see the pattern before the result, rather
+than going back through your chart,
+
+175
+00:11:55,360 --> 00:11:59,320
+看见你想看到的东西，然后发现图案就在那里。
+seeing what you want to see and then noticing that the pattern is
+there.
+
+176
+00:11:59,840 --> 00:12:03,340
+所以用这种方式工作，你每次都这样测试
+So work it that way. That's that way you test every time.
+
+177
+00:12:04,630 --> 00:12:06,730
+也是一种伟大的模式识别。
+It's also great pattern recognition as well.
+
+178
+00:12:06,850 --> 00:12:08,710
+所以这是你故意练习。
+So it's that deliberate practice for you.
+
+179
+00:12:08,750 --> 00:12:12,550
+所以即使你找不到交易你还是从中得益
+So even if you don't find a trade, you still gain something from
+it.
+
+180
+00:12:12,590 --> 00:12:14,910
+你已经具备了识别某些模式的能力
+You've gained the ability to recognize certain patterns.
+
+181
+00:12:15,450 --> 00:12:19,750
+如果你证明某件事行不通也可以换个交易方式
+It also may give you a trade the other way if you prove that a
+certain thing doesn't work.
+
+182
+00:12:20,740 --> 00:12:25,380
+现在，你想看的，这就是你需要精确的地方，之前发生的事情
+Now, what you want to be looking at, and this is where you need
+to be precise, what happens before
+
+183
+00:12:25,380 --> 00:12:27,960
+在这种模式出现之前会发生什么？
+the trade? What happens before that pattern emerges?
+
+184
+00:12:29,630 --> 00:12:32,330
+在贸易出现之前，你从这种模式中看到了什么？
+What do you see in that pattern before the trade emerges?
+
+185
+00:12:33,070 --> 00:12:38,610
+是音量问题吗？它离某个地区很远吗？我们谈过的那种平均真实波幅交易
+Is it a volume thing? Is it distance away from a certain area,
+that kind of ATR trade that we talked
+
+186
+00:12:38,610 --> 00:12:39,850
+在技术日？
+about in the technical day?
+
+187
+00:12:41,070 --> 00:12:45,650
+或者说，这是基于时间的事情吗？诸如现金关闭、结算之类的事情。
+Or is it even a time -based thing? Things like going into cash
+closes, into settlements.
+
+188
+00:12:46,530 --> 00:12:50,930
+这可能是一个非常基于时间的元素，你知道，在一天的某个时间，你想要成为
+That can be a very time -based element that you know that a
+certain time of day, you want to be
+
+189
+00:12:50,930 --> 00:12:53,690
+寻找某种类型的流动或某种类型的贸易。
+looking out for a certain type of flow or a certain type of
+trade.
+
+190
+00:12:55,370 --> 00:12:57,510
+接下来，你必须评估是什么触发了进入。
+Next up, you've got to assess what triggers the entry.
+
+191
+00:12:58,090 --> 00:12:59,730
+是什么让你把交易？
+What's going to get you to put the trade on?
+
+192
+00:13:00,160 --> 00:13:04,640
+您需要看到一个休息或关卡吗？您需要看到蜡烛关闭到趋势线之外吗 ?
+Do you need to see a break or a level? Do you need to see a
+candle close beyond a trend line?
+
+193
+00:13:05,800 --> 00:13:08,680
+你是否看到一定数量的批量交易通过市场？
+Do you see a certain amount of volume trade through the market?
+
+194
+00:13:09,520 --> 00:13:14,660
+这就是你进入的地方并允许你把交易。
+That's what's going to tell you where your entry is and allow you
+to put that trade on.
+
+195
+00:13:15,140 --> 00:13:17,060
+难道市场是那样接近一个地区吗？
+Is it the way the market approaches an area?
+
+196
+00:13:17,480 --> 00:13:22,720
+如果你开始看到这是一个巨大的逆向模式的想法，如果你看到市场很快冲洗
+If you start seeing this is a great reversal type idea, if you
+see the market very quickly flushed
+
+197
+00:13:22,720 --> 00:13:26,780
+穿过一个水平，通常是绝望的恐慌。
+down through a level, often that's a desperation panic move.
+
+198
+00:13:27,320 --> 00:13:29,740
+这使你有机会进行逆向交易。
+That gives you the opportunity for a reversal type trade.
+
+199
+00:13:30,200 --> 00:13:31,300
+后一种想法是后一种想法的基础。
+Very latter base that idea.
+
+200
+00:13:33,010 --> 00:13:34,830
+接下来，你必须决定它是否可行。
+Next up, you've then got to decide if it's viable.
+
+201
+00:13:35,630 --> 00:13:40,670
+如果你是一个纯粹系统化的
+There's no point in focusing on event trades and scenario
+building if you're a purely systematic
+
+202
+00:13:40,670 --> 00:13:41,510
+交易员。
+type trader.
+
+203
+00:13:42,250 --> 00:13:45,290
+确保贸易对你的风格
+So make sure that the trade is viable for your style of
+
+204
+00:13:47,270 --> 00:13:47,990
+贸易模式，
+Style of trading,
+
+205
+00:13:49,030 --> 00:13:51,070
+其它的站站太高了。
+do other stops too prohibitive.
+
+206
+00:13:51,190 --> 00:13:56,970
+发现一个巨大的秋千类型模式或一个巨大的逆转模式真是太好了
+It's nice what spotting a great swing type pattern or a great
+reversal pattern,
+
+207
+00:13:56,970 --> 00:14:01,450
+但如果你有一个巨大的停止与你其他类型的交易不相适应
+but if you've got a huge stop that doesn't fit in with the rest
+of your type of trading,
+
+208
+00:14:02,190 --> 00:14:06,870
+即使交易可能有效也不会像交易和交易那样平息
+then even though the trade may well work, it doesn't soothe the
+way you're going to be trading and
+
+209
+00:14:06,870 --> 00:14:09,590
+最终可以扭曲你今天剩下的交易
+can then end up skewing the rest of your trading for the day.
+
+210
+00:14:11,310 --> 00:14:11,710
+而且，
+And also,
+
+211
+00:14:12,430 --> 00:14:16,950
+当你进入它时，寻找一个交易的多个条目，稍稍提高一些 。
+slightly more advanced as you get into it, look for multiple
+entries on a trade.
+
+212
+00:14:17,610 --> 00:14:20,650
+它能给你金字塔的位置吗？它也能给你吗？
+Does it give you places to pyramid? Does it also give you?
+
+213
+00:14:21,350 --> 00:14:25,390
+一个你可以进入的地方，但如果你没有得到进入，有别的地方吗？
+A place that you could get in, but if you don't get that entry,
+is there somewhere else?
+
+214
+00:14:25,850 --> 00:14:30,390
+我特别用这个做日出后交易
+I use this particularly on a Bund inside daybreak type trade.
+
+215
+00:14:30,770 --> 00:14:31,970
+我有一个被动的进入
+I have a passive entry
+
+216
+00:14:32,780 --> 00:14:35,680
+在成交量控制点的前一天休息。
+before the day breaks at the VPOC.
+
+217
+00:14:36,300 --> 00:14:41,600
+如果这不管用或我得不到填补，我还有内部的实际突破交易
+If this doesn't work or I don't get filled, I've still got the
+actual breakout trade on the inside
+
+218
+00:14:41,600 --> 00:14:44,360
+当你从白昼中出来或破晓的时候，
+day as you break out of the high or the low of the day.
+
+219
+00:14:44,940 --> 00:14:48,380
+看看你能不能在你的行业里也做一些选择
+So see if you can put some options into your trades as well.
+
+220
+00:14:51,810 --> 00:14:56,830
+OK,所以测试回到BUN交易，这是成交量加权平均价交易，所以你正在寻找 BUN 重新返回
+OK, so testing back on a BUN trade, this is the VWAP trade, so
+you're looking for the BUN to revert
+
+221
+00:14:56,830 --> 00:14:59,870
+返回VIWAP,然后给你一个第二步（成交量加权平均价）
+back to the VWAP and then offer you a secondary move.
+
+222
+00:15:00,780 --> 00:15:05,540
+继续型式贸易。所以我们这里有几个例子，BUN又回到了
+Continuation type trade. So what we've got here is a few examples
+where the BUN has come back to the
+
+223
+00:15:05,540 --> 00:15:10,840
+然后，你正在寻找什么标准来告诉你这个交易可能很顺利（成交量加权平均价）
+VWAP. You're then looking for what criteria is there that tell
+you that this trade could well be on.
+
+224
+00:15:11,720 --> 00:15:17,230
+它们之间的相似之处导致新的行动和新的目标。
+Similarities between all of them that lead to a new move and a
+new target.
+
+225
+00:15:17,630 --> 00:15:21,880
+所以这里的每一个行业，你得到的都是在测试上回到了VIWAP（成交量加权平均价）
+So each of the trades here, what you've got is on the test back
+to the VWAP.
+
+226
+00:15:24,520 --> 00:15:28,220
+你得到一个移动到一个新的高或一个新的低。
+You get a move to a new high or a new low.
+
+227
+00:15:29,050 --> 00:15:31,850
+让你知道目标应该是什么
+So that's giving you an idea of what your target should be.
+
+228
+00:15:32,600 --> 00:15:35,980
+它经过高或低的距离还不清楚。
+The distance that it goes past the high or low is unclear.
+
+229
+00:15:36,440 --> 00:15:40,680
+你看，在第三个例子中，他们中的一些人只是打破了它。
+You see that some of them on this third example only just break
+it.
+
+230
+00:15:41,060 --> 00:15:42,280
+较晚
+Whereas later
+
+231
+00:15:42,930 --> 00:15:46,570
+上，你得到，或更早，你得到相当大休息时间。
+on, you get, or earlier on, you get quite large breaks.
+
+232
+00:15:47,530 --> 00:15:49,370
+所以这变得很困难。
+And so that becomes difficult.
+
+233
+00:15:49,670 --> 00:15:51,770
+然后，你要做的就是开始考虑它。
+What you've then got to do is start factoring it in.
+
+234
+00:15:52,170 --> 00:15:56,930
+是值得尝试保持贸易还是你只是把贸易作为新的交易来经营？
+Is it worth trying to hold the trade or do you just run the trade
+as a trade to a new high?
+
+235
+00:15:57,700 --> 00:16:00,180
+出去，目标很清楚
+Get out. That's a very clear target.
+
+236
+00:16:00,700 --> 00:16:04,300
+如果它还给你一个体面的风险奖励那它还是个不错的交易
+If it's still offering you a decent risk reward, then it's still
+a good trade.
+
+237
+00:16:05,040 --> 00:16:07,040
+那么，我们还有什么还要看什么？
+So what else have we got to be looking at?
+
+238
+00:16:07,800 --> 00:16:12,880
+另一个共同点是你得到一个冲动的移动离开成交量加权平均价。
+Another common thing is you're getting an impulsive move away
+from the VWAP.
+
+239
+00:16:13,270 --> 00:16:18,190
+在这里，在下坡，在下游，和这里非常在下坡。
+See it here, on the downside, on the downside, and here very much
+on the downside.
+
+240
+00:16:18,890 --> 00:16:25,110
+所以，你得到了一个冲动的动作在那里，马克把它从
+So you're getting an impulsive move there that takes the Mark it
+away from
+
+241
+00:16:25,110 --> 00:16:28,030
+维瓦普计划，你得到一个非常清晰的移动回到它（成交量加权平均价）
+the VWAP and you get a very clear move back to it.
+
+242
+00:16:28,550 --> 00:16:33,310
+冲动的动作确实需要看到量的增加一点点，而你得到的确实非常
+The impulsive move does need to see a bit of volume increase
+which you do get very
+
+243
+00:16:34,090 --> 00:16:35,750
+上一个案子就那么简单了
+much so on that last one.
+
+244
+00:16:36,240 --> 00:16:40,160
+稍微少一点这个... ... ......
+A little bit less on this one but again the impulsive move,
+
+245
+00:16:40,480 --> 00:16:42,880
+移动返回前，数量会增加 。
+volume increases before you get the move back.
+
+246
+00:16:43,640 --> 00:16:48,110
+你或许没有注意到这些
+What also you may not have noticed is these
+
+247
+00:16:49,020 --> 00:16:51,810
+高或高上这个蜡烛，
+highs or the high on this candle,
+
+248
+00:16:53,140 --> 00:16:54,200
+此移动的下游
+the low of this move
+
+249
+00:16:54,920 --> 00:16:59,020
+全部在当时完成，这是时间的点，
+All done on at the time, and this is the point at the time,
+
+250
+00:16:59,300 --> 00:17:02,980
+每天15分钟的蜡烛，
+the highest volume, 15 -minute candle of the day, apart
+
+251
+00:17:05,520 --> 00:17:11,680
+然而，这一数额是相当例外的，因为第一次向下移动了近4个
+from this last trade. However, this was quite exceptional volume
+on that first move down nearly 4
+
+252
+00:17:11,680 --> 00:17:12,140
+千块
+,000.
+
+253
+00:17:14,750 --> 00:17:19,890
+稍微不同之处在于高容量 15分钟的蜡烛
+The slight difference is there that the high volume, 15 minute
+candle, you can even look at it as
+
+254
+00:17:19,890 --> 00:17:22,890
+移动时的高音量或高音量。
+the high volume on the day or the high volume on the move.
+
+255
+00:17:23,690 --> 00:17:27,290
+我更喜欢在白天看它，我觉得它给交易增加了一点效力。
+I prefer to look at it on the day. I feel it adds a little bit
+more validity to the trade.
+
+256
+00:17:27,830 --> 00:17:31,490
+我稍后再跟你谈谈贸易质量和风险管理
+And I'll talk to you a little bit later about trade quality and
+risk management there.
+
+257
+00:17:32,300 --> 00:17:37,040
+所以这是你想要看到的标准的另一个元素。
+So that's another element of the criteria that you want to be
+seeing.
+
+258
+00:17:37,750 --> 00:17:42,130
+现在，接下来的事情，你必须开始问自己是如果你得到这个行业，
+Now, the next thing you've got to start asking yourself is if you
+get in this trade,
+
+259
+00:17:42,530 --> 00:17:43,530
+你要停到哪里去？
+where are you going to stop out?
+
+260
+00:17:44,260 --> 00:17:46,520
+在你犯错之前他还有多远要走？
+How far through has he got to go before you're wrong?
+
+261
+00:17:47,020 --> 00:17:50,300
+我们这里有一个很好的例子说明它正在通过成交量加权平均价。
+We've got an example quite nice here of it moving through the
+VWAP.
+
+262
+00:17:51,570 --> 00:17:57,990
+现在，你可以研究的是，如果你有一个5秒停止，
+Now what you can work out is that actually if you have a five
+tick stop that
+
+263
+00:17:58,070 --> 00:18:01,180
+防止这些小尖刺从那里通过它捕捉出来
+prevents these little spikes from catching out just through it
+there,
+
+264
+00:18:02,160 --> 00:18:06,280
+这里的小刺也穿过这里还有稍大一点的刺
+little spikes just through it here as well and also slightly
+larger spikes.
+
+265
+00:18:06,760 --> 00:18:09,720
+他们两个都走过五下
+Neither of them go more than five ticks through.
+
+266
+00:18:10,360 --> 00:18:15,960
+所以，你有一个想法，如果你给自己 5秒停止，你应该是相当安全的。
+So there you've got an idea that if you give yourself five ticks
+stop you should be pretty safe.
+
+267
+00:18:16,640 --> 00:18:21,940
+您也可以通过成交量加权平均价 进行近距离检查，这样也可以
+Alternatively you can use a close through the VWAP which would
+also
+
+268
+00:18:23,050 --> 00:18:27,850
+让你停下来，它的意思是它能经过很长的路程
+Give you a stop. What it does mean is that it could go quite a
+long way through and you're still
+
+269
+00:18:27,850 --> 00:18:29,550
+等待看是否接近那里
+waiting to see if the close is there.
+
+270
+00:18:29,750 --> 00:18:34,170
+所以，我喜欢有接近或数滴子。
+So I like to have either a close or a number of ticks.
+
+271
+00:18:34,790 --> 00:18:39,010
+所以，我们在这里得到的本质上是，你需要离开成交量加权平均价。
+So what we've got here essentially is you need to move away from
+the VWAP.
+
+272
+00:18:39,390 --> 00:18:43,950
+而且，你也会注意到搬家需要至少20秒
+Also, you'll notice that this move away needs to be at least 20
+ticks.
+
+273
+00:18:44,780 --> 00:18:50,220
+如果它得到超过20 个秒，那么它就会让它回到到成交量加权平均价 有一点点大
+If it gets over 20 ticks, then it makes that move back to the
+VWAP that little bit larger and
+
+274
+00:18:50,220 --> 00:18:50,560
+因此，
+therefore
+
+275
+00:18:52,100 --> 00:18:54,040
+市场必须更进一步。
+The market has got to move that bit further.
+
+276
+00:18:54,460 --> 00:19:00,280
+它会耗尽能量。你也会看到，在回移过程中，能量的耗尽。
+It can run out of energy. And what you also see on the moves back
+is this running out of energy.
+
+277
+00:19:01,740 --> 00:19:06,940
+当能量开始耗尽时，当我们回来，能量耗尽时你可以看到它的存在。
+As the energy starts to run out, you can see it there as we come
+back and the energy runs out.
+
+278
+00:19:07,730 --> 00:19:12,210
+我们回来的时候能量又耗尽了
+And again, as we come back, the energy runs out and again.
+
+279
+00:19:13,210 --> 00:19:18,660
+所以当能源开始从市场流出时，这再次告诉你，VIWAP很可能是（成交量加权平均价）
+So as the energy starts running out of the market, That's telling
+you again that that VWAP is likely
+
+280
+00:19:18,660 --> 00:19:20,880
+以持有和提供你交易。
+to hold and offer you the trade.
+
+281
+00:19:21,320 --> 00:19:25,700
+所以你得找20个滴子你只在找音量才能开始下降
+So you've got to be looking for 20 ticks, you're only looking for
+the volume to start dropping the
+
+282
+00:19:25,700 --> 00:19:31,800
+这些小因素使你能够定义贸易，并成为
+energy to move out of the market. And all these little factors
+allow you to define the trade and be
+
+283
+00:19:31,800 --> 00:19:35,340
+能够发现它更容易一点当它围绕它。
+able to spot it that little bit more readily when it comes round
+to it.
+
+284
+00:19:35,960 --> 00:19:38,340
+模式不总是看起来完全一样，
+The pattern doesn't always look exactly the same,
+
+285
+00:19:39,000 --> 00:19:45,350
+但数秒数的原则却与它移动的方式
+but the principle of the number of ticks away that it moves the
+way it Does that move the
+
+286
+00:19:45,350 --> 00:19:51,290
+移动的冲动性，音量的提高，然后回撤的音量降低，允许您
+impulsive nature of the move, the higher volume and then the
+lower volume on the pullback allows you
+
+287
+00:19:51,290 --> 00:19:56,090
+定义贸易，允许你进入贸易，我们也已经设定了一个相当明确的目标
+to define the trade, allows you to get on the trade and we've
+also established quite a clear target
+
+288
+00:19:56,090 --> 00:19:56,970
+也从此开始。
+from this as well.
+
+289
+00:19:57,690 --> 00:19:59,490
+这就是你的B -WAP测试
+So that's your B -WAP testing.
+
+290
+00:19:59,520 --> 00:20:05,280
+现在只是个实际定义非常清楚并且也界定你死刑执行的例子
+is now just a case of actually defining it very clearly and also
+defining your execution.
+
+291
+00:20:11,660 --> 00:20:14,660
+因此，从这些例子中，我们可以为贸易下定义。
+So from those examples we can create a definition of the trade.
+
+292
+00:20:14,940 --> 00:20:18,700
+这些是你们想在进入贸易前看到的精确特征。
+These are the precise characteristics that you want to see before
+you're going to enter the trade.
+
+293
+00:20:19,320 --> 00:20:20,720
+让他们下来吧
+So let's get them down.
+
+294
+00:20:21,600 --> 00:20:27,100
+首先，你需要看到与成交量加权平均价 增加的音量和脉冲的冲动移动
+First up you need to see the impulsive move away from the VWAP
+increase of volume and then pulse
+
+295
+00:20:27,100 --> 00:20:28,260
+上上下。
+away up or down.
+
+296
+00:20:29,060 --> 00:20:32,380
+此举需要从《退伍军人计划》中抽出20秒（成交量加权平均价）
+This move does need to then get 20 ticks away from the VWAP.
+
+297
+00:20:32,720 --> 00:20:35,540
+还需要在白天创造新的高或低的状态。
+It also needs to create a new high or low on the day.
+
+298
+00:20:36,910 --> 00:20:41,730
+所以当你开始认为这些交易可能都正在进行的时候
+Very important to see that. So also when you're starting to think
+all this trade could be on,
+
+299
+00:20:42,130 --> 00:20:44,950
+确保离该自愿离职计划还有20个秒（成交量加权平均价）
+make sure that it is 20 ticks away from that VWAP.
+
+300
+00:20:46,720 --> 00:20:50,900
+高蜡烛或低蜡烛必须是一天15分钟最高量的蜡烛。
+The high or low candle needs to be the highest volume 15 minute
+candle of the day.
+
+301
+00:20:52,570 --> 00:20:56,930
+然后，你也需要看到下降的音量在撤退（回撤）
+And you also then need to see a falling volume on the pullback.
+
+302
+00:20:57,480 --> 00:21:01,980
+这将会向大家展示市场还没有完全转变并且不可能只是推
+This is going to show you that the market hasn't completely
+turned and is not likely to just push
+
+303
+00:21:01,980 --> 00:21:04,580
+直直通过，看那个下降的音量
+straight the way through. So see that falling volume.
+
+304
+00:21:05,260 --> 00:21:09,060
+如果你把所有这些区域都勾起来了，你可以开始思考自己写信给交易商（交易员）
+If you've got all these areas ticked off, you can then start
+thinking to self -write the traders on.
+
+305
+00:21:09,540 --> 00:21:15,200
+是时候考虑执行了所以记住要保持定义的精确性
+Time to think about execution. So remember to keep that
+definition very precise.
+
+306
+00:21:15,600 --> 00:21:19,000
+确切地知道你在找什么这让你心中失去任何怀疑
+Know exactly what you're looking for and this takes away any
+doubt in your mind.
+
+307
+00:21:19,380 --> 00:21:22,680
+同时也是它给了你一些东西在其他市场进行测试。
+What it also does is it gives you something to test in other
+markets.
+
+308
+00:21:22,680 --> 00:21:24,320
+这种交易在别的地方有用吗？
+Does this trade work somewhere else?
+
+309
+00:21:25,000 --> 00:21:29,980
+参数可能需要调整如果其他市场你所看到的更大或小
+Parameters might need to be adjusted if the other market you're
+looking at as bigger or smaller
+
+310
+00:21:29,980 --> 00:21:30,480
+范围。
+ranges.
+
+311
+00:21:31,140 --> 00:21:34,740
+但是，这种贸易是否也是其他市场中可行的贸易？
+But is that trade a viable trade in other markets as well?
+
+312
+00:21:34,960 --> 00:21:36,540
+所以是用来测试的
+So something to test there.
+
+313
+00:21:40,100 --> 00:21:40,620
+执行。
+Execution.
+
+314
+00:21:41,390 --> 00:21:46,730
+这是一个延续性的交易类型，因此它将围绕被动执行进行。
+This is a continuation type trade, so it is going to be based
+around passive execution.
+
+315
+00:21:47,730 --> 00:21:51,230
+执行的关键是确切地知道你要做什么
+The key with execution though is knowing exactly what you're
+going to be doing.
+
+316
+00:21:51,670 --> 00:21:57,920
+记得之前我们讨论过你曾经觉得交易
+It takes all doubt. Remember earlier on we were talking about how
+once you feel that the trade
+
+317
+00:21:57,920 --> 00:21:59,040
+即将执行 。
+is about to get executed,
+
+318
+00:21:59,900 --> 00:22:02,410
+肾上腺素的积累可能会影响你的判断力
+you get this build up of adrenaline, it can cloud your judgment.
+
+319
+00:22:03,030 --> 00:22:06,950
+这可以消除所有怀疑你从箱子上掉下来的痕迹你知道你打算怎么做
+This takes away all doubt that you've ticked off the boxes, you
+know what you're going to do.
+
+320
+00:22:07,570 --> 00:22:11,890
+所以，它只是要按照规则执行，再次，你为自己设定，
+And so then it's just about executing according to the rules
+that, again, you set for yourself,
+
+321
+00:22:12,090 --> 00:22:13,430
+使执行过程成为执行过程。
+make the execution a process.
+
+322
+00:22:14,350 --> 00:22:15,930
+所以，首先，你的进入。
+So first up, your entry.
+
+323
+00:22:17,550 --> 00:22:19,570
+进入哪里如何进入
+Where you're going to enter, how you're going to enter.
+
+324
+00:22:20,050 --> 00:22:23,650
+本案中，我们正在寻找休养令在退伍军人协会（成交量加权平均价）
+In this case, we're looking for a resting order at the VWAP.
+
+325
+00:22:24,200 --> 00:22:27,280
+我所做的是把订单分成整个维瓦普河（成交量加权平均价）
+What I do is I split the order across the VWAP.
+
+326
+00:22:27,640 --> 00:22:33,460
+所以，这意味着，如果它到达那里或者援助来补充，你就会得到充填。
+So what this does is it means that you will get filled if it gets
+towards there or aids that fill.
+
+327
+00:22:34,000 --> 00:22:38,060
+如果它只是触动了成交量加权平均价，它可能会最终，你没有真正得到填满。
+If it just touches the VWAP, it could end up that you don't
+actually get filled.
+
+328
+00:22:38,280 --> 00:22:44,560
+所以，在《在在在《在《在家庭暴力和北京行动纲要》上提出一个自愿（成交量加权平均价）
+So having an order just in front of the VWAP on the VWAP and just
+behind means that even if it goes
+
+329
+00:22:44,560 --> 00:22:49,140
+稍微过一阵子，你基本上处于与在成交量加权平均价中你得到全部的空缺相同的位置。
+slightly through, you're essentially in the same position as if
+you got your whole fill at the VWAP.
+
+330
+00:22:50,160 --> 00:22:53,360
+并且通过在它之前有这个秩序意味着
+But also by having that order ahead of it means that
+
+331
+00:22:54,150 --> 00:22:59,730
+即使它不触碰它或感觉不到它所依赖的秩序你也可以进去
+You can get in even if it doesn't quite touch it or doesn't quite
+feel the order that's resting on
+
+332
+00:22:59,730 --> 00:23:03,130
+这就是你要用来输入的顺序（成交量加权平均价）
+the VWAP. So that's the type of order you're going to be using to
+enter.
+
+333
+00:23:04,490 --> 00:23:04,810
+你停下来。
+You stop.
+
+334
+00:23:05,870 --> 00:23:07,690
+我用过5个滴答器
+I've used a five tick stop.
+
+335
+00:23:08,130 --> 00:23:11,490
+所以如果它能通过五滴子通过成交量加权平均价，那就是你的停车位。
+So if it moves five ticks through the VWAP, there's your stop.
+
+336
+00:23:11,670 --> 00:23:13,410
+你退出了交易。
+You get out of the trade. Alternatively,
+
+337
+00:23:14,150 --> 00:23:16,510
+您可以在成交量加权平均价上过近一点。
+you can have a close past the VWAP.
+
+338
+00:23:16,710 --> 00:23:18,750
+所以，它可能是其中之一。
+So it could be one or the other.
+
+339
+00:23:19,110 --> 00:23:22,800
+可能是你5秒或近距离
+It could be that you it's five ticks or the close.
+
+340
+00:23:23,300 --> 00:23:23,700
+所以... . . 说说...
+So.
+
+341
+00:23:24,630 --> 00:23:28,630
+你可以玩这个游戏，那就是进步可以进入的地方，
+That's something that you can play with, and that's where the
+improvement can come into it,
+
+342
+00:23:28,670 --> 00:23:31,930
+但通常只有五滴穿过它
+but my way of doing it is generally just five ticks through it.
+
+343
+00:23:32,590 --> 00:23:34,110
+还有你的出口
+And your exit.
+
+344
+00:23:35,020 --> 00:23:36,380
+你打算怎么摆脱这种交易？
+How are you going to get out of this trade?
+
+345
+00:23:37,180 --> 00:23:42,460
+在这种情况下，你要找一个新的高或新的低，所以你有一个非常明确的目标，所以你可以设置
+In this case, you look for a new high or a new low, so you have a
+very clear target, so you can put
+
+346
+00:23:42,460 --> 00:23:44,940
+为新高低或新低的休息时间。
+a rest in order in for that new high or new low.
+
+347
+00:23:45,900 --> 00:23:49,780
+再说一次，你可以把顺序稍微提前一点，然后稍微后一点，
+Again, you can spread the order slightly ahead of it and slightly
+behind it,
+
+348
+00:23:49,820 --> 00:23:54,200
+所以如果我们下去下潜下潜你可能会收到下潜的命令
+so you might have an order on the low if we're going down, on the
+low.
+
+349
+00:23:54,720 --> 00:23:58,860
+下方是新的低位，然后是下方的下方，以防它推动 。
+The tick below which is the new low and then the tick below that
+in case it pushes.
+
+350
+00:23:59,680 --> 00:24:02,220
+这就是你要找的
+So that's what you can be looking for.
+
+351
+00:24:03,120 --> 00:24:07,480
+这就是你如何执行你的交易只要你头脑清楚
+That's how you're going to execute your trade as long as you've
+got that very clear in your mind
+
+352
+00:24:07,480 --> 00:24:11,780
+你要做的就是让贸易变得容易并且你可以做更多
+exactly what you're going to do, makes the trade easy to do and
+you can do it with a lot more
+
+353
+00:24:11,780 --> 00:24:12,140
+信心。
+confidence.
+
+354
+00:24:14,350 --> 00:24:17,030
+好吧，根据统计进行评估
+All right. An evaluation based on statistics.
+
+355
+00:24:18,270 --> 00:24:20,350
+我喜欢保持图表记录。
+I like to keep a track record of charts.
+
+356
+00:24:20,670 --> 00:24:22,570
+这些纯粹是说明性数字。
+These are purely illustrative numbers.
+
+357
+00:24:23,230 --> 00:24:26,730
+我不想让这成为交易上的一个装置肯定能行的
+I don't want this to come across as a device on a trade that is
+definitely going to work.
+
+358
+00:24:27,580 --> 00:24:30,800
+因此，我在此仅使用了说明性数字。
+So I have just used illustrative figures here.
+
+359
+00:24:31,200 --> 00:24:36,280
+现在，你能做的就是记录下你行业的赢输率
+Now, what you can do is keep track record of the win loss rate of
+your trade.
+
+360
+00:24:37,060 --> 00:24:42,560
+这里重要的是赢输率不一定超过50
+Important thing to remember here is a win loss rate doesn't
+necessarily have to be above 50 for the
+
+361
+00:24:42,560 --> 00:24:43,760
+贸易是值得做的。
+trade to be worth doing.
+
+362
+00:24:44,570 --> 00:24:47,350
+如果交易的风险奖励是非常好的
+If the risk reward on the trade is very, very good,
+
+363
+00:24:49,020 --> 00:24:53,840
+然后，你的赢输率不必超过50 因为当你赢了，
+then your win loss rate doesn't have to be above 50 because when
+you do win,
+
+364
+00:24:54,560 --> 00:24:57,320
+所以如果你有，说，
+it cancels out the losses. So if you've got, say,
+
+365
+00:25:00,300 --> 00:25:04,220
+25%的赢率但只要你赢了
+25 % win rate, but whenever you win,
+
+366
+00:25:04,700 --> 00:25:06,320
+你得到10 -1的风险奖励。
+you get a 10 -1 risk reward.
+
+367
+00:25:07,190 --> 00:25:10,370
+每四人中三次，你会输一次
+Three times out of every four, you're going to lose one.
+
+368
+00:25:11,110 --> 00:25:15,230
+每四人中一次，你就会赚到十分之一，所以实际上你仍然做得很好
+One time out of every four, you're going to make 10, so actually
+you're still doing quite well on
+
+369
+00:25:15,230 --> 00:25:17,170
+贸易作为整体风险奖励。
+the trade as an overall risk reward.
+
+370
+00:25:19,330 --> 00:25:26,230
+记下交易成功时你有多少秒数，当交易成功时，你损失了多少
+Note down how many ticks you're getting when the trade works, how
+many you're losing when it
+
+371
+00:25:26,230 --> 00:25:32,770
+你在这里想的第一件事是为什么我们有一个9秒损失
+goes off side. First thing that you're thinking here is why have
+we got a nine tick loss on
+
+372
+00:25:32,770 --> 00:25:36,020
+应该是5秒的停止
+what should be a five tick stop.
+
+373
+00:25:36,460 --> 00:25:42,760
+这要不由你来调整你的车站推出更远的车站去尝试
+This is either down to you adjusting your stop and pushing it
+further out to try
+
+374
+00:25:42,760 --> 00:25:46,020
+而不是被抓住或这可能是一个推延因素（滑点）
+and not get caught on it or it could be a factor of slippage.
+
+375
+00:25:47,140 --> 00:25:52,000
+再说一遍，这就是你必须回来的地方分析为什么
+Again, that's somewhere where you've got to come back and analyze
+why was the reason for the
+
+376
+00:25:52,000 --> 00:25:54,360
+异常的九滴答输家
+anomalous nine tick loser.
+
+377
+00:25:55,130 --> 00:25:59,890
+但是，考虑到可能的胜利和停止，
+But nonetheless, taking into account the possible win and the
+stop,
+
+378
+00:26:13,700 --> 00:26:14,660
+你可以
+You can
+
+379
+00:26:15,640 --> 00:26:24,760
+见见
+see
+
+380
+00:26:24,900 --> 00:26:26,340
+在这里，你得到两个，你得到一个。
+here, you get two, you get one.
+
+381
+00:26:27,050 --> 00:26:31,010
+所以，你没有得到全部的感觉。 当然，当你输了，你将永远得到全部的感受
+So you're not getting the full feel. When you lose, of course,
+you will always get the full feel
+
+382
+00:26:31,010 --> 00:26:35,550
+因为它必须经过你。所以这是同样的事情，你必须开始思考
+because it's got to go through you. So this is something as well
+that you've got to start thinking
+
+383
+00:26:35,550 --> 00:26:35,950
+关于...
+about.
+
+384
+00:26:36,770 --> 00:26:43,020
+从那以后，你就可以在滴子上累积实际利润并在滴子上积累实际损失
+From that, you can then rack up your actual profit in ticks and
+your actual loss in ticks,
+
+385
+00:26:43,440 --> 00:26:46,080
+以公平的报酬赏赐你们，
+giving you an average profit,
+
+386
+00:26:47,730 --> 00:26:50,870
+平均损失和实际风险裁定额。
+an average loss and an actual risk award.
+
+387
+00:26:51,290 --> 00:26:52,850
+注意这有多低。
+Notice how this is quite a bit lower.
+
+388
+00:26:53,590 --> 00:26:57,350
+这是由于执行风险，但也可能是行踪不稳。
+This is due to execution risk, but it could also be flagging up.
+
+389
+00:26:57,830 --> 00:27:00,450
+某些事情，你做的对或者你做错了。
+Certain things that you're doing right or you're doing wrong.
+
+390
+00:27:00,970 --> 00:27:07,210
+如果你的实际风险奖励比预期的要低得多
+If your actual risk reward is dropping significantly lower than
+you're expected,
+
+391
+00:27:07,310 --> 00:27:13,850
+贸易中出错的东西可能表示你显然可以采取
+something going wrong in the trade is perhaps indicating that you
+clearly could be taking
+
+392
+00:27:13,850 --> 00:27:17,070
+一定数量的交易，但你不是。
+a certain amount out of the trade and you're not.
+
+393
+00:27:17,750 --> 00:27:22,450
+这就是你必须开始解决的问题的方式，你得到填满？
+This is where you've got to start addressing is it the way you're
+getting filled?
+
+394
+00:27:23,130 --> 00:27:25,490
+是因为你太早取消了交易吗？
+Is it the fact that you're taking the trade off too early?
+
+395
+00:27:26,050 --> 00:27:31,750
+是什么在变化，这不是给予你的风险奖励你期望得到的。
+What is it that's changing, that's not giving you the risk award
+that you expect to be getting.
+
+396
+00:27:33,780 --> 00:27:36,280
+然后，我也把它利润每多。
+I then also take it onto a profit per lot.
+
+397
+00:27:37,180 --> 00:27:42,000
+这样你实际上正在看与数字相比你实际上取出多少个滴数
+This way you're actually looking at how many ticks you're
+actually taking out compared to the number
+
+398
+00:27:42,000 --> 00:27:42,840
+你可以的滴滴。
+of ticks you could.
+
+399
+00:27:43,920 --> 00:27:46,760
+那么，我们得到了一个百分比利润。
+So, what we've got then is a percentage profit.
+
+400
+00:27:47,990 --> 00:27:50,130
+这是你潜力的一部分
+it's a percentage of your potential.
+
+401
+00:27:50,800 --> 00:27:54,660
+现在，我们可以非常清楚地看到，我们有一个非常，
+Now, what we can see quite clearly is we have got one very,
+
+402
+00:27:54,880 --> 00:27:57,340
+得分非常低，这里38分
+very low score down here at 38.
+
+403
+00:27:58,560 --> 00:27:59,160
+为什么？
+Why is this?
+
+404
+00:28:00,110 --> 00:28:02,150
+回去查查看看发生了什么
+Run it back. Have a look at what's gone on.
+
+405
+00:28:02,630 --> 00:28:07,350
+有合理的滴答风 26个似乎在我们所看到的平均数上
+Got a reasonable tick wind. 26 seems around about the average
+that what we've been seeing.
+
+406
+00:28:08,040 --> 00:28:10,160
+区别在于你已经五批填满了
+The difference is you've been filled five lots.
+
+407
+00:28:10,660 --> 00:28:12,460
+也许这是试图提高尺寸。
+Perhaps this is an attempt to up the size.
+
+408
+00:28:13,300 --> 00:28:15,680
+但你只赚了50块
+But you've only taken a profit of 50.
+
+409
+00:28:17,040 --> 00:28:22,740
+如果你在26滴风上多打5下，期望的利润应该是130。
+The expectation if you put five lots on a 26 tick wind, your
+expected profit should be 130.
+
+410
+00:28:23,720 --> 00:28:28,170
+所以，你实际上看到一个更大的低沉在...
+So you're actually seeing a much greater dip in...
+
+411
+00:28:28,710 --> 00:28:34,610
+所以这实际上表明你冒着更大的风险
+Your profit percentage. So what this is actually indicating is
+you're taking a much bigger risk
+
+412
+00:28:34,610 --> 00:28:38,910
+因为如果你把那五个大块的排出5秒后就停了
+because if you get those five lots off -siding and it's stopped
+out for five,
+
+413
+00:28:38,910 --> 00:28:42,490
+6 秒，25,30 秒损失。
+six ticks, that's 25, 30 ticks loss.
+
+414
+00:28:42,950 --> 00:28:49,170
+因此，这清楚地表明了，要么你对交易额外的
+So this is clearly showing you that either your confidence in
+trading extra
+
+415
+00:28:49,170 --> 00:28:53,830
+尺寸不足或需要想办法绕过它。
+size is lacking or you need to find a way to get around that.
+
+416
+00:28:53,970 --> 00:28:57,150
+也许这是一个案子你只是把交易上，把你的停止。
+Perhaps it's a case that you just put the trade on, put your stop
+in.
+
+417
+00:28:57,790 --> 00:29:00,110
+别理它，等着它动
+And ignore it. Wait for it to do the move.
+
+418
+00:29:00,490 --> 00:29:04,350
+不管你有没有三张票五张票 25张票
+Doesn't matter whether you've got three lots, five lots, 25 lots
+on the trade.
+
+419
+00:29:04,890 --> 00:29:09,210
+如果贸易会做你所期望和做的事，它会做它。
+If the trade's going to do what you expect and does, it will do
+it.
+
+420
+00:29:09,670 --> 00:29:11,490
+不管你交易的大小有多大
+No matter what size you've got on the trade.
+
+421
+00:29:11,970 --> 00:29:17,420
+当然，一旦你开始交易超过市场平均出价或出价
+Of course, once you start trading bigger than an average bid or
+offer in the market,
+
+422
+00:29:17,580 --> 00:29:20,220
+然后它开始影响你的比率。
+then it does start to influence your ratios.
+
+423
+00:29:20,580 --> 00:29:24,540
+但是如果你能在市场上交易这笔钱那么就不应该影响你
+But if you can trade that amount at market, then it shouldn't
+affect you.
+
+424
+00:29:25,390 --> 00:29:28,190
+在这个例子中，在邦德区，五分钱不是问题。
+In this example, in the Bund, a five -lot is not a problem.
+
+425
+00:29:28,390 --> 00:29:30,450
+你可以用50块来交换也没什么区别
+You could trade a 50 -lot and it wouldn't make a difference.
+
+426
+00:29:31,110 --> 00:29:34,230
+所以，显然那里有事情发生。
+So, there's clearly something going on there.
+
+427
+00:29:34,690 --> 00:29:36,250
+显然，你也看到了相反的。
+Obviously, you're also seeing the opposite.
+
+428
+00:29:36,970 --> 00:29:41,590
+当你换一毛钱的时候，所以当你没有得到足够的钱的时候，是不是你不再关心这个案子，
+When you trade a one -lot, so when you don't get filled as much,
+is it a case that you stop caring,
+
+429
+00:29:41,650 --> 00:29:44,430
+所以，你决定，对，我只是运行这个正确的方式。
+so you decide, right, I'm just going to run this right the way.
+
+430
+00:29:45,130 --> 00:29:47,210
+全部从交易中拿出
+Get the full amount out of the trade.
+
+431
+00:29:47,670 --> 00:29:51,050
+如果是这样的话，那么你显然可以使用这种态度。
+If that's the case, then you can clearly use that attitude.
+
+432
+00:29:51,350 --> 00:29:54,250
+你显然可以做这个交易当它是一个 -一毛钱。
+You can clearly do the trade when it's a one -lot.
+
+433
+00:29:55,170 --> 00:29:57,150
+你证明了自己有能力
+You've proven to yourself you've got the ability.
+
+434
+00:29:57,770 --> 00:30:01,840
+然后你就可以继续前进开始从中做更大的交易
+You can then move it on and start taking bigger and bigger trades
+out of it.
+
+435
+00:30:02,960 --> 00:30:05,820
+这是关键的东西你可以从这种分析中带走。
+That's the key thing that you can take away from this kind of
+analysis.
+
+436
+00:30:07,300 --> 00:30:13,740
+与你做交易的幅度相比你做的大小有什么区别？
+What difference is it in the size that you're doing compared to
+how far you're taking trades?
+
+437
+00:30:14,480 --> 00:30:16,640
+只是想提高交易效率
+Just trying to make your trading a little bit more efficient.
+
+438
+00:30:17,280 --> 00:30:22,320
+通过经历这个，你可以开始标记它并注意这些细微细微的细微差别
+By going through this, you can start flagging it up and notice
+those little nuances in terms of
+
+439
+00:30:22,320 --> 00:30:22,640
+大小。
+size.
+
+440
+00:30:23,540 --> 00:30:29,240
+还有，问你自己为什么两个行业分离
+Also, ask yourself questions about why was it that two trades
+apart
+
+441
+00:30:30,310 --> 00:30:35,070
+你成功地完成了全部交易下一份你只拿了不到60%的
+You've managed to take the full trade and the next one you've
+only taken just under 60 % of it.
+
+442
+00:30:35,210 --> 00:30:36,570
+那两天有什么变化？
+What changed on those two days?
+
+443
+00:30:37,310 --> 00:30:42,850
+分析第一天你上哪儿去然后再去你下面的地方
+Analyze where you up on the first day and so you're willing to
+hold it, where you down on the next,
+
+444
+00:30:43,230 --> 00:30:47,770
+或者相反，你倒下了，你决定我必须抓住它，去好莱坞的交易。
+or the opposite, where you down and you decided I've got to hold
+it, go for the Hollywood trade.
+
+445
+00:30:48,690 --> 00:30:54,110
+所以所有这些事情，试着弄清楚为什么你的百分比在任何一天都改变。
+So all of these things, try and figure out why it is that your
+percentage has changed on any day.
+
+446
+00:30:54,740 --> 00:30:57,920
+并且考虑很多关于利润每一笔利润。
+And also consider a lot about that profit per lot.
+
+447
+00:30:58,700 --> 00:31:02,700
+这就是你需要计数的尽可能多地付你钱
+That's what you need to make count. Get each lot to pay you as
+much as it can.
+
+448
+00:31:09,800 --> 00:31:13,880
+统计会告诉你很多关于交易业绩和它可能在哪里
+The statistic is going to tell you a lot about the performance of
+a trade and where perhaps it's
+
+449
+00:31:13,880 --> 00:31:14,900
+缺乏业绩。
+lacking in performance.
+
+450
+00:31:15,660 --> 00:31:20,180
+个人评价将表明为什么它缺乏这种表现。
+It's the personal evaluation that's going to actually flag up why
+it's lacking in that performance.
+
+451
+00:31:20,520 --> 00:31:21,180
+这是关键的事
+That's the key thing.
+
+452
+00:31:22,060 --> 00:31:25,060
+现在，每个行业的每个环节都各自一步地进行，
+Now, go through every part of the trade each step individually,
+
+453
+00:31:25,960 --> 00:31:29,800
+你是如何感觉到的，什么是什么，是否有任何特点在你如何交易的方式？
+how you felt there, what is, are there any characteristics in the
+way you trade it?
+
+454
+00:31:30,160 --> 00:31:31,980
+市场中是否有其他特点？
+Are there any also characteristics in the market?
+
+455
+00:31:32,200 --> 00:31:37,390
+最终，你正在寻找改进。
+You're looking for improvements here, ultimately. You're not
+looking at reasons to doubt yourself on
+
+456
+00:31:37,390 --> 00:31:39,490
+你正在研究如何改进它
+the trade. You're looking at ways that you can improve it.
+
+457
+00:31:40,450 --> 00:31:42,710
+所以，首先，看看你的进入。
+So, first up, look at your entry.
+
+458
+00:31:43,530 --> 00:31:46,710
+是否按计划进行？
+Did it go according to plan? Did you enter where you intended on
+entering?
+
+459
+00:31:47,460 --> 00:31:49,520
+是一个案子，你
+Was it a case that you
+
+460
+00:31:50,400 --> 00:31:52,920
+早起是因为觉得你会错过吗？
+got into early because you felt you were going to miss it?
+
+461
+00:31:53,200 --> 00:31:55,420
+如果是这样，你为什么要早起？
+If that is the case, why are you getting into early?
+
+462
+00:31:55,740 --> 00:32:02,220
+是缺乏信心还是希望
+Is it a lack of confidence or is it just desire it is just
+
+463
+00:32:02,220 --> 00:32:06,340
+想要早点入伙发现这确实意味着你总是在做交易
+a desire to get in early and you're finding that this does mean
+you're always in the trade,
+
+464
+00:32:07,030 --> 00:32:13,320
+只要大站还是可以接受风险回报基础。
+that's fine as long as the larger stop is still acceptable as a
+risk -reward basis.
+
+465
+00:32:13,620 --> 00:32:15,600
+所以早点进来并不总是坏事
+So it's not always a bad thing to be getting in early.
+
+466
+00:32:16,120 --> 00:32:18,860
+意思是你保证自己能入境
+What it does mean is that you're guaranteeing yourself an entry.
+
+467
+00:32:19,360 --> 00:32:23,320
+如果市场里有些特点可以让你早点到的话
+And if there are characteristics in the market that can tell you
+to get in early,
+
+468
+00:32:23,820 --> 00:32:24,120
+然后，
+then again,
+
+469
+00:32:24,870 --> 00:32:25,570
+更有用。
+more useful.
+
+470
+00:32:26,540 --> 00:32:32,880
+这样你就可以开始发展贸易调整进入标准
+So that way you can start developing the trade and adjusting the
+entry criteria so
+
+471
+00:32:32,880 --> 00:32:34,800
+以便你们确信自己是满足的。
+that you can guarantee yourself a full fill.
+
+472
+00:32:35,340 --> 00:32:40,060
+如果你错过了交易或者在进口时犹豫不决这就是你必须开始的地方
+If you're missing the trade or if you're hesitating on the entry,
+this is where you've got to start
+
+473
+00:32:40,060 --> 00:32:43,800
+看看是什么让你这么做是什么让你在交易上犹豫不决
+looking at what's making you do that, what's making you hesitate
+on the trade.
+
+474
+00:32:44,560 --> 00:32:49,020
+如果你能抓住这些特点，也许有一种感觉市场流向你
+If you can pick up those characteristics, perhaps there's a
+feeling as the market comes towards you
+
+475
+00:32:49,020 --> 00:32:51,000
+不，你不会认为这有用
+that, oh no, you don't think this is going to work,
+
+476
+00:32:51,830 --> 00:32:54,810
+也许有一个案子你可以离开。
+then perhaps there's a case that you can step away.
+
+477
+00:32:55,590 --> 00:32:59,650
+然后把订单放进去，把停在等待。
+And then just put the order in, put the stop in and wait.
+
+478
+00:33:00,210 --> 00:33:04,410
+等待它得到填充并接受这个方式你失去了钱的方式。
+Wait for it to get filled and just accept that in a way you've
+lost that money.
+
+479
+00:33:04,970 --> 00:33:09,430
+如果你的停车站没被击中的话当然你没有失去它但如果你接受的话
+If your stop doesn't get hit then of course you've not lost it
+but if you can accept that before the
+
+480
+00:33:09,430 --> 00:33:15,390
+贸易到那里意味着没有理由不离开你进入那里，并带走
+trade gets there then it means that there's no reason not to just
+leave your entry there and take
+
+481
+00:33:15,390 --> 00:33:15,870
+满满的。
+that fill.
+
+482
+00:33:17,280 --> 00:33:22,480
+还有，一旦你进入了贸易圈，也看看其他迹象让你对贸易更加有信心
+Also, then, once you're in the trade, look at other signs that
+give you more confidence in the trade
+
+483
+00:33:22,480 --> 00:33:26,480
+因为在梯子上的价格行动里可能有些东西告诉你
+as there's something perhaps in the price action on that ladder
+that says to you,
+
+484
+00:33:26,480 --> 00:33:28,440
+是的，这个行业现在肯定能行了
+yes, this trade's definitely going to work now.
+
+485
+00:33:29,170 --> 00:33:31,470
+那些小触发器，这是金字塔的机会
+Those little triggers, that's an opportunity to pyramid.
+
+486
+00:33:32,130 --> 00:33:35,010
+在那里你可以改进它开始从交易中赚更多的钱，
+That's where you can improve it to start making more money out of
+the trade,
+
+487
+00:33:36,360 --> 00:33:40,120
+以这种意义上的贸易为基础。再次，这可以纳入你的战略。
+build on the trade in that sense. So again, that can get built
+into your strategy.
+
+488
+00:33:40,440 --> 00:33:44,460
+所以，看看这种元素一旦你真的在贸易中，是什么让你感觉
+So look at that kind of element of once you're actually in the
+trade and what makes you feel
+
+489
+00:33:44,460 --> 00:33:44,740
+充满自信。
+confident.
+
+490
+00:33:45,900 --> 00:33:49,680
+下一位，看看你的车站，再说一遍，第一，你坚持停了吗？
+Next up, look at your stop. Again, first up, did you adhere to
+your stop?
+
+491
+00:33:50,570 --> 00:33:52,870
+你移动你的停车位太宽还是太窄？
+Are you moving your stop too wide or too narrow?
+
+492
+00:33:53,370 --> 00:33:55,230
+再说一次，你有一个问题为什么要这么做？
+And again, you've got a question why you're doing this.
+
+493
+00:33:55,870 --> 00:34:00,480
+是因为今天你心情不好所以移动得太窄了
+Is it a case that you're moving it too narrow because you're down
+on the day,
+
+494
+00:34:00,640 --> 00:34:05,700
+始终不变的是，你停止了所有突然变小如果你在一天下来
+is that a consistent thing that you stop all of a sudden gets
+smaller if you're down on the day
+
+495
+00:34:05,700 --> 00:34:07,940
+因为你不想冒这么大的风险
+because you don't want to take such a big risk.
+
+496
+00:34:08,720 --> 00:34:09,120
+归根到底，
+Ultimately,
+
+497
+00:34:09,940 --> 00:34:14,420
+意思是，你越来越经常被阻止所以实际上所有那些小的风险
+it's meaning that you're getting stopped out more frequently, so
+actually all those small risks or
+
+498
+00:34:14,420 --> 00:34:18,160
+所有的这些小站都比得到更大的站更糟糕。
+all those small stops are actually worse than getting the one
+larger stop.
+
+499
+00:34:19,170 --> 00:34:25,430
+或者你做相反的事，和它往外走你有一个否定元素，你没有
+Or are you doing the opposite and as it goes offside you've got a
+denial element and you're not
+
+500
+00:34:25,430 --> 00:34:28,110
+停止交易因为你不想承担损失
+stopping out of the trade because you don't want to take the
+loss.
+
+501
+00:34:28,730 --> 00:34:32,670
+所以，你必须看两面。在建筑中，有没有特征，直到
+So you've got to look at both sides of it. Are there any
+characteristics in the build up to the
+
+502
+00:34:32,670 --> 00:34:36,290
+贸易会改变这一点？如果是这样的话，你必须解决它的另一面。
+trade that's changing that? And if so, you've got to address that
+side of it.
+
+503
+00:34:37,380 --> 00:34:40,020
+再说一遍，总是从改进的角度来看待它。
+And again, always look at it from an improvement point of view.
+
+504
+00:34:41,010 --> 00:34:44,190
+最后，目标，再次，你把它拿在目标上吗？
+And finally, target. Again, are you holding it to the target?
+
+505
+00:34:44,630 --> 00:34:49,210
+确定你是否在看如果不是的话是什么阻止了你？
+Make sure you... Make sure you're looking at that and if you're
+not, what's stopping you?
+
+506
+00:34:49,310 --> 00:34:52,650
+你早点脱下来只是为了保证你有钱吗？
+Are you taking some off a little bit earlier just to make sure
+you bank to money?
+
+507
+00:34:53,190 --> 00:34:58,610
+是否一旦你得到一个 - for - 一分风险奖励与你停止，你正在采取一些
+Is it that as soon as you get a one -for -one risk reward with
+your stop that you're taking some
+
+508
+00:34:58,610 --> 00:35:01,530
+所以基本上你有点刮伤通过这样做
+off? So essentially you've got a scratch. By doing this,
+
+509
+00:35:02,760 --> 00:35:04,040
+会发生什么
+what happens is
+
+510
+00:35:04,700 --> 00:35:09,900
+你总是限制你拿到目标的金额但你还是会一直被阻止
+You're always limiting the amount that you take to the target,
+but you'll always still get stopped
+
+511
+00:35:09,900 --> 00:35:15,420
+所以保持这种思维过程过早出狱
+out on the full amount. So, maintain that kind of thought process
+that by getting out too early,
+
+512
+00:35:16,000 --> 00:35:18,180
+你实际上已经远离了这个行业
+you're actually taking quite a lot away from the trade.
+
+513
+00:35:21,190 --> 00:35:21,630
+还有
+Also,
+
+514
+00:35:22,310 --> 00:35:24,690
+考虑一下你早出时的感受
+consider how you feel when you do exit early.
+
+515
+00:35:25,510 --> 00:35:30,250
+就是那种感觉当你开始怀疑交易时就会早点出来
+Is that feeling of, you know, when you start doubting the trade,
+you get out a little bit early.
+
+516
+00:35:31,210 --> 00:35:34,110
+如果交易达到目标，你有什么感觉？
+If the trade then goes to target, how do you feel then?
+
+517
+00:35:34,670 --> 00:35:38,310
+当你在说出去的行业里的时候你得权衡一下那种感觉
+You've got to then weigh up that feeling when you're in the trade
+that says get out.
+
+518
+00:35:39,330 --> 00:35:44,110
+你必须权衡一下和错过交易的事实并总是想着
+You've got to weigh that against the fact of missing out on that
+trade and think about always
+
+519
+00:35:45,080 --> 00:35:48,940
+看着它走向目标，这就是你计划好的
+looking at it to go to target. That's what you've planned is what
+the trade shows you.
+
+520
+00:35:49,440 --> 00:35:53,840
+你必须想办法绕过它并且进入合适的地方让你的头脑进入正确的地方
+You've got to work out a way to get around that and get your mind
+in the right place if you enter
+
+521
+00:35:53,840 --> 00:35:55,540
+交易让它去。
+the trade to let it go.
+
+522
+00:35:56,970 --> 00:36:01,340
+总是，正如我提到过几次，是要找到改善你交易的方法。
+Always, as I've mentioned a couple of times, it is about finding
+ways to improve your trade.
+
+523
+00:36:01,540 --> 00:36:06,460
+这不是寻找方法来诋毁它或反对怀疑自己。
+It's not about finding ways to discredit it or against doubt
+yourself.
+
+524
+00:36:06,640 --> 00:36:09,400
+所以，总是有这种心态你正在寻求改善贸易。
+So always have that mindset that you're looking to improve the
+trade.
+
+525
+00:36:10,000 --> 00:36:14,540
+你正在寻找一种让自己变得更好的方法以及让交易更有效率的方式
+You're looking for a way of making yourself better, way of making
+trades more efficient at any time.
+
+526
+00:36:18,140 --> 00:36:20,200
+改善Ongurn贸易是关键。
+Ongurn improvement in a trade is key.
+
+527
+00:36:20,600 --> 00:36:24,760
+如果你每次做交易都评估一下试着想个办法改进它
+If you, every time you do the trade, evaluate it and try and find
+a way to improve it,
+
+528
+00:36:25,180 --> 00:36:29,460
+交易的最大困难总是适应
+it's going to help you adapt. Biggest difficulty in trading is
+always adaptation.
+
+529
+00:36:30,560 --> 00:36:34,800
+一切需要适应如果你没有不断改进你的贸易
+Everything does need to adapt and if you're not continually
+improving your trade,
+
+530
+00:36:34,960 --> 00:36:40,040
+突然间，它就会停止工作然后你必须尝试适应它
+what will happen is all of a sudden it will stop working and then
+you'll have to try and adapt it
+
+531
+00:36:40,040 --> 00:36:45,260
+整个贸易将需要重新适应或制定新的战略。
+full -scale. The whole trade will need re -adapting or a whole
+new strategy developing.
+
+532
+00:36:46,600 --> 00:36:51,820
+如果你在不断改进它，那么这种适应是持续进行，不需要采取
+If you're continually improving it, then this adaptation is
+ongoing anyway and doesn't need to take
+
+533
+00:36:51,820 --> 00:36:52,800
+在一个大尺度上。
+place on a big scale.
+
+534
+00:36:53,500 --> 00:36:56,360
+所以，如果你的交易，你会发现它不起作用。
+So, if your trade, you'll find that it's not working.
+
+535
+00:36:57,060 --> 00:37:00,740
+首先，你必须接受质询，是你还是交易？
+First up, you've got to be questioning, is it you or is it the
+trade?
+
+536
+00:37:01,320 --> 00:37:04,940
+是不是因为你出狱太早了出狱也太早了？
+Is it the fact that perhaps you're getting out too early, you're
+stopping out too early?
+
+537
+00:37:05,740 --> 00:37:07,480
+这可能是其中的一个重大因素。
+That could be one of the big factors in it.
+
+538
+00:37:07,900 --> 00:37:12,080
+或者说，事实上，是贸易参数是不同的，事情已经完全改变了？
+Or is it actually the trade that the parameters are different,
+things have fully changed?
+
+539
+00:37:13,960 --> 00:37:15,800
+再试一次，再过一遍标准
+Retest it, go back through the criteria,
+
+540
+00:37:16,480 --> 00:37:21,260
+看看你的承认是否得到相同的东西或者你在交易中非常舒适
+see if your recognition is getting the same thing or are you very
+comfortable in the trading,
+
+541
+00:37:21,520 --> 00:37:25,260
+你只是随时都看得到不论标准如何都照做
+you're just spotting it anytime and taking it on irrespective of
+the criteria.
+
+542
+00:37:26,240 --> 00:37:30,200
+而这也可以是一个案例当你在良好的运行中，你开始只是看行业和
+And this can also be a case when you're on a good run that you
+start just looking at trades and
+
+543
+00:37:30,200 --> 00:37:31,180
+继续，是的，那会做。
+going, yeah, that'll do.
+
+544
+00:37:31,870 --> 00:37:35,950
+它回到了成交量加权平均价 你实际上不考虑所有的标准交易。
+It's come back to the VWAP and you don't actually think about all
+the criteria of the trade.
+
+545
+00:37:36,210 --> 00:37:41,220
+所以，确保它不只是你，但它可能也是交易。
+So make sure it's not just you, but it could be the trade as
+well.
+
+546
+00:37:41,760 --> 00:37:42,800
+如果你发现
+If you're finding that
+
+547
+00:37:44,200 --> 00:37:46,480
+改变的标准不同。
+The criteria for the change is differing.
+
+548
+00:37:46,920 --> 00:37:49,220
+那么就是调整参数的问题了
+Then it's the case of adjusting the parameters,
+
+549
+00:37:50,180 --> 00:37:54,700
+移动输入，移动停止。如果它仍然给予你值得尊敬的风险奖励，
+move the entry, move the stops. If it still gives you a
+respectable risk reward,
+
+550
+00:37:55,300 --> 00:37:57,960
+也许市场会变得更不稳定
+then the trade still can be done. Perhaps the market's got more
+volatile.
+
+551
+00:37:58,980 --> 00:38:02,370
+这可能是为什么它不起作用因为你的停车只需要更大一点点。
+And that could be why it's not working because your stop just
+needs to be that little bit bigger.
+
+552
+00:38:03,590 --> 00:38:05,290
+这样，这也可以成为改进它的一种方法。
+So that can be a way to improve it as well.
+
+553
+00:38:05,730 --> 00:38:09,390
+不仅仅是你，而是你的认知面
+That isn't necessarily just you. It's that recognition side of
+it.
+
+554
+00:38:10,800 --> 00:38:15,600
+如果是你，你发现你出来得太早，那么可能是一个情况，什么
+If it is you and you're finding that you're getting out too
+early, then it could be a case that what
+
+555
+00:38:15,600 --> 00:38:19,550
+你做，把你的订单，把你的停止，走开。
+you do, put your order in, put your stop in and walk away.
+
+556
+00:38:20,840 --> 00:38:26,140
+字字行走走有时是最容易的事情让你的行业并迈出一步出去
+Literally walk away sometimes can be the easiest thing to do, put
+your trade on and take a step out
+
+557
+00:38:26,140 --> 00:38:31,500
+办公室，去散步，回来然后重新评估它，一旦交易开始。
+of the office, go for a walk, come back and then reassess it once
+the trade's on.
+
+558
+00:38:32,040 --> 00:38:36,220
+你会被阻止，或者你留在行业，然后等待。
+You're going to be stopped or you're going to be still in the
+trade and then wait.
+
+559
+00:38:37,860 --> 00:38:39,580
+这会给你一个机会让你清醒头脑
+It'll give you a chance to clear your mind.
+
+560
+00:38:39,980 --> 00:38:44,780
+你没有那么多肾上肾上腺素抽水做交易的时候，所以也许这是个办法
+You won't have all that adrenaline pumping as you put the trade
+on, so perhaps that's a way to get
+
+561
+00:38:44,780 --> 00:38:49,440
+最终，一切都要靠你找到这样的方法去克服
+over that. Ultimately, it's all down to you finding that way that
+you're going to overcome that
+
+562
+00:38:49,440 --> 00:38:54,370
+如果是你造成工作不起作用的话贸易就困难了
+difficult bit in your trade if it's you that's causing it not to
+be working.
+
+563
+00:38:55,530 --> 00:39:00,270
+如果市场条件变化如此之大且不起作用你会看到
+If market conditions have changed that much and it's not working,
+you'll be able to see this
+
+564
+00:39:00,270 --> 00:39:03,830
+特别是统计业绩，然后停止使用贸易。
+particularly in the statistical performance, then just stop using
+the trade.
+
+565
+00:39:04,510 --> 00:39:06,430
+它可能回来你仍然得到了交易。
+It could come back and you still got the trade.
+
+566
+00:39:06,690 --> 00:39:08,990
+如果它又回来又工作了你知道该怎么做吗
+You know what to do if it starts coming back and working again.
+
+567
+00:39:09,330 --> 00:39:12,270
+所以要保持这些交易继续寻找它们
+So always keep these trades, keep trying to spot them.
+
+568
+00:39:12,890 --> 00:39:17,790
+如果你看到他们不工作那就快停止交易因为这只是
+If you're seeing they're not working, then quickly stop trading
+them because it's just going to be
+
+569
+00:39:17,790 --> 00:39:21,910
+正如我在一开始提到的，这是一次机会成本，你正在做交易
+detrimental. And as I mentioned at the beginning, it's an
+opportunity cost that you're doing trades
+
+570
+00:39:21,910 --> 00:39:24,430
+实际上是计算你的时间。
+that are actually costing you time.
+
+571
+00:39:24,910 --> 00:39:31,090
+当你可以在其他市场或
+And money when you could be implementing much more viable
+successful trades in other markets or in
+
+572
+00:39:31,090 --> 00:39:32,110
+另一种方法。
+another way of doing it.
+
+573
+00:39:33,220 --> 00:39:38,580
+现在，如果交易有效，这就是你必须开始思考改进。
+Now, if the trade's working, this is where you've got to start
+thinking still about improvement.
+
+574
+00:39:38,580 --> 00:39:42,400
+很容易看到一个行业工作，坐在后面思考自己，
+It's very easy to see a trade work, sit back and think to
+yourself,
+
+575
+00:39:42,400 --> 00:39:45,380
+好吧，我搞定了，我只要继续点击这个交易
+right, well, I've nailed this, I'm just going to keep clicking
+this trade.
+
+576
+00:39:46,140 --> 00:39:49,260
+想想你打算如何改进它。你能增加尺寸吗？
+Think about how you're going to improve it. Are you going to be
+able to increase the size?
+
+577
+00:39:49,740 --> 00:39:54,000
+你接下来打算怎么处理？
+How are you going to go about this? And we'll be doing a bit more
+of that in the next day on that
+
+578
+00:39:54,000 --> 00:39:56,720
+持续发展，为你自己发展挑战。
+continual development, developing challenges for yourself.
+
+579
+00:39:57,560 --> 00:39:59,680
+考虑一下增加它的大小。
+So think about increasing the size on it.
+
+580
+00:40:00,160 --> 00:40:05,970
+有了这种贸易，那么就很容易增加规模，因为你知道什么
+With this type of trade, then it's quite easy in a way to
+increase the size because you know what
+
+581
+00:40:05,970 --> 00:40:07,630
+交易就是你知道停在什么地方
+the trade is and you know where the stop is.
+
+582
+00:40:07,830 --> 00:40:12,350
+这只是一种接受，你将损失更大的损失，但你同样在寻找一个
+It's just an acceptance that you're going to take a bigger loss,
+but equally you're looking for a
+
+583
+00:40:12,350 --> 00:40:13,910
+增加体积以赢得更大的胜利。
+bigger win by increasing the size.
+
+584
+00:40:16,470 --> 00:40:20,410
+交易是否在精确运作你必须按住目标吗？
+Is it that the trade is working precisely and you've got to hold
+it to the target?
+
+585
+00:40:21,080 --> 00:40:23,720
+如果你发现你事先脱了一点
+If you're finding that you're taking a bit off beforehand,
+
+586
+00:40:24,440 --> 00:40:29,140
+然后再次给自己这个挑战将整个贸易锁定目标
+then again, give yourself that challenge, hold the whole trade to
+target or
+
+587
+00:40:29,800 --> 00:40:31,280
+使用量的增加，
+Use that increase in size,
+
+588
+00:40:32,670 --> 00:40:37,430
+再多加几批，确保你把那些一直挡到目标，即使你采取了
+add a few extra lots and make sure you hold those all the way to
+the target, even if you are taking
+
+589
+00:40:37,430 --> 00:40:38,270
+早一点了
+a bit off earlier.
+
+590
+00:40:39,970 --> 00:40:40,890
+寻找金字塔的地段
+Look for areas to pyramid.
+
+591
+00:40:42,220 --> 00:40:44,460
+再说一遍，这是对信心的评估。
+Again, that's going back to that evaluation of confidence.
+
+592
+00:40:44,820 --> 00:40:46,900
+是什么告诉你，市场，贸易是，
+What tells you that the market, that the trade is on,
+
+593
+00:40:47,800 --> 00:40:50,820
+用它去金字塔，再用一次，确保你这样做。
+use that to pyramid and again, make sure you do.
+
+594
+00:40:51,790 --> 00:40:55,270
+评估一下，你的金字塔在正确的时间工作吗？
+And evaluate that. Is your pyramid working at the right time?
+
+595
+00:40:55,490 --> 00:40:59,470
+你总是把金字塔带走还是等这些特定的时刻？
+Are you always getting the pyramid away or are you waiting for
+those specific moments?
+
+596
+00:41:00,170 --> 00:41:01,890
+评估一下你在这方面的表现
+Assess how well you're doing on that as well.
+
+597
+00:41:03,680 --> 00:41:07,380
+并且，看看如何使它成为继续的贸易。
+And also, look at how you can make it a continuation trade.
+
+598
+00:41:08,190 --> 00:41:13,470
+也许有办法阻止某事让它穿过低空等待
+Perhaps there's a way of trailing a stop on something and letting
+it go through the low and wait to
+
+599
+00:41:13,470 --> 00:41:17,770
+可以看到移动继续。 所以总是在看如何改进它。
+see the move continue onwards. So always be looking at ways you
+can improve it.
+
+600
+00:41:18,880 --> 00:41:23,320
+把这些写下来得到你看到的东西或者你想改进的东西然后
+Write these down. Get something that you're seeing or something
+that you want to improve and then
+
+601
+00:41:23,320 --> 00:41:26,480
+给自己制造挑战给自己创造任务
+create yourself a challenge, create yourself a task to do so.
+
+602
+00:41:27,060 --> 00:41:30,460
+正如我所说，我们将在今后几天里更详细地讨论这个问题。
+As I say, we will be looking at this in a little bit more detail
+in the days to come.
+
+603
+00:41:33,540 --> 00:41:35,480
+你需要管理每个交易的风险
+You're going to need to manage the risk on every trade.
+
+604
+00:41:35,760 --> 00:41:41,990
+现在，有些交易为您提供了相当明确的风险管理程序，也就是
+Now, some trades provide you with quite a clear risk management
+process whereby the one that
+
+605
+00:41:41,990 --> 00:41:44,390
+我们举了一个例子有个非常明确的停止点
+we've had an example has got a very defined stop.
+
+606
+00:41:44,610 --> 00:41:46,790
+所以每次你知道风险都是一样的
+So every time you know that the risk will be the same.
+
+607
+00:41:47,580 --> 00:41:53,300
+然而，其他交易，比如欧元美元回回滚反反反弹交易给您带来不同的风险
+However, other trades like this euro dollar swing rebound trade
+gives you a different risk on each
+
+608
+00:41:53,300 --> 00:41:56,560
+然而，交易思路仍然保持不变。
+trade. However, the trade idea is still the same.
+
+609
+00:41:56,960 --> 00:41:58,600
+所以这是回旋反弹交易
+So this is a swing rebound trade.
+
+610
+00:41:59,100 --> 00:42:02,580
+交易的理念是你进入一个逆向
+The idea of the trade is you enter for a reversal with
+
+611
+00:42:03,580 --> 00:42:05,900
+在摇摆高低的下方
+your stop below the swing high or low.
+
+612
+00:42:06,120 --> 00:42:12,960
+所以在交易中，因为蜡烛一个新的低点，但关闭了内部
+So in trade one, because the candle has made a new low but then
+closed inside
+
+613
+00:42:12,960 --> 00:42:14,360
+上一个蜡烛，
+the previous candle,
+
+614
+00:42:15,100 --> 00:42:17,180
+这就是你摇摆反弹交易的来路
+that's where your swing rebound trade comes in.
+
+615
+00:42:17,500 --> 00:42:19,990
+你正在寻找然后进入在近距离。
+You're looking to then enter at the close.
+
+616
+00:42:21,190 --> 00:42:27,410
+在低空停留时，在6点49分进入6点44分
+With your stop below the low. So in this case you'd be entering
+at 0649 where you stop below 0644.
+
+617
+00:42:28,010 --> 00:42:31,390
+所以，你有五滴子加上任何你打算给它停止。
+So you've got five ticks plus whatever stop you're going to give
+it.
+
+618
+00:42:31,390 --> 00:42:35,110
+再说五个，所以你基本上有一个10个停停位
+So say another five. So you've got basically a 10 tick stop.
+
+619
+00:42:36,420 --> 00:42:37,420
+然而，贸易是贸易的二。
+Trade two however.
+
+620
+00:42:38,150 --> 00:42:44,410
+6点99分进入，7点10分以上停止
+Your entry is at 0699 and you'll stop above 0710.
+
+621
+00:42:44,970 --> 00:42:50,390
+再说一次如果你再多给它5个滴子那么你实际上正在看到 16个滴子丢失了
+Again, if you give that an extra five ticks, then you're actually
+looking at 16 tick loss there.
+
+622
+00:42:50,570 --> 00:42:54,460
+因此，贸易损失的规模明显不同。
+So clearly a difference in size of loss of the trade.
+
+623
+00:42:55,000 --> 00:42:58,160
+但是，你可以管理这个，你可以通过
+However, you can manage this. You can manage it by
+
+624
+00:42:58,920 --> 00:43:03,940
+给自己一个货币价值相当于你愿意损失的金额任何交易和
+Giving yourself essentially a monetary value to the amount you're
+willing to lose on any trade and
+
+625
+00:43:03,940 --> 00:43:05,500
+然后相应调整你的体积。
+then adjusting your size accordingly.
+
+626
+00:43:06,220 --> 00:43:12,580
+比如，一个10个失败者在3个球场上和6个失败者在5个球场上的6个球场。
+So, for example, a 10 tick loser on three lots is the same as a 6
+tick loser on five lots.
+
+627
+00:43:13,480 --> 00:43:14,940
+从这个原则来看。
+Look at it from that principle.
+
+628
+00:43:15,660 --> 00:43:19,580
+这样，你总是保持同样的风险水平在每一个交易。
+And so that way you're always maintaining the same level of risk
+on every trade.
+
+629
+00:43:20,330 --> 00:43:25,410
+然而，如果采取稍微更具活力的方法来这样做，我发现有时这样做会更好。
+However, a slightly more dynamic way of doing it and I find this
+can work a lot better sometimes is
+
+630
+00:43:26,950 --> 00:43:29,970
+几乎给贸易分配了质量等级
+Assigning almost a ranking of quality to your trade.
+
+631
+00:43:30,540 --> 00:43:33,240
+虽然这两种贸易基本上是相同的贸易，
+Whilst the two trades are essentially the same trade,
+
+632
+00:43:34,460 --> 00:43:39,940
+因为你们可以看到高的
+the trade two has got an extra element of quality to it because
+the fact you can see that high
+
+633
+00:43:39,940 --> 00:43:44,330
+高处的音量节点几乎就是交易停止的地方
+volume node at the high and that's pretty much where the trade
+stopped.
+
+634
+00:43:44,810 --> 00:43:48,530
+所以，它清楚标记了哪里有可能的转折反正。
+So it's clearly marked out where there is a likely turn anyway.
+
+635
+00:43:48,870 --> 00:43:54,030
+所以可以进行交易把它卖给0710年代向高成交量节点出售
+So there could have been a trade around selling it towards the
+0710s towards that high volume node.
+
+636
+00:43:54,560 --> 00:43:57,900
+所以在我看来，这种交易是一种稍高一些的质量贸易。
+So this trade in my opinion is a slightly higher quality trade.
+
+637
+00:43:58,400 --> 00:44:04,200
+因此，我可能愿意使用同样的尺寸，并接受更大的风险，因为我觉得这是
+Therefore I might be willing to use the same size and accept the
+larger risk because I feel it is
+
+638
+00:44:04,200 --> 00:44:09,900
+由于贸易中添加了这些额外因素，因此还本付息的可能性略高一些。
+slightly more likely to pay off because of those extra factors
+that are added into the trade.
+
+639
+00:44:10,120 --> 00:44:12,260
+不仅仅是回旋回旋交易
+It's not just the swing rebound trade on its own.
+
+640
+00:44:12,720 --> 00:44:15,100
+所以，这是一种稍微更具活力的管理风险的方法。
+So that's a slightly more dynamic way of managing risk.
+
+641
+00:44:15,620 --> 00:44:17,000
+这取决于你怎么做。
+It is up to you how you do it.
+
+642
+00:44:17,900 --> 00:44:20,000
+你可以有一个非常一致的方式。
+You could have a very consistent way.
+
+643
+00:44:20,480 --> 00:44:23,400
+它总是在每笔交易上冒相同数额的风险
+It's always risk the same amount on every trade and thereby.
+
+644
+00:44:24,200 --> 00:44:28,940
+你知道，你已经得到了这么多交易在这里在一天之内，你得到达到极限
+You know that you've got so many trades here in a day before
+you'll get to the limit of how much
+
+645
+00:44:28,940 --> 00:44:30,240
+你愿意在白天冒险
+you're willing to risk on the day.
+
+646
+00:44:32,680 --> 00:44:38,720
+早起早出记住增加你整个交易的风险
+Getting in early and getting out early, remember this, increases
+the risk of your whole trade.
+
+647
+00:44:39,100 --> 00:44:41,160
+所以整个贸易随时间推移
+So the trade as a whole over time.
+
+648
+00:44:41,920 --> 00:44:45,380
+如果你总是早点出狱风险奖励就会减少
+If you're consistently getting out early, your risk reward is
+diminished.
+
+649
+00:44:45,780 --> 00:44:47,380
+我们在统计分析中看到了这一点。
+We saw that in the statistical analysis.
+
+650
+00:44:48,360 --> 00:44:51,380
+所以记住这一点总是在你的脑海里
+So always remember that. Always have that in the back of your
+mind.
+
+651
+00:44:52,020 --> 00:44:53,960
+还有，正如我前面提到的，
+And also, as I've mentioned earlier,
+
+652
+00:44:54,640 --> 00:44:56,940
+缺失交易也有很大的机会成本。
+missing trades has a big opportunity cost as well.
+
+653
+00:44:58,000 --> 00:45:01,480
+记住这一点发挥他们的潜力
+So keep that in your mind. Play the trades to their potential.
+
+654
+00:45:02,860 --> 00:45:06,000
+保证你承担风险时得到报酬
+Make sure you actually get paid when you've taken the risk on.
+
+655
+00:45:07,430 --> 00:45:10,890
+最后，再次，还有别的东西，值得记住的风险。
+And finally, again, something else to remember in terms of risk.
+
+656
+00:45:11,650 --> 00:45:15,710
+即使你今天心情不好交易也会完全一样
+Even if you're down on the day, the trade is going to work out
+exactly the same.
+
+657
+00:45:15,970 --> 00:45:20,680
+不管你是起床还是最好的一天是否跌倒一点都无所谓
+It doesn't matter whether you're up or your best day ever,
+whether you're down a bit,
+
+658
+00:45:20,720 --> 00:45:22,360
+你是否在最糟糕的一天失望了
+whether you're down on your worst day ever.
+
+659
+00:45:22,660 --> 00:45:24,680
+贸易将完全相同。
+The trade will work out exactly the same.
+
+660
+00:45:24,880 --> 00:45:30,040
+要么阻止你要么给你一个利润与你今天的表现无关
+It's either going to stop you or give you a profit irrelevant of
+how well you're doing on the day.
+
+661
+00:45:31,130 --> 00:45:35,250
+这往往是一个很大因素，特别是心理上，当你下来的时候，
+And this can often be a big factor, particularly psychologically,
+that when you're down,
+
+662
+00:45:35,650 --> 00:45:38,290
+你开始做我提到的那件事你缩小你的停车位
+you start doing that thing that I mentioned. You narrow your
+stops.
+
+663
+00:45:38,590 --> 00:45:41,130
+你开始把利润有点太早了一点。
+You start taking your profit a little bit too early.
+
+664
+00:45:41,370 --> 00:45:41,990
+所以交易
+So a trade that
+
+665
+00:45:42,820 --> 00:45:48,080
+作为一个很好的潜力在其中，你最终要么跳出提前跳出或停止自己因为你
+As a good potential in it, you end up either jumping out early or
+stopping yourself out because you
+
+666
+00:45:48,080 --> 00:45:52,440
+不想再输钱了如果你为了小的输家不停地不放
+don't want to lose any more money. If you keep stopping yourself
+out for small losers, essentially
+
+667
+00:45:52,440 --> 00:45:57,460
+你只是要去磨你的路去那个站给自己没有机会让你的
+you are just going to grind your way to that stop anyway and give
+yourself no chance of making your
+
+668
+00:45:57,460 --> 00:45:58,460
+如果你输了，钱就退了
+money back if you're down.
+
+669
+00:45:59,240 --> 00:46:02,370
+同样，如果你起来了，你基本上上限在你的一天。
+Equally, if you're up, you basically cap in your day.
+
+670
+00:46:02,750 --> 00:46:06,250
+不如你用另一种方式去冒险回家去吧
+You might as well manage your risk in another way and just go
+home.
+
+671
+00:46:07,700 --> 00:46:08,540
+承担风险
+Take the risk away,
+
+672
+00:46:09,200 --> 00:46:11,180
+重置，第二天再来
+reset, come in the next day.
+
+673
+00:46:11,420 --> 00:46:17,640
+所以，这就是我如何看待管理风险，要么开始你的动态方式要么只是管理它从
+So that's how I look to manage risk, either start your dynamic
+way or just manage it from an
+
+674
+00:46:17,640 --> 00:46:18,800
+准确货币前景。
+exact monetary perspective.
+
+675
+00:46:22,180 --> 00:46:26,460
+一旦你得到你的贸易定义，你知道进口，你知道你的出口，你知道你是什么
+Once you've got your trade defined, you know the entry, you know
+your exit, you know what you're
+
+676
+00:46:26,460 --> 00:46:30,720
+将做它，放在一个游戏手册，创建这个关于所有不同行业的游戏手册
+going to be doing with it, put into a playbook, create this
+playbook of all the different trades
+
+677
+00:46:30,720 --> 00:46:31,880
+即你们所享受的；
+that you consider doing.
+
+678
+00:46:32,690 --> 00:46:38,170
+了解何时使用它们是正确的时间以及它的作用是什么它只是随着时间的积累
+Understand the times when they're right to be used and what this
+does is it just builds over time
+
+679
+00:46:38,170 --> 00:46:43,090
+最终你拥有了不同行业的巨大香味你可以使用，你可以去
+and eventually you've got a huge flavour of different trades that
+you can be using and you can go
+
+680
+00:46:43,090 --> 00:46:45,230
+如果他们停止工作，就把他们送回去。
+back to them if they stop working.
+
+681
+00:46:45,570 --> 00:46:47,650
+他们总是在那里将来会回来的
+They're always still there to come back to in the future.
+
+682
+00:46:48,110 --> 00:46:51,720
+所以把他们全部列出来做简单的事情
+So list them all and do simple things.
+
+683
+00:46:52,000 --> 00:46:56,360
+给他们取个名字，也许用你的行业命名听起来很傻，但这样你就能记住了
+Give them a name. It might sound silly naming your trades but
+this way you're going to remember them
+
+684
+00:46:56,360 --> 00:46:59,320
+如果你需要再回来的话，就把这称为成交量加权平均价交易。
+if you need to come back to it. So call this the VWAP trade.
+
+685
+00:47:00,390 --> 00:47:05,530
+了解市场，所以你将使用它在类型的贸易类型以及，所以你知道，任何
+Know the market so you're going to use it in the type of trade as
+well so you know that on any
+
+686
+00:47:05,530 --> 00:47:10,830
+特定白天类型您几乎可以翻到您的剧本中的页面并了解您交易的类型
+particular day type you can almost flick to a page in your
+playbook and know the types of trades you
+
+687
+00:47:10,830 --> 00:47:11,730
+想要寻找。
+want to be looking for.
+
+688
+00:47:13,030 --> 00:47:17,990
+很明显，这将会包括交易的标准以及你已经执行的
+Obviously this is then going to include the criteria for the
+trade and the execution which you've
+
+689
+00:47:17,990 --> 00:47:18,750
+已经过去了。
+already been through.
+
+690
+00:47:19,580 --> 00:47:23,760
+这也是我想做的，这是我的汇报的一部分第八天我们将要讨论的
+And also what I like to do and this is part of my debrief that
+we'll be talking about in day eight.
+
+691
+00:47:24,520 --> 00:47:28,700
+记下图表，每次你做交易时，都记下
+Annotate the chart. Every time you take the trade on, annotate
+the chart on
+
+692
+00:47:29,610 --> 00:47:32,090
+你从哪儿进来的在哪里从行业中脱身
+Where you got in, where you got out of the trades,
+
+693
+00:47:33,270 --> 00:47:36,730
+这样你就能回过头来监测你的进步
+this way you're going to be able to look back and monitor your
+improvement.
+
+694
+00:47:37,010 --> 00:47:42,030
+你会看到这些成功。如果你开始做笔记，开始改变事情，发现你每次
+You'll see those successes. If you start notes, start changing
+things and find that every time you
+
+695
+00:47:42,030 --> 00:47:48,170
+然后开始在目标上方或目标上方，然后它会给你更多
+are then starting to get out above target or at the target, then
+it's going to give you a greater
+
+696
+00:47:48,170 --> 00:47:51,790
+成功的感觉。请把这些附加说明的图表放在你的书本上。
+feeling of success. So get those annotated charts, get them in
+your playbook.
+
+697
+00:47:52,290 --> 00:47:55,850
+你总是能拥有它然后你就能每次把它向前推
+You're always going to be able to have that and then you'll be
+able to take it forward every time
+
+698
+00:47:55,850 --> 00:47:59,150
+你可以看到一个新的行业，然后回到旧行业。
+you see a new trade and then also go back onto older trades.
+
+699
+00:48:02,850 --> 00:48:04,510
+好了伙计们都交给你们了
+right, guys, it's over to you now.
+
+700
+00:48:05,010 --> 00:48:09,110
+记住我们所经历的一切关于思想，测试，
+Remember everything we've been through regarding ideas, testing,
+
+701
+00:48:09,980 --> 00:48:12,040
+执行、评价和改进。
+execution, evaluation and improvement.
+
+702
+00:48:12,620 --> 00:48:17,000
+显然，执行评价可能无法立即立即进行。
+Obviously, the execution evaluation may not be doable
+immediately, of course.
+
+703
+00:48:17,220 --> 00:48:18,700
+所以，这更多的是测试。
+So this is more about testing that.
+
+704
+00:48:19,460 --> 00:48:21,620
+把定义放下来
+Get those definitions down.
+
+705
+00:48:21,840 --> 00:48:24,840
+要让这些行业运作需要什么才能准确理解
+Understand exactly what it takes to get these trades to work.
+
+706
+00:48:25,620 --> 00:48:29,240
+我给你们几个想法来研究一下，看看
+I'm going to give you a few ideas to be researching, to be having
+a look at.
+
+707
+00:48:29,920 --> 00:48:32,940
+希望这能给你一个小小的起点
+Hopefully this gives you a little bit of a starting point.
+
+708
+00:48:33,560 --> 00:48:38,080
+首先，请看DAX和石油的单列印记片续集
+So first up, look at those single print continuations in the DAX
+and oil.
+
+709
+00:48:39,180 --> 00:48:43,240
+这就是我们在市场状况日谈到的贸易你有一个趋势日（市场轮廓）
+This is that trade that we talked about on the market profile day
+where you have a trend day.
+
+710
+00:48:44,290 --> 00:48:47,850
+反向返回到单列印记，以便给您提供一个条目，然后继续 。
+Reverse is back to single print to give you an entry and then a
+continuation.
+
+711
+00:48:48,530 --> 00:48:54,630
+所以回去测试一下究竟什么能让你进去和所有目标
+So go back and test that as to what exactly is going to get you
+in and all your targets for that
+
+712
+00:48:54,630 --> 00:48:54,890
+贸易。
+trade.
+
+713
+00:48:55,590 --> 00:48:57,310
+下一位，看看摇摆反弹
+Next up, have a look at swing rebounds.
+
+714
+00:48:57,850 --> 00:49:00,530
+这就是市场产生新的高或低水平的原因。
+This is whereby the market makes a new high or low.
+
+715
+00:49:01,250 --> 00:49:04,970
+蜡烛在前一支蜡烛内高低的或低的关闭。
+The candle that makes a high or low closes back within the
+previous candle.
+
+716
+00:49:05,830 --> 00:49:07,370
+那是你15分钟的回弹
+That's your 15 -minute swing rebound.
+
+717
+00:49:08,190 --> 00:49:12,730
+贸易的理念是回过头来回想距离的顶部或另一侧
+The idea of the trade is to look back up towards the top of the
+range or the other side of the
+
+718
+00:49:12,730 --> 00:49:12,950
+范围。
+range.
+
+719
+00:49:14,190 --> 00:49:18,090
+所以，看看达克森的欧元，但你可以在任何市场上看它。
+So, have a look at that in the Daxon Euro, but you can have a
+look at it in any market.
+
+720
+00:49:18,980 --> 00:49:23,640
+休息一天，我特别建议参观一下邦德饭店
+Inside day breaks, this I would particularly recommend having a
+look at in the Bund,
+
+721
+00:49:24,060 --> 00:49:28,240
+其实际的突破阶段，但也只是个提示，看看V -Pox。
+the actual breakout phase of it, but also as a little hint, have
+a look at V -Pox.
+
+722
+00:49:29,980 --> 00:49:31,200
+另一笔突破交易
+Another breakout trade,
+
+723
+00:49:31,920 --> 00:49:36,820
+- 平面天，什么需要看到一个并检查你如何执行交易，
+P -shaped days, what it takes to see one and have a look at how
+you would execute that trade,
+
+724
+00:49:37,280 --> 00:49:40,100
+在那里你会寻找它移动到，然后你会做什么之后你打算做什么。
+where you would look for it to move to and then what you're going
+to do afterwards.
+
+725
+00:49:41,520 --> 00:49:44,380
+还有5分钟的国旗。在任何市场中寻找这些旗帜。
+And also a five -minute flag. Look for these in any markets.
+
+726
+00:49:44,660 --> 00:49:45,840
+这是一种延续模式
+It's a continuation pattern.
+
+727
+00:49:46,580 --> 00:49:50,740
+我特别建议当你看到更大规模的移动时
+I would suggest particularly when you've seen a higher volume
+type move.
+
+728
+00:49:51,580 --> 00:49:55,460
+寻找那些5分钟的旗帜。 看看它们中有多少实际工作，在哪里交易。
+Look for those five -minute flags. Have a look at how many of
+them actually work, where the trade
+
+729
+00:49:55,460 --> 00:49:58,300
+上面有吗近了吗？
+would be on it. Is it on the close? Can you preempt the flag?
+
+730
+00:49:59,060 --> 00:50:00,890
+来看看这个东西
+So have a look at a few of those things.
+
+731
+00:50:01,510 --> 00:50:05,890
+我给你一个模板与我们一起工作，我们将让你去。
+I'll give you a template to work with and we'll leave you to
+that.
+
+732
+00:50:06,030 --> 00:50:07,830
+希望这能让你的书本开始
+Hopefully this will begin your playbook.
+
+733
+00:50:08,510 --> 00:50:11,970
+如果你想在剧本上多写点的话请看看布兰尼根的课
+If you want a bit more on playbooks, do have a look at
+Brannigan's course.
+
+734
+00:50:12,130 --> 00:50:18,500
+他有一个非常，非常详细课程有关卷量简介，非常关注（成交量分布）
+He's got a very, very detailed course on volume profile that is
+very focused on
+
+735
+00:50:18,500 --> 00:50:20,920
+书本和如何制定战略，
+playbook and how to develop strategies,
+
+736
+00:50:21,600 --> 00:50:25,640
+你最后会给自己带来一些策略
+add them all in. You'll end up at the end of that course with
+quite a few strategies for yourself,
+
+737
+00:50:26,180 --> 00:50:27,440
+都以音量剖面图为基础（成交量分布）
+all based around volume profile.
+
+738
+00:50:28,440 --> 00:50:29,640
+所以就交给你了祝你好运
+So I'll leave you to it. Good luck.

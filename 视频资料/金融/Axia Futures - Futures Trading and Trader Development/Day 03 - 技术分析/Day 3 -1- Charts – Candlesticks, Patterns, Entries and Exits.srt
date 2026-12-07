@@ -1,0 +1,3905 @@
+1
+00:00:01,000 --> 00:00:04,720
+欢迎来到第3天今天将讨论技术分析
+Hello, welcome to day three. Today is all going to be about
+technical analysis.
+
+2
+00:00:05,480 --> 00:00:09,800
+这些是你们如何实际执行贸易的路线图所在所在
+These is what gives you the roadmap to how you're going to
+actually implement trades, where you're
+
+3
+00:00:09,800 --> 00:00:13,700
+将交易，市场愿意超越好处，
+going to put the trades on, where the market is willing to go
+beyond the upside,
+
+4
+00:00:13,800 --> 00:00:15,680
+在那里，它想坚持到消极的一边。
+where it wants to hold to the downside.
+
+5
+00:00:16,240 --> 00:00:19,280
+它会给你所有线索这就是你真正需要的
+It's going to give you all of those clues and that's what you
+really need.
+
+6
+00:00:19,420 --> 00:00:23,120
+你需要那张地图说明你如何执行你的交易而不仅仅是一个好主意
+You need that map of how you're going to implement your trades,
+not just a good idea.
+
+7
+00:00:23,960 --> 00:00:28,620
+说到路线图，我们来看看接下来要经历什么
+So speaking of a roadmap, let's crack on and have a look at what
+we're going to be going through in
+
+8
+00:00:28,620 --> 00:00:29,580
+接下来的几天。
+the next couple of days.
+
+9
+00:00:30,280 --> 00:00:35,100
+今天，它将集中在K线然后我们明天再讨论市场轮廓
+Today it's going to be focused on candlesticks and then we'll
+move on to market profile tomorrow.
+
+10
+00:00:36,580 --> 00:00:41,060
+关于K线，我们将要看到的是K线台，从头开始。
+With regards to candlesticks, what we're going to be looking at
+is candlesticks to start with.
+
+11
+00:00:41,400 --> 00:00:45,560
+这些是技术分析中最常用的变式。
+These are the most commonly used variant of technical analysis.
+
+12
+00:00:46,820 --> 00:00:51,420
+众众人众人熟视无睹，所有技术分析的重要性在于，如果你知道其他人是
+Very well watched and the importance of all technical analysis is
+if you know that other people are
+
+13
+00:00:51,420 --> 00:00:52,680
+观看它，
+watching it then
+
+14
+00:00:53,410 --> 00:00:58,950
+里面你所看到的变得更重要一点因为其他人也跟着
+What you see within it becomes a little bit more important
+because other people are also following
+
+15
+00:00:58,950 --> 00:01:02,010
+这些想法，也关注同样的领域与你一样。
+those ideas, also looking at the same areas as you are.
+
+16
+00:01:02,410 --> 00:01:05,850
+如果你找到一个完全...
+If you find something completely...
+
+17
+00:01:06,660 --> 00:01:11,720
+对市场看的眼神却没人看这个然后就没有任何帮助了
+Obscure way of looking at a market but no one else looks at that
+then it doesn't really help in any
+
+18
+00:01:11,720 --> 00:01:14,020
+来，我们去看看K线
+way. So we're going to have a look at candlesticks.
+
+19
+00:01:14,200 --> 00:01:18,060
+这是看市场和我们在这里使用的东西的最常见方式。
+This is the most common way of looking at markets and what we all
+use here.
+
+20
+00:01:18,540 --> 00:01:23,540
+我们将研究模式越来越复杂的模式
+We're going to be looking at patterns, patterns that get
+progressively more complex and we're also
+
+21
+00:01:23,540 --> 00:01:27,600
+将看着你的进进出出。
+going to be looking at your entries and exits. It's fine all well
+and good being able to
+
+22
+00:01:28,550 --> 00:01:33,330
+点出一个模式，识别一定的蜡烛布局。
+Spot a pattern, recognize a certain layout of candles.
+
+23
+00:01:33,690 --> 00:01:38,090
+但如果你不知道该从何而入也不知道该从何处放弃何去何从如果你错了
+But if you don't know where to enter the trade or where to give
+up on the trade if you're wrong,
+
+24
+00:01:38,090 --> 00:01:40,510
+那它实际上对你没有任何帮助
+then it doesn't actually help you in any way.
+
+25
+00:01:40,870 --> 00:01:42,550
+所以这都是关于模式识别。
+So it's all about pattern recognition.
+
+26
+00:01:43,030 --> 00:01:47,530
+交易的意义更多了几周后再看一张图表不是重点
+That's what trading is more about. It's not about being able to
+look back at a chart in a few weeks'
+
+27
+00:01:47,670 --> 00:01:49,710
+时间和说，哦，是的，这是一个奇妙的模式。
+time and say, oh yeah, that was a fantastic pattern.
+
+28
+00:01:50,190 --> 00:01:51,550
+这就是我们将要经历的
+So that's what we're going to be going through.
+
+29
+00:01:52,320 --> 00:01:56,300
+之后，我再带你们看看指标，一些我使用的指标。
+Beyond that, I'm then going to take you through indicators, some
+of the indicators that I use.
+
+30
+00:01:57,950 --> 00:02:03,360
+在你从K线中形成的图片上加一层层
+Add an extra layer to the picture that you've built up from the
+candlestick patterns.
+
+31
+00:02:03,700 --> 00:02:07,580
+他们给你更多一些信息证实你可能有想法
+They give you a little bit more information, confirm an idea that
+you may have,
+
+32
+00:02:07,920 --> 00:02:12,740
+给大家一个线索说明一个水平是强还是弱是否可能坚持
+give you a clue as to whether a level is strong or weak, whether
+he's likely to hold or not.
+
+33
+00:02:12,940 --> 00:02:14,740
+所以我们要通过波动指标来观察一下，
+So we're going to have a look through volatility indicators,
+
+34
+00:02:16,180 --> 00:02:17,140
+主要是博林格范斯
+predominantly Bollinger Vans.
+
+35
+00:02:17,800 --> 00:02:19,360
+然后你们还要看看其他几个区域
+Then you're going to look at a couple other areas.
+
+36
+00:02:20,360 --> 00:02:25,040
+转动和音量，所以我要看看成交量加权平均价，
+Really revolving around movement and volume, so I'm going to look
+at VWAP,
+
+37
+00:02:25,840 --> 00:02:30,640
+量成交量加权平均价，以及平均真实波幅，这是您的平均真实波幅。
+the volume weighted average price, as well as the ATR, which is
+your average true range.
+
+38
+00:02:30,860 --> 00:02:34,680
+我们也要看看音量为什么这很重要
+And we're also going to have a little look at volume, why that's
+so important,
+
+39
+00:02:35,120 --> 00:02:37,000
+和它实际上帮助你做一个交易。
+and where it actually helps you with a trade.
+
+40
+00:02:37,220 --> 00:02:43,280
+它能证实贸易，或者，如果你看不到数量，可能就失去留在贸易中的愿望。
+It confirms a trade, or perhaps takes away the desire to stay in
+a trade if you're not seeing volume
+
+41
+00:02:43,280 --> 00:02:44,980
+为你确认一些东西
+confirm something for you.
+
+42
+00:02:46,080 --> 00:02:49,620
+明天我们再看看市场状况看看一些价格阶梯（市场轮廓）
+Tomorrow we're then going to go through market profile and have a
+look at some price ladder
+
+43
+00:02:49,620 --> 00:02:51,820
+举个例子。所以我明天再多讲一些。
+examples. So I'll speak more about that tomorrow.
+
+44
+00:02:52,280 --> 00:02:54,720
+当然，最后，你快乐。
+And of course at the end, joy for you.
+
+45
+00:02:55,080 --> 00:02:55,900
+你可以有一个小测验。
+You can have a little quiz.
+
+46
+00:02:56,920 --> 00:03:01,080
+这将是一次机会你排序分支出去，了解一些其他的事情，
+It will be a chance for you to sort of branch out, learn about a
+few other things,
+
+47
+00:03:01,500 --> 00:03:03,160
+也做点你自己的研究
+do a little bit of your own research as well.
+
+48
+00:03:03,320 --> 00:03:09,630
+这不会是记住我所说的话坚持回答
+It's not going to be a case of remember what I've said and stick
+the answer
+
+49
+00:03:09,630 --> 00:03:12,690
+或重看视频并坚持答案在盒子里。
+in or rewatch a video and stick the answers in the boxes.
+
+50
+00:03:15,080 --> 00:03:16,940
+这就是我们将要看到的
+So that's what we're going to be looking at.
+
+51
+00:03:17,380 --> 00:03:19,420
+这就是我们前进的方式。
+And that is how we're going to be moving forward.
+
+52
+00:03:19,700 --> 00:03:20,340
+所以，让我们继续。
+So let's continue.
+
+53
+00:03:27,980 --> 00:03:31,790
+好了，我说过技术分析给你们提供了路线图
+Okay, so I've said that technical analysis gives you a roadmap.
+
+54
+00:03:32,150 --> 00:03:37,570
+困难与实际的路线图不同困难在于它并没有告诉你市场走向何方
+The difficulty is unlike an actual roadmap is it doesn't actually
+tell you where the market is going
+
+55
+00:03:37,570 --> 00:03:41,610
+将在未来。它只让你参考过去发生的事情。
+to go in the future. It only gives you a reference to what's
+happened in the past.
+
+56
+00:03:42,150 --> 00:03:43,790
+这就是你的难处所在
+So that's where your difficulty lies.
+
+57
+00:03:44,290 --> 00:03:47,650
+你要确定的是市场到底要到哪里去？
+What you've got to establish is where is the market going?
+
+58
+00:03:48,190 --> 00:03:50,450
+你可以根据已经发生的事情来做
+You can do this based on what's already happened.
+
+59
+00:03:51,430 --> 00:03:56,190
+下一个问题你必须问自己，这一点非常重要，在它要去的地方，
+The next question you've got to ask yourself, and this is very
+important in where it's going,
+
+60
+00:03:56,570 --> 00:03:59,070
+工作是多好实际做它。
+is how good a job is actually doing of it.
+
+61
+00:03:59,550 --> 00:04:02,860
+市场真的很难做它看起来正在做的事情。
+The market is really struggling to do what it looks like it's
+doing.
+
+62
+00:04:03,140 --> 00:04:04,740
+所以，也许它移动的更高了。
+So perhaps it's moving higher.
+
+63
+00:04:05,280 --> 00:04:09,860
+如果它开始挣扎，你可以开始问有多少更多的是在这种举动。
+If it's beginning to struggle, then you can start questioning how
+much more is in that move.
+
+64
+00:04:10,720 --> 00:04:12,940
+再一次，那会带你到下一个区域。
+And again, that is then going to bring you to the next area.
+
+65
+00:04:13,400 --> 00:04:17,210
+这要改变吗？
+Is this about to change? Are we going to see the end to a move?
+
+66
+00:04:17,470 --> 00:04:19,770
+我们是否将看到或许只是退一步和继续？（回撤）
+Are we going to see perhaps just a pullback and continuation?
+
+67
+00:04:20,930 --> 00:04:22,470
+是的，这是东西改变。
+Yeah, it is something changing.
+
+68
+00:04:24,250 --> 00:04:27,710
+而且，你必须问自己，市场平衡还是不平衡？
+Also, you've got to ask yourself, is the market balanced or
+imbalanced?
+
+69
+00:04:28,170 --> 00:04:33,230
+市场通常从一个市场向另一个市场转换，因此，不平衡的市场一般是一种趋势
+The market usually switches from one to the other, so an
+imbalanced market is generally a trending
+
+70
+00:04:33,230 --> 00:04:38,470
+然后市场就会更加平衡，市场在趋势之后分布和巩固。
+market and then you'll get a more balanced market where it ranges
+and consolidates after the trend.
+
+71
+00:04:39,410 --> 00:04:43,810
+你通常不会看到市场是不平衡的，不平衡的，不平衡的，持续地。
+You don't often see a market just imbalanced, imbalanced,
+imbalanced continually.
+
+72
+00:04:44,510 --> 00:04:48,690
+你会看到这两者之间的波动你也会看到这个内部的一天和短短的一天
+You'll see this fluctuation between the two and you will see this
+intraday as well on shorter
+
+73
+00:04:48,690 --> 00:04:54,260
+时间框架。任何可以适用于每日时间框架的，您也可以将其适用于短期。
+timeframes. Anything that can apply to a daily time frame You can
+also apply it to a shorter term.
+
+74
+00:04:57,390 --> 00:05:02,070
+你真正在看的东西告诉你你需要知道的就是支撑和阻力
+what you're really looking at and what tells you all you need to
+know is support and resistance.
+
+75
+00:05:02,430 --> 00:05:05,410
+这会告诉你你是在潮流市场还是在一系列市场
+That's going to tell you whether you're in a trending or a
+ranging market.
+
+76
+00:05:06,110 --> 00:05:07,370
+如果你在流行市场，
+If you're in a trending market,
+
+77
+00:05:08,050 --> 00:05:09,790
+然后支撑和阻力就会改变
+then the support and resistance will change.
+
+78
+00:05:10,410 --> 00:05:13,050
+因此，一个抵抗的地区将
+So an area that is resistance will
+
+79
+00:05:13,950 --> 00:05:18,550
+市场通过阻力，你可以看到
+eventually become support. So as the market moves through the
+resistance, as you can see on the
+
+80
+00:05:18,550 --> 00:05:20,110
+左侧较小图表 。
+smaller chart on the left.
+
+81
+00:05:20,770 --> 00:05:24,330
+随着市场回到市场，这种抵制就成为支持。
+That resistance then becomes supports as the market comes back to
+it.
+
+82
+00:05:24,750 --> 00:05:28,010
+让你知道哪里有买东西的机会
+That gives you a clue as to where you have an opportunity to buy.
+
+83
+00:05:28,770 --> 00:05:34,190
+同样，在不利方面，你看到市场下跌时，抵制力的这种持续变化。
+Likewise, on the downside you see this continual shift of
+resistance as the market drops.
+
+84
+00:05:35,620 --> 00:05:36,760
+在一系列市场上，
+In a ranging market,
+
+85
+00:05:37,800 --> 00:05:41,400
+你有一个情况它只是波动任何一方。
+you have a situation where it just fluctuates either side.
+
+86
+00:05:41,860 --> 00:05:44,600
+并且你不会得到任何真正的突破范围。
+And you won't get any real break of the range.
+
+87
+00:05:45,100 --> 00:05:47,480
+这说明市场平衡。
+And this is indicative of a balanced market.
+
+88
+00:05:47,920 --> 00:05:53,160
+然而，你坐的距离越长，市场就越有可能由于以下原因出现不平衡:
+The longer you sit in a range, however, the more likely the
+market has then become imbalanced as
+
+89
+00:05:53,160 --> 00:05:58,720
+人们在射程内以这种或那种方式开始离开
+people position one way or the other within the range begin to
+get out one way or another.
+
+90
+00:06:04,180 --> 00:06:06,940
+让我们多一点支撑和阻力
+let's go into support and resistance a little bit more.
+
+91
+00:06:07,680 --> 00:06:11,540
+它们来自的关键领域是市场以前交易的领域。
+Key areas that they come from are previous areas that the market
+has traded in.
+
+92
+00:06:12,040 --> 00:06:13,720
+所以，这些将是
+So these are going to be
+
+93
+00:06:14,790 --> 00:06:21,110
+以往的每日高位、每日低位、市场可能已上上上上下上下下的地区
+Previous daily highs, daily lows, areas that the market has
+perhaps moved up to and come
+
+94
+00:06:21,110 --> 00:06:24,990
+退后一旦你回到他们身边
+back off. Once you get back up to them, that is going to act as a
+resistance.
+
+95
+00:06:25,470 --> 00:06:27,130
+很清楚，人们能看到
+It's very clear. People can see it.
+
+96
+00:06:27,270 --> 00:06:31,530
+再说一遍，我的观点是如果更多的人看着K线棒，看某些
+And again, this is to my point that if more people are watching
+Candlesticks, watching certain
+
+97
+00:06:31,530 --> 00:06:31,910
+模式，
+patterns,
+
+98
+00:06:32,710 --> 00:06:36,430
+然后更多的人会注意到这些水平，并作出反应。
+then more people will notice those levels and react to them.
+
+99
+00:06:36,890 --> 00:06:42,870
+这是你第一个强烈的信号显示你在哪里会得到支撑和阻力区
+So that's your first strong indication of where you're going to
+get a support and resistance area.
+
+100
+00:06:44,900 --> 00:06:50,600
+记住的关键，我已经建议过，一旦他们打破了，
+Key thing to remember and I have already suggested this is that
+once they are broken,
+
+101
+00:06:51,180 --> 00:06:55,060
+之后他们就会交换。所以一旦中断，支持就会变成抵抗。
+they will then switch. So a support will become a resistance once
+broken.
+
+102
+00:06:55,660 --> 00:06:57,740
+我一会儿就给你们展示一个很好的例子
+I'll show you a very good example of this in a moment.
+
+103
+00:06:58,640 --> 00:07:01,540
+反之，抵抗也会成为支持。
+And likewise the other way, a resistance will become a support.
+
+104
+00:07:01,800 --> 00:07:07,840
+所以，你又得到了非常清楚的线索。如果你看到抵抗突破，它不会成为支持
+So you get very clear clue again. If you do see a resistance
+break and it doesn't become support
+
+105
+00:07:07,840 --> 00:07:10,280
+很明显，这一断裂并没有那么强烈。
+then clearly that break has not been so strong.
+
+106
+00:07:10,900 --> 00:07:16,920
+回到市场工作有多好这一问题上，市场显然做得多好，这又是什么？
+And what again coming back to that question of how good a job is
+the market doing clearly is not
+
+107
+00:07:16,920 --> 00:07:20,980
+做得这么好因为它没有把先前的抵抗变成支持
+doing such a good job because it has not turned that previous
+resistance into support.
+
+108
+00:07:21,980 --> 00:07:22,980
+现在键
+Now key
+
+109
+00:07:25,080 --> 00:07:30,220
+以任何支撑和阻力区来记住越是考验越弱越弱
+thing to remember with any support and resistance area is the
+more times it's tested the weaker the
+
+110
+00:07:30,220 --> 00:07:31,760
+区域。它没有
+area becomes. It doesn't
+
+111
+00:07:32,480 --> 00:07:35,700
+稍稍反向直观地变强，变弱。
+Slightly counter -intuitively becomes stronger, it becomes
+weaker.
+
+112
+00:07:36,340 --> 00:07:41,700
+原因就是，比如说，你回去看这个市场
+The reason for this is, if say for example you went back to look
+at that ranging market,
+
+113
+00:07:42,220 --> 00:07:46,620
+每次我们反抗的时候都会有一些卖家上市
+every time we rise up to resistance you get some sellers coming
+into the market.
+
+114
+00:07:47,100 --> 00:07:52,660
+然后卖方将坚持这一立场，寻求通过较低支持度的移动，
+The sellers will then hold on to that position looking for a move
+through that lower support and
+
+115
+00:07:52,660 --> 00:07:56,900
+同样，您也会在支持处得到买家，以寻求从范围中移出。
+likewise you will get buyers at the support looking for a move
+out of the range.
+
+116
+00:07:57,790 --> 00:08:04,240
+所以越多的时候，它测试一个区域在那个水平或周围的位置的累积
+So the more times it tests an area the accumulation of positions
+on that level or around about that
+
+117
+00:08:04,240 --> 00:08:04,560
+级别。
+level.
+
+118
+00:08:05,600 --> 00:08:11,970
+当它断裂或越来越有可能断裂和它断裂时，你已经得到了所有
+When it breaks or it becomes more and more likely to break and as
+it does break then you've got all
+
+119
+00:08:11,970 --> 00:08:15,210
+那些需要走出的姿势和这就是造成突破的原因。
+of those positions that need to get out and that's what creates
+the break.
+
+120
+00:08:15,870 --> 00:08:21,800
+随着这些职位开始向外转移，他们转身，将市场推离水平。
+As those positions start to go offside they then turn around,
+push the market away from the level.
+
+121
+00:08:23,620 --> 00:08:25,840
+现在，更大的时间框架更为重要。
+Now, bigger timeframes are more significant.
+
+122
+00:08:26,340 --> 00:08:31,980
+你可以把它直接带到5分钟1分钟的时间范围并且你变小了
+You can bring it right the way down to a five minute, one minute
+time frame and you do get smaller
+
+123
+00:08:31,980 --> 00:08:35,720
+移动。但是记住，如果你使用一个更小的时间框架图表，
+moves. But remember, if you're using a smaller time frame chart,
+
+124
+00:08:36,400 --> 00:08:38,420
+考虑在较小图表上移动。
+consider the move on that smaller chart.
+
+125
+00:08:38,780 --> 00:08:44,500
+5分钟的图表表上不要看一个很小的层次然后期望它能发挥出来
+Don't sort of look at a very small level on a five minute chart
+and then expect it to play out into
+
+126
+00:08:44,500 --> 00:08:46,480
+每天时间框架的较大移动 。
+a larger move on a daily time frame.
+
+127
+00:08:47,000 --> 00:08:49,700
+所以，记住时间框架，它们是非常关键。
+So keep your timeframes in mind, they're very key.
+
+128
+00:08:51,140 --> 00:08:54,440
+更大的时间框架级别更为重要。
+Bigger timeframe levels are more important.
+
+129
+00:08:55,430 --> 00:09:00,950
+更大规模的参与者并不关心
+Pretty obvious reason for this. Larger participants are not
+concerned about what's happened in the
+
+130
+00:09:00,950 --> 00:09:05,870
+最后五分钟，他们不会找下一个十分之一的动作
+last five minutes. They're not looking for the next one 10th of a
+percent move.
+
+131
+00:09:06,350 --> 00:09:08,650
+他们正在寻找接下来的10%,20%的动作
+They're looking for the next 10, 20 % moves.
+
+132
+00:09:09,930 --> 00:09:15,670
+更大的区域更大的摇摆高地更大的摇晃低地将创造更大的水平
+It's larger areas, larger swing highs, swing lows that will
+actually create the bigger levels,
+
+133
+00:09:15,830 --> 00:09:21,570
+更大的支撑和阻力力。这纯粹是那些级别的参与者的类型。
+bigger support and resistance. And this is purely down to the
+type of participant at those levels.
+
+134
+00:09:23,940 --> 00:09:26,980
+一个水平很少严格地说只是价格而已。
+A level is very rarely strictly just a price.
+
+135
+00:09:27,620 --> 00:09:33,440
+说对的话太天真了，如果它穿越某个地区，或者仅仅超越某个地区，那么说对的话就会太天真
+It would be very naive to say right if it ticks through a certain
+area or goes just beyond a certain
+
+136
+00:09:33,440 --> 00:09:35,200
+区域，该水平被打破。
+area that that level is broken.
+
+137
+00:09:35,940 --> 00:09:39,260
+不是的通常范围较小
+It's not. It's very often a smaller range.
+
+138
+00:09:39,500 --> 00:09:42,540
+现在，取决于你所处的市场，这些范围各不相同。
+Now, depending on what market you're in, those ranges vary.
+
+139
+00:09:43,440 --> 00:09:45,800
+如果你交易的东西像沙茨。
+If you're trading something like the Shats.
+
+140
+00:09:46,540 --> 00:09:51,020
+一级可以打破与真正的一个，两个滴。
+A level could break with really a one, two ticks through it.
+
+141
+00:09:51,400 --> 00:09:55,540
+如果你在看像DAX这样的更不稳定的市场
+Whereas if you're looking at something like the DAX, a much more
+volatile market, then you could be
+
+142
+00:09:55,540 --> 00:09:59,540
+在你真的打破它之前在一个区域里看着10个滴子
+looking 10 ticks through an area before you've actually broken it
+at all.
+
+143
+00:10:00,260 --> 00:10:07,010
+那会变成一个较小的区域。所以要意识到这一点，当它来临的时候，你会学到这个。
+That just becomes a smaller area. So be aware of that and you
+will learn this when it
+
+144
+00:10:07,010 --> 00:10:08,650
+来到你所看到的市场。
+comes down to what market you're looking at.
+
+145
+00:10:08,750 --> 00:10:13,520
+你会习惯于某些市场从而吸引一些人
+You'll become used to certain markets and that will appeal to
+some people.
+
+146
+00:10:13,680 --> 00:10:19,540
+它不会吸引其他人，有些人喜欢更僵硬的市场。
+It will not appeal to others. Some like the definitiveness of a
+more rigid market.
+
+147
+00:10:20,400 --> 00:10:23,180
+一些人可以接受在每个层次上玩耍的一点点。
+Some can accept that little bit of play in every level.
+
+148
+00:10:23,360 --> 00:10:23,820
+它给你一个
+It gives you a
+
+149
+00:10:24,580 --> 00:10:28,680
+有机会细微的进入，你不必结束在水平上爆炸。
+A chance to sort of finesse an entry, you don't have to end to
+bang on the level.
+
+150
+00:10:29,160 --> 00:10:31,620
+因此，它们很少是单一价格。
+So they are very rarely a single price.
+
+151
+00:10:32,760 --> 00:10:37,540
+关键是，这是非常关键的，连一个范围范围也有一个层次，
+And the key thing, and this is very key with even a range area of
+a level,
+
+152
+00:10:37,760 --> 00:10:40,780
+在你看到远处的距离之前，不会破裂。
+is not broken until you see a close beyond it.
+
+153
+00:10:41,080 --> 00:10:43,660
+与你交易的时间框架关系密切
+The close relates to the timeframe that you're trading.
+
+154
+00:10:43,900 --> 00:10:48,240
+所以，如果你看15分钟的图表，你想要一个15分钟接近水平，
+So if you're looking at 15 minute chart, you want a 15 minute
+close through the level,
+
+155
+00:10:48,740 --> 00:10:50,400
+那说明它坏了
+that then tells you it's broken.
+
+156
+00:10:50,760 --> 00:10:53,740
+在那之前，是的，它可以一直摇晃着
+Until then, yes, it can swing all the way through and
+
+157
+00:10:54,540 --> 00:10:58,620
+我会加入这个条目过一会儿再停止
+I'll go into this with entries and stops a little bit later on.
+
+158
+00:10:59,200 --> 00:11:04,590
+但是，你可能会被阻断在一个水平的推推，但后关闭回到它，
+But you may get stopped out on a push through a level, but it
+then closes back below it,
+
+159
+00:11:04,650 --> 00:11:06,610
+说，如果这是抵抗水平。
+say, if it's a resistance level.
+
+160
+00:11:07,070 --> 00:11:10,250
+尽管你被拒之门外水平实际上并没有被打破
+The level isn't actually broken despite the fact you have been
+stopped out.
+
+161
+00:11:10,710 --> 00:11:15,610
+可能是因为你的停留是基于距离，这是可以理解的。
+Perhaps that's because your stop is based on a distance, which is
+understandable.
+
+162
+00:11:16,130 --> 00:11:19,310
+你可以看到一个巨大的移动通过你的水平最终会回来。
+You could see a huge move through your level that eventually
+comes back.
+
+163
+00:11:19,750 --> 00:11:20,950
+你不能就这么坐在那里
+You can't just sit there.
+
+164
+00:11:21,860 --> 00:11:28,120
+只要把热量都吸收起来注意关关关对
+And just take all of that heat so be aware the closes are
+exceptionally important with
+
+165
+00:11:28,120 --> 00:11:28,420
+级别。
+levels.
+
+166
+00:11:32,260 --> 00:11:36,940
+好了，伙计们，所以我们已经有了一个绝佳的例子在这里在DAX 范围约束交易，
+Okay guys, so we've got a fantastic example here in the DAX of
+range bound trade,
+
+167
+00:11:37,500 --> 00:11:41,400
+工作级别，但也有水平，稍微有一点回旋余地。
+levels working, but also levels with a little bit of leeway in
+them.
+
+168
+00:11:41,900 --> 00:11:45,680
+所以，你可以看到，在图表的左手侧，是一个非常范围的捆绑交易。
+So what you can see on the left hand side of the chart is very
+range bound trade.
+
+169
+00:11:45,860 --> 00:11:52,120
+这持续了大约两周，所以DAX交易在11,412到
+This lasted for about two weeks, so the DAX trading between
+11,412 to
+
+170
+00:11:52,120 --> 00:11:53,000
+零三，
+zero three,
+
+171
+00:11:53,660 --> 00:11:56,980
+直达11 482到87
+right the way up to 11,482 to 87.
+
+172
+00:11:57,840 --> 00:11:59,920
+注意，每次你进入那个区域
+Now note, each time you get into that area,
+
+173
+00:12:01,130 --> 00:12:07,570
+你一般在蜡烛上看到一根管子也从看不到蜡烛的身体关闭
+you generally see a wick on the candle and also you never see the
+body of any candle close
+
+174
+00:12:07,570 --> 00:12:14,110
+12 至 03 或 482 的 12 到 03 和 482
+outside of either 11 for 12 to 03 or 482
+
+175
+00:12:14,110 --> 00:12:14,650
+至 87。
+to 87.
+
+176
+00:12:15,430 --> 00:12:21,650
+这是一个非常清楚的例子，说明关闭烛光的重要性如何是十分关键的。
+That is a very clear example of how one the importance of a
+candle close is very key
+
+177
+00:12:21,650 --> 00:12:27,590
+而且这个级别不是，你不能画一条线，上面写着这个级别。
+and also the level is not, you can't draw one line that says that
+is the level.
+
+178
+00:12:28,490 --> 00:12:33,130
+几次，你得到一点点的尖刺只是刚刚超过这些小范围。
+A couple of times you get a little bit of a spike just beyond
+those little ranges.
+
+179
+00:12:35,320 --> 00:12:40,480
+这取决于你，然后个人如何紧，你得到你的停止是否得到你
+That's down to you then personally on how tight you have your
+stop as to whether that will get you
+
+180
+00:12:40,480 --> 00:12:42,120
+或不是因为它是DAX。
+out or not being as it's the DAX.
+
+181
+00:12:42,380 --> 00:12:46,780
+我想至少10个超过射程的滴子也不可能把你弄出来
+I would think at least 10 ticks beyond the range and that is
+unlikely to get you out.
+
+182
+00:12:47,950 --> 00:12:52,530
+抵抗反向运动变成了支持
+We then got... The resistance to the upside turned into support
+very nicely.
+
+183
+00:12:53,130 --> 00:12:58,450
+于是我们有一个突破日市场测试了射程的低点积极移动了
+So we had one breakout day where the market tested the low of the
+range, aggressively moved that
+
+184
+00:12:58,450 --> 00:13:03,990
+高一点的绿色蜡烛移动范围或移动范围
+higher and that's where you see that large couple of green
+candles that moves the range or moves the
+
+185
+00:13:03,990 --> 00:13:05,750
+市场超出范围，向上倾斜。
+market out of range to the upside.
+
+186
+00:13:06,490 --> 00:13:12,730
+将炸药上移，然后再向上移动，再向上再向上移一小段范围――市场市场已进入，但无范围――向内
+Get an explosive move up and then another slightly range -bound
+market but not range -bound in
+
+187
+00:13:12,730 --> 00:13:18,370
+同样的方式。这肯定有更多的加压，不是最清楚的幅度，但
+quite the same way. This definitely has a bit more spikes to it,
+not the clearest of ranges but
+
+188
+00:13:19,040 --> 00:13:23,000
+11,482的旧抵抗
+That old resistance at 11, 482,
+
+189
+00:13:24,510 --> 00:13:29,110
+我们有一个测试，它提供了进入交易的绝佳领域
+We have a test down. It provides a fantastic area to get into a
+trade.
+
+190
+00:13:29,710 --> 00:13:32,790
+让你快速进入，你得到几乎即时弹出。
+Gives you a very quick entry and you get almost an immediate
+bounce.
+
+191
+00:13:33,390 --> 00:13:38,380
+市场回流回升和你有一个非常好的交易。
+The market rushes back higher and you have a very nice trade on
+that.
+
+192
+00:13:38,580 --> 00:13:43,920
+所以，你将会真正回想范围，回到那个高容量区域，你可以
+So you would be looking really back into the range, back towards
+that high volume area that you can
+
+193
+00:13:43,920 --> 00:13:45,620
+图表右手边见。
+see on the right hand side of the chart.
+
+194
+00:13:46,900 --> 00:13:53,160
+小直方图显示数量，所以这是最高交易量价格在直方图
+Little histogram shows volume so that's the highest volume traded
+prices where the histogram
+
+195
+00:13:53,160 --> 00:13:58,400
+如果你买的是旧支持的话，那就是你的目标
+sticks out the most. That would be your target if you're buying
+that support that was old
+
+196
+00:13:58,400 --> 00:14:00,020
+抵抗力，把它反转
+resistance. Run it back
+
+197
+00:14:04,600 --> 00:14:07,240
+这就是我们白天得到的
+So that's what we got in the day.
+
+198
+00:14:07,440 --> 00:14:10,700
+这是一个非常，非常好的支持和抵制的例子（支撑和阻力）
+It's a very, very good example of support and resistance.
+
+199
+00:14:11,730 --> 00:14:18,000
+级别是一个带，而不仅仅是一个区域或一条线，
+Levels being a band rather than just a single area or a single
+line and
+
+200
+00:14:18,000 --> 00:14:22,520
+支撑和阻力一旦破裂，如何成为支持。
+how support and resistance then becomes support once broken.
+
+201
+00:14:28,070 --> 00:14:29,890
+这里有两根基本K线
+Here we've got two basic candlesticks.
+
+202
+00:14:30,170 --> 00:14:32,490
+这些都是关键的事情你需要知道关于一个K线。
+These are the key things you need to know about a candlestick.
+
+203
+00:14:32,630 --> 00:14:33,830
+颜色很重要
+The color is important.
+
+204
+00:14:34,490 --> 00:14:37,270
+颜色能告诉你蜡烛是向上还是向下移动
+The color tells you whether the candle has moved up or down.
+
+205
+00:14:37,530 --> 00:14:42,750
+所以如果你有一个绿色的蜡烛，这意味着身体的开阔，蜡烛的厚部分，
+So if you have a green candle, that means that the open of the
+body, the thicker part of the candle,
+
+206
+00:14:43,580 --> 00:14:46,920
+位于下端，而近距离位于身体的顶部。
+is at the lower end and the close is at the top of the body.
+
+207
+00:14:47,660 --> 00:14:50,360
+除此之外，你还有根根根，根根...
+Outside of that you have a wick. The wicks...
+
+208
+00:14:51,110 --> 00:14:54,150
+市场距离已经移动在那根蜡烛内。
+The distance at the market has moved within that candle.
+
+209
+00:14:54,750 --> 00:14:57,090
+现在，它是如何做的，你不知道。
+Now, how it's done that, you don't know.
+
+210
+00:14:57,350 --> 00:14:58,830
+左边的蜡烛
+So, the candle on the left,
+
+211
+00:14:59,960 --> 00:15:06,180
+我们看见一个开着的低低的，它本可以测试低的，然后移动高一点，然后拉回来
+we saw an open lower down, it could have tested lower and then
+moved higher and then pulled back
+
+212
+00:15:06,180 --> 00:15:10,840
+但是，它可能打开了低端的门并一直测试到顶部
+to the close. However, it could have opened lower down and tested
+all the way up to the top,
+
+213
+00:15:11,100 --> 00:15:15,460
+一直回到低层然后继续关闭高层
+the higher of the range, all the way back down to the low and
+then still closed higher.
+
+214
+00:15:17,000 --> 00:15:21,560
+蜡烛没有告诉你的一定是市场是如何在那个时间框架内移动的
+What the candles don't tell you necessarily is how the market is
+moved within that time frame.
+
+215
+00:15:21,780 --> 00:15:23,380
+它告诉你什么
+It tells you what
+
+216
+00:15:24,780 --> 00:15:28,920
+市场在实际到达它想要到达的地方做得有多好
+How well the market is doing at actually getting to where it
+wants to get to.
+
+217
+00:15:29,140 --> 00:15:31,660
+所以身体越大蜡烛就越坚定
+So the bigger the body, the more conviction of the candle.
+
+218
+00:15:32,540 --> 00:15:37,680
+同样，在另一边，你有一个红蜡烛表示市场已经下滑。
+Likewise, on the other side, you have a red candle indicating
+that the market has moved down.
+
+219
+00:15:38,300 --> 00:15:42,660
+水管也称为尾巴或购买尾巴和销售尾巴。
+The wicks are also called tails or buying tails and selling
+tails.
+
+220
+00:15:43,300 --> 00:15:48,020
+所以下端的尾巴被称为买尾，因为尾巴是买家创造的。
+So a tail at the lower end is called a buying tail because that
+tail has been created by buyers.
+
+221
+00:15:48,840 --> 00:15:53,980
+顶端的尾巴是卖方进入市场所制造的销售尾巴。
+A tail at the top end is a selling tail that has been created by
+sellers entering the market.
+
+222
+00:15:54,450 --> 00:15:55,530
+我要把市场推向下
+I'm pushing the market down.
+
+223
+00:15:56,680 --> 00:16:02,080
+所以如果我们继续观察蜡烛的发展，我总算提到过这一点。
+So if we go and move on to see how Candles develop, I've sort of
+referenced this anyway.
+
+224
+00:16:02,740 --> 00:16:08,640
+但你左边有一支蜡烛已经开着向下移动了
+But what you've got here on the left, you've got a candle that
+has moved down with open,
+
+225
+00:16:08,940 --> 00:16:14,420
+所以没有实际的买进和卖入。
+no wicks to the upside. So there's been no actual attempt to buy
+and sellers come in.
+
+226
+00:16:14,820 --> 00:16:17,800
+所以市场刚刚直线下市然后你就买了个小买卖说说
+So the market has just moved straight down and then you've got a
+small buy -and -tell.
+
+227
+00:16:18,080 --> 00:16:23,730
+但是在这根蜡烛里你可能看到短时间的蜡烛
+But within this candle, you would have seen likely a shorter time
+frame candle that looked
+
+228
+00:16:23,730 --> 00:16:24,690
+特别特别特别特别
+particularly
+
+229
+00:16:26,400 --> 00:16:29,940
+反面很激烈，没有威克，没有买尾巴
+Strong to the downside. No wick, no buying tail.
+
+230
+00:16:30,340 --> 00:16:35,140
+所以这显示了很多的信念。然而，我们确实看到了一个反弹，这就是为什么如此接近
+So that is shown a lot of conviction. However, we did see a
+bounce and this is why that close is so
+
+231
+00:16:35,140 --> 00:16:35,560
+很重要的。
+important.
+
+232
+00:16:36,300 --> 00:16:42,270
+直到它关闭，你还没有得到完全高信念固态蜡烛到底部。
+Until it's closed, you have not got that fully high conviction
+solid candle to the downside.
+
+233
+00:16:42,710 --> 00:16:44,730
+所以你让我留意的就是这个
+So that's what you've got me watching out for.
+
+234
+00:16:45,500 --> 00:16:49,020
+你可以看到它。那小弹跳创造了在低端的接近。
+And there you can see it. That little bounce creates that close
+at the low.
+
+235
+00:16:49,500 --> 00:16:52,480
+对我来说，现在这个蜡烛仍然看起来很像熊蜡烛
+Now that still looks reasonably bearish candle to me.
+
+236
+00:16:52,720 --> 00:16:55,320
+市场已经关闭，它绝对已经关闭。
+The market has come off and it has definitely closed.
+
+237
+00:16:56,710 --> 00:17:00,210
+至少在蜡烛一半以下你得到了合理的小管子。
+At least below halfway of the candle you've got reasonably small
+wick.
+
+238
+00:17:01,050 --> 00:17:01,270
+不过
+However,
+
+239
+00:17:02,340 --> 00:17:08,100
+如果我们回答下一张幻灯片，你会看到会发生什么，你会看到这个相当强大的
+if we answer the next slide you'll see that what could happen is
+you see this reasonably strong
+
+240
+00:17:08,100 --> 00:17:13,520
+看着信念的蜡烛，然后完全转过身去，你留下的是
+looking conviction candle down that is then turned completely
+around and what you're left with is a
+
+241
+00:17:13,520 --> 00:17:18,960
+非常大买尾巴和实际上一个绿色蜡烛这里的标记。
+very, very large buying tail and actually a green candle where
+the mark is.
+
+242
+00:17:19,940 --> 00:17:21,800
+压低，然后关闭更高。
+Chifted lower and then closed higher.
+
+243
+00:17:22,140 --> 00:17:28,420
+所以要非常清楚那些关闭并且这只是给你们一点提示蜡烛如何可以
+So be very aware of those closes and that just gives you a little
+indication of how the candles can
+
+244
+00:17:28,420 --> 00:17:30,500
+事实上，在一段时间内，发展了一段时间。
+actually develop over a little bit of time.
+
+245
+00:17:34,920 --> 00:17:37,340
+基本上有三种不同的蜡烛。
+There are essentially three different types of candle.
+
+246
+00:17:38,200 --> 00:17:40,940
+要么你有一个坚固的蜡烛显示了很多信念
+You either have a solid candle which shows a lot of conviction,
+
+247
+00:17:41,600 --> 00:17:45,240
+a doji 显示犹豫不决和拒绝蜡烛。
+a doji which shows indecision and a rejection candle.
+
+248
+00:17:45,440 --> 00:17:46,920
+让我们先看一看一个坚固的蜡烛。
+So let's have a look first at a solid candle.
+
+249
+00:17:47,680 --> 00:17:52,620
+这表明，从蜡烛一开始，买家或卖家就拿走了蜡烛
+What this is showing is that from the beginning of the candle the
+buyers or the sellers have taken
+
+250
+00:17:52,620 --> 00:17:57,030
+驱动市场控制一种方式，并把它在那里。
+control of Driven the market one way and held it there as well.
+
+251
+00:17:57,450 --> 00:18:03,770
+因此没有人能够改变信念市场显然是单向的
+So no one has been able to change the conviction The market is
+very clearly one -directional
+
+252
+00:18:03,770 --> 00:18:06,230
+并且显示它许多力量。
+and that is shown a lot of strength.
+
+253
+00:18:06,770 --> 00:18:08,810
+蜡烛的大小又是非常重要的。
+The size of the candle again is very important.
+
+254
+00:18:09,390 --> 00:18:14,950
+如果这是一支很小的蜡烛和普通的蜡烛相比也不算重要
+If this is a very small candle compared to what an average candle
+is, then it's less important.
+
+255
+00:18:15,650 --> 00:18:19,410
+同样，数量也会增加，我们稍后会在指标中看到这一点。
+Again, volume adds to that as well and we'll see this in the
+indicators a little bit later.
+
+256
+00:18:20,050 --> 00:18:22,710
+但总而言之，一个坚固的蜡烛确实表明了信念。
+But in general, a solid candle does show conviction.
+
+257
+00:18:23,630 --> 00:18:25,430
+如果你得到一个特别大蜡烛，
+If you get a particularly outsized candle,
+
+258
+00:18:26,270 --> 00:18:27,470
+这叫马拉布佐
+this is called a Marabuzzo.
+
+259
+00:18:29,450 --> 00:18:36,970
+马拉布佐的关键和值得记住和留意的东西距离
+Key thing with Marabuzo and something to remember and look out
+for is the distance
+
+260
+00:18:36,970 --> 00:18:39,130
+在开阔和密闭之间。
+between the open and the close.
+
+261
+00:18:39,490 --> 00:18:43,930
+所以如果你有一个非常，非常小的雄性要么，它仍然可以算作一个马拉布佐。
+So if you have got a very, very small wicker either end, it can
+still count as a Marabuzo.
+
+262
+00:18:44,250 --> 00:18:48,210
+那个区域，从开阔到近端的半路，
+That area, the half way between the open and the close,
+
+263
+00:18:48,550 --> 00:18:52,310
+不高，低，开放和关闭被称为马拉布佐线。
+not the high and the low, the open and the close is known as the
+Marabuzo line.
+
+264
+00:18:52,940 --> 00:18:58,000
+通常这可以提供体面的支撑或阻力第二天，如果你从一个
+This can often provide a decent support or resistance the next
+day if you're looking at it from a
+
+265
+00:18:58,000 --> 00:19:03,380
+每天的蜡烛。 我确实更喜欢看玛拉布索的每天，如果你看到这个水平。
+daily candle. I do prefer to look at a Marabuzo only on a daily
+if you are looking at that level.
+
+266
+00:19:05,480 --> 00:19:07,700
+阿多基确实表现出完全的不决
+adogi does show complete indecision.
+
+267
+00:19:07,840 --> 00:19:12,880
+市场以一种方式测试，另一种方式测试，最终关闭任何与市场不同的地方
+The market has tested one way, tested the other and ultimately
+closed nowhere different to where it
+
+268
+00:19:12,880 --> 00:19:13,260
+打开.
+opened.
+
+269
+00:19:14,460 --> 00:19:17,540
+市场对此很少作出什么决定。
+This is shown very little decision from the market.
+
+270
+00:19:18,380 --> 00:19:22,260
+多吉蜡烛的关键在于它的位置按顺序排列
+The key thing with a doji candle is where it's positioned in a
+sequence.
+
+271
+00:19:22,620 --> 00:19:26,840
+如果它处于射程中间，它对于接下来会发生什么没有什么影响。
+If it's in the middle of a range, it has very little bearing on
+what is going to happen next.
+
+272
+00:19:27,480 --> 00:19:27,660
+不过
+However,
+
+273
+00:19:28,320 --> 00:19:33,740
+如果你开始看到一只 doji 蜡烛在最顶端的距离，显示市场是非常不果断的
+if you start seeing a doji candle at the very top of a range,
+showing the market is very indecisive
+
+274
+00:19:33,740 --> 00:19:34,540
+和
+and
+
+275
+00:19:36,090 --> 00:19:41,950
+一般而言，这是弱点的标志，因为如果看到朝一个方向和
+Generally is an indication of weakness because if you see in a
+strong move in one direction and the
+
+276
+00:19:41,950 --> 00:19:45,710
+突然间市场对他接下来要做什么还没有决定权
+market suddenly just has no decision about what he wants to next.
+
+277
+00:19:46,130 --> 00:19:50,890
+即使现在你看到撤退通常是一个更好的征兆因为它表明人们（回撤）
+Now even if you see a pullback that's often a better sign because
+it's showing that people are
+
+278
+00:19:50,890 --> 00:19:56,670
+你只是看到一个完整的杜吉，那是一个很大的犹豫。
+taking a bit of profit. You just see a complete doji then that is
+shown a great deal of indecision
+
+279
+00:19:56,670 --> 00:19:58,910
+并且一般表示逆转。
+and generally an indication of a reversal.
+
+280
+00:20:20,540 --> 00:20:26,080
+他们打破高或低的射程，或创造高或低或低的射程，然后你看它
+They break the high or the low of a range or create the high or
+low of a range and then you see it's
+
+281
+00:20:26,080 --> 00:20:30,900
+很快的拒绝，在市场向一个方向发展之后，很小的体积。
+very quick rejection, very small body after the market has moved
+in one direction.
+
+282
+00:20:31,680 --> 00:20:38,000
+然后它显示买家在红蜡烛或红蜡烛
+Then it's showing that the buyers in the case of a red candle or
+one with a very
+
+283
+00:20:38,000 --> 00:20:44,310
+大卖尾尾巴已经耗尽了能源这些人
+large selling tail have run out of energy and all of those people
+
+284
+00:20:44,310 --> 00:20:46,950
+买它的人，一直把它向上移动。
+who have been buying it into that move up.
+
+285
+00:20:47,500 --> 00:20:50,080
+这些人是否被拒绝，可能仍然处于有利地位。
+Have them been rejected, may still be in position.
+
+286
+00:20:50,980 --> 00:20:55,200
+如果我们开始继续往下移动，拒绝当前的移动，
+If we then start to continue and move lower, so a rejection of
+the current move,
+
+287
+00:20:55,580 --> 00:20:58,480
+然后他们开始下车，这增加了卖方压力。
+then they start to get out and this adds to the selling pressure.
+
+288
+00:20:59,240 --> 00:21:02,120
+所以这就是你需要保持的
+So that's what you need to remain very
+
+289
+00:21:02,900 --> 00:21:06,120
+了解这些类型的拒绝蜡烛。
+aware of with these types of rejection candles.
+
+290
+00:21:06,880 --> 00:21:11,360
+更重要的是，再次，按顺序，像高或低的杜吉，
+More important, again, in sequence like a doji at the high or
+low,
+
+291
+00:21:11,740 --> 00:21:15,680
+在那里它们变得最重要并且经常发出一个词
+that's where they become most important and do signal often a
+term.
+
+292
+00:21:19,170 --> 00:21:22,570
+好了，这里有一些例子蜡烛，我们刚刚谈到。
+Okay, here's a few examples of those candles that we just talked
+about.
+
+293
+00:21:23,290 --> 00:21:24,950
+首先，我们有一个内线一天。
+First up, we've got an inside day.
+
+294
+00:21:25,550 --> 00:21:29,710
+现在，这些经常发生当你得到一个强烈的信念蜡烛，
+Now, these often occur where you get a strong conviction candle,
+
+295
+00:21:29,830 --> 00:21:31,150
+所以是一个坚固的蜡烛。
+so a solid type candle.
+
+296
+00:21:31,950 --> 00:21:34,010
+然后第二天你就会得到合并。
+You then get a consolidation the next day.
+
+297
+00:21:34,190 --> 00:21:39,040
+这就是市场向后拉，稍微休息一下，而这又从
+This is where the market pulls back, takes a little bit of a
+break and this again is moving from
+
+298
+00:21:39,040 --> 00:21:41,400
+不平衡向平衡发展。
+that imbalanced move to a balanced move.
+
+299
+00:21:42,010 --> 00:21:42,710
+然后市场
+The market then
+
+300
+00:21:44,150 --> 00:21:49,210
+合并公司，这样你就能卖点小生意赚点利润也有机会
+Consolidates, this way you get a little bit of selling, bit of
+profit take and also a chance to
+
+301
+00:21:49,210 --> 00:21:53,950
+如果预期这一动作会继续下去，则会累积更多长的时间。
+accumulate a few more longs if the expectation is for this move
+to continue.
+
+302
+00:21:54,770 --> 00:21:57,470
+一旦你得到休息的内日，所以第二天，
+Once you get the break of the inside day, so the following day,
+
+303
+00:21:58,700 --> 00:22:04,480
+当市场打破了蜡烛你然后寻找继续
+as the market breaks that candle you're then looking for that
+continuation and potentially another
+
+304
+00:22:04,480 --> 00:22:08,980
+日、趋势类型
+imbalanced day, trend type day that
+
+305
+00:22:09,630 --> 00:22:11,610
+创造另一个信仰蜡烛。
+creates another conviction candle higher.
+
+306
+00:22:12,590 --> 00:22:13,550
+以Doji为例
+In the case of the Doji,
+
+307
+00:22:14,670 --> 00:22:19,850
+道司的极端性就像我说的一样很重要你可能看到的是一招
+Doji is at an extreme as I said, they're very important and what
+you're likely to see is a move
+
+308
+00:22:19,850 --> 00:22:20,190
+高点。
+higher.
+
+309
+00:22:21,190 --> 00:22:23,190
+Doji 表示完成决定
+Doji which shows that completing decision
+
+310
+00:22:23,880 --> 00:22:29,100
+一旦市场开始下滑特别是一旦市场开始向下移动
+And then once the market starts to move lower, particularly once
+it starts moving into that lower
+
+311
+00:22:29,100 --> 00:22:32,980
+杜吉的一部分，然后你期待进一步向下移动。
+part of the doji, then you're then expecting to move further
+down.
+
+312
+00:22:33,870 --> 00:22:38,010
+左边的K线又是玛拉布索
+On the candlestick on the left, again, that would be a Marabuzo.
+
+313
+00:22:38,130 --> 00:22:44,160
+所以，那么高低的中点，我很抱歉，开放和接近的中间点将会是一个非常受人关注的
+So the midpoint of that high and low, I'm sorry, of that open and
+close would be a very well -watched
+
+314
+00:22:44,160 --> 00:22:46,960
+区域，并可能至少给您一个小弹跳。
+area and likely to give you at least a small bounce.
+
+315
+00:22:47,720 --> 00:22:54,240
+终于你终于拿到了拒绝蜡烛这个例子里有个漂亮的
+Now finally you've got the rejection candle and this in this
+example is a pretty
+
+316
+00:22:54,240 --> 00:22:58,320
+最完美的锤子，你只能低一点
+much perfect hammer. So what you have is you have a move lower.
+
+317
+00:22:59,330 --> 00:23:00,170
+再低一点定罪
+Again, conviction lower.
+
+318
+00:23:01,300 --> 00:23:05,440
+再低一点完全被拒之门外你就会非常接近
+Another push lower that is completely rejected, you get a close
+with very,
+
+319
+00:23:05,440 --> 00:23:11,460
+所以大家在第二天卖掉
+very small body candles. So everyone selling that second day
+looking for that continuation of the
+
+320
+00:23:11,460 --> 00:23:13,120
+现在核心移动是短的。
+move is now core short.
+
+321
+00:23:13,770 --> 00:23:18,090
+当他们出来的时候，他们得买回他们的短裤这就是促使他们更上一层楼的原因
+As they get out they have to buy back their shorts and that's
+what creates the move higher.
+
+322
+00:23:24,130 --> 00:23:29,450
+现在把K线组合在一起往往更重要所以正是这种模式正在形成
+Now a combination of candlesticks is often more important so it's
+the pattern that's developing
+
+323
+00:23:29,450 --> 00:23:34,650
+而不是只是实际的蜡烛本身。
+rather than just the actual candle itself.
+
+324
+00:23:35,390 --> 00:23:37,810
+然后在这个例子中，我们首先研究拒绝模式。
+Then in this example first up we'll look at rejection patterns.
+
+325
+00:23:38,760 --> 00:23:40,220
+我们这里有的是
+What we've got here is
+
+326
+00:23:41,160 --> 00:23:45,980
+一个已经向上移动的市场，然后正在向上发展，但缓慢地发展。
+A market that has moved higher and is then building higher but a
+little bit more slowly.
+
+327
+00:23:46,260 --> 00:23:48,740
+你看到蜡烛收得不多了
+You're seeing that the candles are not really gaining much.
+
+328
+00:23:49,220 --> 00:23:53,460
+蜡烛上越是越是多根根根市场越上扬举个例子
+You're getting more and more wicks on the candles as the market
+moves higher in the example on the
+
+329
+00:23:53,460 --> 00:23:53,640
+左转。
+left.
+
+330
+00:23:54,380 --> 00:23:58,650
+然后，你得到一点点合并与大母鸡。
+You then get a bit of consolidation with a large wick.
+
+331
+00:23:58,930 --> 00:24:00,770
+这是完全拒绝的蜡烛
+This is a complete rejection candle.
+
+332
+00:24:01,050 --> 00:24:04,110
+流星也是摇摆反弹
+A shooting star is also a swing rebound.
+
+333
+00:24:04,410 --> 00:24:08,010
+当市场开放时，就会发生回弹，
+A swing rebound occurs where the market opens,
+
+334
+00:24:09,860 --> 00:24:14,080
+向上移动以打破以前的高，如果你看到秋千反弹向上，
+moves higher to break previous high if you look at the swing
+rebound to the upside,
+
+335
+00:24:14,840 --> 00:24:21,080
+前一高位间断符，然后在前一日的范围之内和以下关闭
+breaks the previous high and then closes back within the previous
+day's range and below the
+
+336
+00:24:21,080 --> 00:24:22,220
+前天已经接近了
+previous day's close.
+
+337
+00:24:23,100 --> 00:24:28,900
+在这个例子中，我们也有回弹，因为我们在前一天的
+So in this example we have got a swing rebound as well because we
+closed below the previous day's
+
+338
+00:24:28,900 --> 00:24:29,080
+关闭。
+close.
+
+339
+00:24:29,780 --> 00:24:35,180
+在打破了高点之后，你接下来的期望是，由于买家失败了，
+After breaking the high. And then your next expectation is that
+as the buyers have failed,
+
+340
+00:24:35,380 --> 00:24:38,120
+卖掉我们之前已经说过的
+they get out, get that selling as we've already mentioned.
+
+341
+00:24:39,330 --> 00:24:41,910
+下一个例子是你得到双倍的顶部。
+Next example is you get a double top.
+
+342
+00:24:42,270 --> 00:24:45,680
+这就是市场以相同价格顶峰的地方。
+This is where the market tops out at the same price.
+
+343
+00:24:46,160 --> 00:24:50,400
+所以以前的抵抗维持了抵抗市场开始崩溃了
+So previous resistance maintains the resistance and the market
+starts to come off.
+
+344
+00:24:50,960 --> 00:24:56,360
+两种交易方式。你可以进入攻击性入口，然后进入
+Two ways of playing this trade. You can go for the aggressive
+entry and that will be to enter at the
+
+345
+00:24:56,360 --> 00:25:02,070
+上方高处。您可以对这种交易有一个相当严格的停止，但不能保证
+previous high. You can have a reasonably tight stop on this
+trade, but there is no guarantee that
+
+346
+00:25:02,070 --> 00:25:05,070
+交易会顺利的没有什么能证实你的交易
+the trade is going to work out. There's nothing confirming your
+trade.
+
+347
+00:25:05,350 --> 00:25:10,210
+你只是猜测上一个高点会保持抵抗
+You are just essentially guessing that the previous high will
+maintain resistance.
+
+348
+00:25:11,280 --> 00:25:14,460
+另一条是前天的低位打破了前段
+The other entry is as you break the previous day's low,
+
+349
+00:25:15,420 --> 00:25:20,780
+或者如果你有一个动作的顺序高一点，回撤，移动到双上，
+or if you have had a sequence of a move higher, a pullback, a
+move higher to double top,
+
+350
+00:25:21,000 --> 00:25:23,240
+然后你打破了低低的。
+and then you break that lower low.
+
+351
+00:25:24,520 --> 00:25:27,080
+这又是你对双层顶层的确认
+That, again, is your confirmation of the double top.
+
+352
+00:25:27,300 --> 00:25:32,720
+这使您有了条目，再次，您正在寻找返回初始移动位置的移动
+That gives you the entry and, again, you are looking for a move
+back towards where the initial move
+
+353
+00:25:32,720 --> 00:25:33,620
+开始于 。
+began from.
+
+354
+00:25:34,320 --> 00:25:36,940
+所以，再次，你看信念蜡烛下来。
+So, again, you look at that conviction candle down.
+
+355
+00:25:37,320 --> 00:25:41,960
+当这些长线意识到它们不再有效并退出贸易时，
+As those longs realize that they are no longer valid and get out
+of the trade,
+
+356
+00:25:42,760 --> 00:25:47,420
+开始更多的销售，再次，如我所说，一旦你得到确认中断，
+initiating more sales, again, like I said, once you get that
+confirmation break,
+
+357
+00:25:48,020 --> 00:25:51,400
+新的卖家会来以及长长的销售。
+new sellers are going to come in as well as the longs that are
+getting out.
+
+358
+00:25:55,670 --> 00:25:56,790
+好吧，你已经看到了一个拒绝。
+Okay, so you've seen a rejection.
+
+359
+00:25:57,650 --> 00:25:59,750
+你有什么继续模式？
+What have you got for a continuation pattern?
+
+360
+00:26:01,040 --> 00:26:04,780
+左边是竖起国旗
+What we've got on the left is the setting up of a flag.
+
+361
+00:26:05,220 --> 00:26:06,280
+所以，你已经有一个更高的移动，
+So you've had a move higher,
+
+362
+00:26:07,000 --> 00:26:10,000
+然后是若干个巩固日。
+followed by a couple of consolidation days.
+
+363
+00:26:10,120 --> 00:26:12,300
+天数并不重要。
+The number of days is not that important.
+
+364
+00:26:13,040 --> 00:26:15,600
+重要的是你有这种低潮趋势
+What's important is that you have this downtrend.
+
+365
+00:26:15,880 --> 00:26:20,490
+所以，你有一个非常明显的下降趋势市场正在向下移动稍微低一点。
+So you've got a very clear trend down as the market is drifting a
+little bit lower.
+
+366
+00:26:21,820 --> 00:26:24,060
+所以人们要赚一点利润
+So people are taking a little bit of profit.
+
+367
+00:26:24,710 --> 00:26:31,090
+然后，你需要看到，如果你想加入这一贸易，你需要看到的是，这一趋势的打破和近距离的突破
+What you then need to see if you are to get on this trade is a
+break of that trend and a close above
+
+368
+00:26:31,090 --> 00:26:33,010
+近距离很重要
+it. The close is very, very important.
+
+369
+00:26:33,990 --> 00:26:36,410
+现在，你的条目是在趋势线的断裂线上。
+Now your entry is on the break of the trend line.
+
+370
+00:26:37,230 --> 00:26:41,230
+你的停车位会低于之前最低的蜡烛的底部
+Your stop is going to be below the low of that previous lowest
+candle,
+
+371
+00:26:41,550 --> 00:26:42,750
+最后的红蜡烛
+so that final red candle.
+
+372
+00:26:43,590 --> 00:26:44,930
+在那里，你的停止是要去的。
+That's where your stop is going to be.
+
+373
+00:26:45,590 --> 00:26:49,010
+或者你的停车站会离趋势线很近
+Or your stop is going to be any close back below that trend line.
+
+374
+00:26:50,540 --> 00:26:56,060
+要看到续续续，你真正想要的是近高一点，然后你想打破它
+To see the continuation, what you really want is a close higher
+and you then want a break of that
+
+375
+00:26:56,060 --> 00:27:00,520
+将真正确认交易交易如果你得到前一个的中断
+previous high as well. That's going to really confirm the trade
+if you get the break of the previous
+
+376
+00:27:00,520 --> 00:27:04,640
+高高，因为这表明你已经有了一个新的更高的高，高
+high because that is showing that you've got a new higher high,
+higher
+
+377
+00:27:05,320 --> 00:27:08,020
+以顺序排列高，形成一个趋势 。
+highs in sequence, creates a trend.
+
+378
+00:27:08,560 --> 00:27:10,260
+这就是你想在国旗上看到的
+So that's what you're looking to see on a flag.
+
+379
+00:27:11,390 --> 00:27:14,430
+你国旗上的目标就是柱高
+Target on your flag is the height of the pole.
+
+380
+00:27:14,970 --> 00:27:20,890
+所以之前的距离向前移动在你开始向下向下点旗之前。
+So the distance of that whole previous move up before you began
+to flag to the downside.
+
+381
+00:27:22,540 --> 00:27:25,040
+这就是我们所看到的，继续的更高。
+And that's what we see there, that continuation higher.
+
+382
+00:27:27,100 --> 00:27:29,520
+接下来，你有一个双倍的内日内。
+Next up, you've got a double inside day.
+
+383
+00:27:30,160 --> 00:27:36,150
+所以，一个双日内，就是你有一个更高的动作，然后在另一个内部，两天一个。
+So a double inside day is whereby you have a move higher and then
+two days one within the other.
+
+384
+00:27:36,810 --> 00:27:40,990
+最小的，最近一天的休息让你进入。
+The break of the smallest, most recent day gives you your entry.
+
+385
+00:27:41,390 --> 00:27:44,670
+所以，你正在寻找买休息的高或低的蜡烛。
+So you're looking to buy on a break of the high or lower of that
+candle.
+
+386
+00:27:45,590 --> 00:27:47,770
+内日内双日数少于
+Double inside days are less of
+
+387
+00:27:48,610 --> 00:27:54,010
+一种确定性的延续模式，你可以看到它向下向下倾斜，可以看到它
+a definitive continuation pattern and you could see it break to
+the downside and that will see it
+
+388
+00:27:54,010 --> 00:27:59,830
+但通常你想要向母亲的蜡烛方向移动
+move lower. But generally you are looking for a move in the
+direction of the mother candle that
+
+389
+00:27:59,830 --> 00:28:00,130
+较大
+larger
+
+390
+00:28:02,300 --> 00:28:16,320
+然后，你将寻找
+You will then look for
+
+391
+00:28:16,320 --> 00:28:25,720
+a 高于和
+a higher and
+
+392
+00:28:25,720 --> 00:28:26,020
+高点。
+higher.
+
+393
+00:28:28,200 --> 00:28:30,360
+这就是你得到的，你看到了延续。
+That is what you get. You see that continuation.
+
+394
+00:28:34,780 --> 00:28:41,060
+好了，现在这是一个相当棘手的交易这些是一些失败类型交易
+Okay, now this is quite a tricky trade and these are some of the
+failure type trades that are quite
+
+395
+00:28:41,060 --> 00:28:46,670
+无法执行，因为您没有看到此例子中的国旗断裂 。
+tough to execute because you've not seen any break of the flag in
+this example.
+
+396
+00:28:47,170 --> 00:28:50,050
+所以没有人有时间不得不告诉你
+So no one's got long to necessarily tell you that
+
+397
+00:28:50,700 --> 00:28:54,440
+他们被困在一个位置上很可能逃出来
+they're stuck in a position and are likely to get out.
+
+398
+00:28:54,900 --> 00:28:58,140
+随着时间的推移国旗的漂移变慢了
+What happens is over time the flag drifts slower.
+
+399
+00:28:58,730 --> 00:29:02,830
+所以，更多的人在旗上买东西预先寻找突破。
+So, more people do buy in the flag preemptively looking for that
+break.
+
+400
+00:29:03,470 --> 00:29:08,110
+但是当它不来的时候你开始崩溃了你想看到一点音量来
+But when it doesn't come and you start to break down and you want
+to see a little bit of volume come
+
+401
+00:29:08,110 --> 00:29:10,070
+随着分解的继续。
+as the breakdown continues.
+
+402
+00:29:10,850 --> 00:29:15,430
+一旦你开始看到这一点，然后市场一般滚滚过头来，你得到这个势头冲洗。
+Once you start seeing that, then the market generally rolls over
+and you get this momentum flush.
+
+403
+00:29:16,600 --> 00:29:22,780
+和所有长长的时间一样和我们试图进入的先发制人的长的时间一样
+As all the longs, the preemptive longs that we're trying to get
+in for the break or hold on to their
+
+404
+00:29:22,780 --> 00:29:24,620
+他们从那移动的高度得到的长长
+longs that they'd had from that move higher.
+
+405
+00:29:25,610 --> 00:29:30,690
+出去，这经常发生在低于50%的旗杆。
+Get out. Often this happens below 50 % of the flagpole.
+
+406
+00:29:31,070 --> 00:29:37,770
+所以，任何国旗如果低于50% 你一般认为它不再是一面国旗
+So any flag that gets below 50 % you're generally thinking it is
+not for no longer a flag and
+
+407
+00:29:37,770 --> 00:29:42,450
+因此，这一贸易中的任何长线都有可能开始脱逃。
+therefore any longs that are still in that trade are likely to
+start getting out.
+
+408
+00:29:42,630 --> 00:29:49,000
+所以当当心后面的半个旗杆上的一个关键区域并且可以说明
+So watch out for the halfway back down the flagpole quite a key
+area and can be indicative of
+
+409
+00:29:49,000 --> 00:29:53,440
+这种滚轮和长线刚刚脱落因为他们
+this type of rollover and the longs just getting out because they
+
+410
+00:29:54,350 --> 00:29:58,630
+他们有太多的时间基本上，他们在哪里没有得到报酬他们持有他们的风险。
+They've had too long basically where they're not getting paid for
+holding their risk.
+
+411
+00:30:02,520 --> 00:30:06,500
+最后，如果你愿意的话，失败会稍稍好一点。
+Finally, a slightly better failure if you will,
+
+412
+00:30:06,880 --> 00:30:12,100
+因为它确实给了你一个机会去另一条路，赶上移动
+because what it does is it does give you the opportunity to go
+the other way, catch the move and at
+
+413
+00:30:12,100 --> 00:30:17,240
+最起码能赚回那些你可能损失的钱在最初的移动
+least make the money back that you're likely to have lost on that
+initial move of the break of the
+
+414
+00:30:17,240 --> 00:30:19,580
+。所以你会像任何国旗一样玩这个。
+flag. So you would play this like any flag.
+
+415
+00:30:19,880 --> 00:30:23,460
+最终，你不知道国旗不会工作直到它不工作。
+Ultimately, you don't know that the flag is not going to work
+until it doesn't.
+
+416
+00:30:23,780 --> 00:30:26,360
+所以，你进入的是在趋势线的断裂。
+So your entry is on the break of the trend line.
+
+417
+00:30:26,940 --> 00:30:33,300
+正如我以前说过的，你的停停站接近于趋势下或低于最近的低蜡烛下
+Your stop, as I've said before, is a close below the trend or
+Below that most recent low candle,
+
+418
+00:30:33,440 --> 00:30:36,500
+所以这是旗子断裂前最后的绿蜡烛
+so it's actually the last green candle before the break of the
+flag.
+
+419
+00:30:37,970 --> 00:30:43,030
+现在，你有一点点线索因为旗子断了，无法取出之前的
+Now, you got a little bit of clue because the flag broke and then
+couldn't take out the previous
+
+420
+00:30:43,030 --> 00:30:47,730
+高处，这立即让你对交易有点怀疑。
+high. That immediately starts giving you a little bit of doubt in
+the trade.
+
+421
+00:30:48,290 --> 00:30:54,190
+所以一旦它开始逆转回到那个趋势线，然后你得到一个可能的短，
+And so once it starts reversing back through that trend line, you
+then got a possible short and
+
+422
+00:30:54,300 --> 00:30:55,540
+你正在寻找逆向
+you're looking for the reversal.
+
+423
+00:30:56,300 --> 00:31:00,860
+这种贸易的好处在某种程度上是，因为国旗断了，
+The good thing with this trade in a way is because the flag has
+broken,
+
+424
+00:31:01,360 --> 00:31:05,700
+你确实有长线进入市场这些长线一般比较弱
+you have definitely got longs entering the market and those longs
+are generally weaker.
+
+425
+00:31:06,380 --> 00:31:12,640
+他们的动力长长，原因是他们是进入贸易中短期交易员，
+Reason being their momentum longs, they are the shorter term
+traders who are getting in
+
+426
+00:31:12,640 --> 00:31:16,260
+第二波高点的旗帜继续移动
+on the flag for that second wave higher, that continuation move.
+
+427
+00:31:16,950 --> 00:31:21,610
+这些人是当它开始向下冲包括我们自己时就会出来的人
+Those are the people who are going to get out as it starts to
+break back lower, including ourselves
+
+428
+00:31:21,610 --> 00:31:24,450
+他们曾看见那行业没有成功。
+who have seen the trade not work out.
+
+429
+00:31:24,650 --> 00:31:28,980
+它证明我们错了，但知道有其他人在那种情况下，
+It has proved us wrong. But knowing that there's other people in
+that situation,
+
+430
+00:31:29,440 --> 00:31:34,240
+这是记住其他参与者可能正在做的事情的关键所在。
+this is very key to remember what other participants are likely
+to have been doing,
+
+431
+00:31:34,240 --> 00:31:36,360
+他们可能处于什么位置？
+what positions they're likely to be in.
+
+432
+00:31:37,210 --> 00:31:38,290
+你知道他们长。
+You know that they're long.
+
+433
+00:31:39,270 --> 00:31:40,830
+所以他们就要逃出来了
+They're then therefore going to be getting out.
+
+434
+00:31:41,490 --> 00:31:43,110
+所以，你有一个潜力短。
+So you've got a potential short.
+
+435
+00:31:43,650 --> 00:31:49,380
+至少这能让你的钱还回来。如果没有，实际上可以做一个低得多的交易。
+This at least can get your money back. If not, actually produce a
+trade for a move much lower.
+
+436
+00:31:49,700 --> 00:31:55,490
+这就是你开始看到的。从这个星期里流出来，起初和之后。
+And that's what you start to see. This flush out of those week
+-alongs initially and then.
+
+437
+00:31:56,450 --> 00:32:02,360
+再一次，停止其他长长的长度开始短短的短裤，因为你看不到
+Again, the stopping out of the other longs and initiation of
+shorts as you are not seeing a
+
+438
+00:32:02,360 --> 00:32:07,740
+保持趋势，没有新的高点，你实际上正在得到一个较低的高点。
+continuation of the trend, no new high high and you're actually
+getting a lower high.
+
+439
+00:32:08,800 --> 00:32:14,960
+哦，对不起，低的比低的低，使用低的和低的。
+Oh, sorry, a lower low as opposed to a lower high, using a lower
+high and a lower.
+
+440
+00:32:15,810 --> 00:32:21,230
+这就是我们得到的。这或许是更易交易的断旗。
+So that's what we've got there. That is a perhaps more tradable
+failed break of a flag.
+
+441
+00:32:23,960 --> 00:32:25,960
+好吧，让我们来看看一些奖赏模式。
+Okay, let's look at some prize patterns. No.
+
+442
+00:32:26,880 --> 00:32:31,720
+当你在图表上看到这些时，它们不会像我画的那么精确。
+When you actually see these on charts, they're not going to be
+quite as exact as I'm going to draw.
+
+443
+00:32:31,840 --> 00:32:35,080
+我要绘制它的基本图案而不是K线台
+I'm going to draw the basic pattern of it as opposed to the
+candlesticks.
+
+444
+00:32:35,600 --> 00:32:40,120
+所以这是你试图寻找的东西的标志但是这些我们马上就能看到
+So it's an indication of what you're trying to look for, but
+these, as we'll see in a moment,
+
+445
+00:32:40,620 --> 00:32:44,980
+可能变得复杂得多不仅仅是一个头和肩膀，双层，
+can become a lot more complex than just simply a head and
+shoulders, a double top,
+
+446
+00:32:44,980 --> 00:32:49,780
+等等等等，所以我们一会儿再继续，但是目前，我们实际上会看
+et cetera. So we'll go on to that in a moment, but for the time
+being, we'll actually look at the
+
+447
+00:32:49,780 --> 00:32:54,770
+所以从头部和肩膀开始，我们要找的是
+pattern that you're looking for. So starting off with the head
+and shoulders, what we're looking for
+
+448
+00:32:54,770 --> 00:32:56,390
+是一个穆白，
+is a muppire,
+
+449
+00:32:57,100 --> 00:32:59,120
+然后你在这种举动中得到撤退（回撤）
+You then get a pullback in this move.
+
+450
+00:32:59,800 --> 00:33:02,040
+人们从中获利。
+That's where people are taking profit from this move up.
+
+451
+00:33:02,380 --> 00:33:07,360
+也许是从一个层次上产生的，但你看到一点点回撤，然后趋势
+Perhaps it's come from a level, but you're seeing a little bit of
+a pullback and then the trend
+
+452
+00:33:07,360 --> 00:33:10,820
+恢复高高一点，你得到一个新的高一点
+resuming higher again. You get a new high and
+
+453
+00:33:11,820 --> 00:33:19,170
+下一个低位的高度并不完全显著
+often a new high low. The height of the next low is not entirely
+significant
+
+454
+00:33:19,880 --> 00:33:24,880
+头部和肩膀都用不着太低
+to the head and shoulders. It doesn't have to be a high low.
+
+455
+00:33:25,600 --> 00:33:29,040
+也可以低一点肩膀还是有方向的
+It can be a lower low as well and you still get the heading
+shoulders pattern.
+
+456
+00:33:29,580 --> 00:33:31,880
+肩膀实际上就是从这里进来的
+Now this is where the heading shoulders actually comes in.
+
+457
+00:33:32,240 --> 00:33:35,030
+然后再换个动作失败了
+You then get another move up which fails.
+
+458
+00:33:35,830 --> 00:33:36,830
+我的意思是失败
+What I mean by fail,
+
+459
+00:33:37,580 --> 00:33:42,440
+要保持这一趋势，你就要高高低。
+for this to be a trend to continue, you would want higher highs
+and higher lows.
+
+460
+00:33:42,840 --> 00:33:46,800
+你再也不会升高了然后你就开始看到市场回落了
+You're not getting the next higher high and you then start seeing
+the market come back off.
+
+461
+00:33:47,180 --> 00:33:50,480
+你现在在想你在这里有头有肩
+You're now thinking in terms of you've got head and shoulders
+here.
+
+462
+00:33:51,690 --> 00:33:52,290
+你拥有的一切
+What you've got,
+
+463
+00:33:53,710 --> 00:33:55,220
+头，头，头
+shoulder number one, head,
+
+464
+00:33:56,190 --> 00:33:56,890
+第二号肩膀
+shoulder number two.
+
+465
+00:33:58,760 --> 00:34:01,930
+让我们想想人们在这种情形下在想什么。
+Let's have a little bit of a think about what people are thinking
+in this situation.
+
+466
+00:34:02,870 --> 00:34:04,670
+你这里的人多，人多
+You've got people long over here
+
+467
+00:34:05,450 --> 00:34:11,830
+第一次行动的人，你之后有很长的人移动两个人
+who, you know, got on the first move, you've then got people long
+on move two who perhaps
+
+468
+00:34:11,830 --> 00:34:15,650
+继续试图维持下去，以维持这一趋势。
+are staying in trying to hold on as well for a continuation of
+trend.
+
+469
+00:34:15,890 --> 00:34:20,010
+是啊，你必须接受趋势不会只是继续无限高。
+Yeah, you've got to accept that trends are not just going to
+continue indefinitely higher.
+
+470
+00:34:20,930 --> 00:34:23,390
+然后你有更多的人买下第三步
+And then you've got more people buying move three,
+
+471
+00:34:24,070 --> 00:34:28,130
+寻找这个趋势的延续寻找这个高点打破。
+looking for the continuation of the trend, looking for this high
+to get broken.
+
+472
+00:34:29,690 --> 00:34:35,670
+那么，这些人现在在想什么？如果我们再继续下去，我该从哪儿出去？
+So what are these people now thinking, where am I going to get
+out if we start coming off further?
+
+473
+00:34:36,150 --> 00:34:39,310
+所以，你最初的想法，我们将通过这个低，
+So you initial thoughts, we're going to be looking through this
+low,
+
+474
+00:34:40,790 --> 00:34:45,470
+也许通过这个低的，但也从头和肩膀和如何交易
+perhaps through this low, but also in terms of the head and
+shoulders and how you're going to trade
+
+475
+00:34:45,470 --> 00:34:47,310
+你正在看网线
+it, you're looking at the net line.
+
+476
+00:34:48,900 --> 00:34:55,340
+网线是最近两个低点的连接线，贸易的概念是
+Net line being the joint of the two most recent lows and the idea
+of the trade is
+
+477
+00:34:55,340 --> 00:35:00,040
+随着市场崩溃，当你通过网络线，这就是
+as the market comes off, as you get through the net line, that's
+where
+
+478
+00:35:00,930 --> 00:35:06,110
+你休息了，然后你又在寻找更低的延续
+You've got yourself on the break and then you're looking for a
+continuation lower.
+
+479
+00:35:06,610 --> 00:35:08,010
+你在哪里寻找它去？
+Where are you looking for it to go to?
+
+480
+00:35:08,880 --> 00:35:10,420
+你的目标目标在
+Well, your target on
+
+481
+00:35:12,940 --> 00:35:17,420
+头部和肩膀是头部从头部往下高的，
+your head and shoulders is the height from the head down
+
+482
+00:35:18,200 --> 00:35:21,280
+换到断层的颈绳上
+to the neckline added to the break.
+
+483
+00:35:21,960 --> 00:35:24,460
+所以，这给了你你的近似目标。
+So that gives you your approximate target.
+
+484
+00:35:24,740 --> 00:35:29,980
+与所有目标，我不认为这实际上意味着市场必须去准确数量
+With all targets, I don't actually take it to mean that the
+market has to go the exact number of
+
+485
+00:35:29,980 --> 00:35:36,640
+选择将它视为一个需要考虑的领域
+ticks that the target is. I prefer to look at it more as An area
+to be considering in
+
+486
+00:35:36,640 --> 00:35:41,780
+如果你有水平，请在这里说，仅仅高于你头部和肩膀的目标
+terms of, if you've got a level, say here, just above where the
+target of your head and shoulders
+
+487
+00:35:41,780 --> 00:35:43,960
+那就是我想出去的地方
+is, that's where I'd be looking to get out.
+
+488
+00:35:44,140 --> 00:35:46,640
+我可不会这么快就跑到头部和肩膀上
+I wouldn't be looking quick to go all the way to the head and
+shoulders.
+
+489
+00:35:47,420 --> 00:35:50,480
+目标，你在想这里下面
+Target, you're thinking in terms of down here,
+
+490
+00:35:51,240 --> 00:35:54,300
+人们可能要进来买点东西
+people may be coming in to buy for a little bit of a bounce
+there.
+
+491
+00:35:54,860 --> 00:35:56,060
+所以，这将是，
+So that's going to be,
+
+492
+00:35:57,250 --> 00:35:58,390
+这是
+that's
+
+493
+00:35:59,230 --> 00:36:03,870
+而不是绝对的精确目标
+going my target on the move like this, rather than the absolute
+precise target.
+
+494
+00:36:05,540 --> 00:36:10,360
+如果你错过了这段
+Another way of looking ahead and shoulders as well, if you do
+miss this entry here on
+
+495
+00:36:11,270 --> 00:36:15,710
+箭头，那么你要找的是可能向上移动
+the arrow, then what you're looking for is a potential move back
+up.
+
+496
+00:36:16,620 --> 00:36:19,720
+这又再次触动了网络攀登，然后往往变成抵抗。
+Hits the net climb once again. This does often then become
+resistance.
+
+497
+00:36:20,140 --> 00:36:23,380
+这就是趋势线成为抵抗力量而不是仅仅达到一个水平的地方
+So this is where a trend line becomes a resistance as opposed to
+just a level.
+
+498
+00:36:24,120 --> 00:36:26,700
+你撞上网络攀爬，这里又有一个入口
+You hit the net climb and you've got another entry here.
+
+499
+00:36:27,910 --> 00:36:29,370
+再低一点
+And a continuation lower.
+
+500
+00:36:30,190 --> 00:36:31,690
+现在，你在哪里停止这个交易？
+Now, where's your stop on this trade?
+
+501
+00:36:32,380 --> 00:36:33,800
+你有两种方法做它。
+You've got two ways of doing it.
+
+502
+00:36:35,020 --> 00:36:40,060
+你可以停靠在颈部上方关闭的蜡烛上
+You can either have a stop on a candle close above the neckline.
+
+503
+00:36:41,130 --> 00:36:46,090
+所以，你知道，我们开始看到这个移动回到更高的，然后你得到，
+So, you know, we start seeing this move back higher and you then
+get,
+
+504
+00:36:46,210 --> 00:36:48,770
+我们把两支箭都抹掉
+let's erase a couple of these arrows.
+
+505
+00:36:50,750 --> 00:36:56,230
+当你得到这个动作越高，而不是它从颈绳上反弹，你得到一个蜡烛，它移动
+So as you get this move higher, rather than it bounce from the
+neckline, you get a candle that moves
+
+506
+00:36:56,230 --> 00:36:56,590
+高点。
+higher.
+
+507
+00:36:59,270 --> 00:37:02,410
+并在这里接近。这是你离开的信号。
+And you get the close -up here. That's going to be your signal to
+exit.
+
+508
+00:37:03,090 --> 00:37:03,530
+或者，
+Alternatively,
+
+509
+00:37:04,470 --> 00:37:08,330
+保持右肩上方的停车位
+you keep your stop above the right shoulder.
+
+510
+00:37:09,170 --> 00:37:12,910
+现在，很明显，这可能会是一个很大的停止，取决于你正在看的时间框架。
+Now, obviously this could be quite a big stop, depending upon the
+time frame you're looking at.
+
+511
+00:37:13,330 --> 00:37:18,930
+但是如果头部和肩膀的格局是起作用的，那么你不应该看到回到了
+But if the head and shoulders pattern is to work, then you
+shouldn't be seeing a move back above the
+
+512
+00:37:18,930 --> 00:37:19,750
+右肩
+right shoulder.
+
+513
+00:37:20,470 --> 00:37:22,010
+所以这就是你如何玩头和肩膀。
+So that's how you play head and shoulders.
+
+514
+00:37:22,700 --> 00:37:26,060
+这两种模式都是逆向模式。
+These two patterns both are reversal patterns.
+
+515
+00:37:26,700 --> 00:37:29,380
+再来一次双顶
+So again, double top.
+
+516
+00:37:29,800 --> 00:37:33,100
+刚才我们给你们看了双层的蜡烛的样子
+We showed you a double top a little while ago in terms of how the
+candles look.
+
+517
+00:37:33,640 --> 00:37:37,710
+但基本上你要找的是向上移动，达到一个高，
+But essentially what you're looking for is a move up, hits a
+high,
+
+518
+00:37:38,580 --> 00:37:41,000
+回来后，我们这里可能会看到一些整合。
+comes back. We may see a bit of consolidation here.
+
+519
+00:37:41,680 --> 00:37:42,020
+再来一次
+Up again,
+
+520
+00:37:42,780 --> 00:37:44,680
+你撞到了同样的高
+you hit the same high and
+
+521
+00:37:45,910 --> 00:37:49,470
+现在，有两种方式来交换它。
+then come off. Now, there's two ways to trade this as well.
+
+522
+00:37:52,570 --> 00:37:55,770
+你得到的是你可以在紧靠的停留下做个交易
+What you've got is you can take a trade with a tight stop.
+
+523
+00:37:56,330 --> 00:38:02,360
+在上面先发制人但最终这不会是双层交易
+Up here and preempt it, but ultimately this isn't trading a
+double top.
+
+524
+00:38:02,600 --> 00:38:06,780
+这是交易水平，然后希望它成为双层顶层。
+This is trading a level and then hoping it becomes a double top.
+
+525
+00:38:07,300 --> 00:38:10,240
+因此，这里有一个有效的交易。
+So there is a valid trade here.
+
+526
+00:38:10,380 --> 00:38:12,780
+回到原来的水平
+Take the level as you come back to it.
+
+527
+00:38:13,720 --> 00:38:18,720
+当然，所有这一切都取决于我们如何接近水平，而这一点在接下来的少数几个国家将变得更加明确。
+Of course it all depends on how we approach level and this will
+become clearer in the next few
+
+528
+00:38:18,720 --> 00:38:19,540
+幻灯片也一样。
+slides as well.
+
+529
+00:38:20,580 --> 00:38:21,880
+但你回到了水平上，
+But you come back to the level,
+
+530
+00:38:22,570 --> 00:38:27,050
+你可以在水平上，你可以有一个紧停，比如说。
+you can get in on the level, you can have a tight stop say there
+for example.
+
+531
+00:38:27,720 --> 00:38:33,940
+几滴，取决于你的市场，你会知道什么是适当的停止，然后寻找
+A few ticks, depending upon your market, you will know what an
+appropriate stop is and then look for
+
+532
+00:38:33,940 --> 00:38:34,740
+市场即将上市
+the market to come up.
+
+533
+00:38:35,480 --> 00:38:41,710
+正确的，如果你愿意，输入在双顶上是返回下面
+The proper, if you will, entry on a double top is a move back
+below
+
+534
+00:38:41,710 --> 00:38:43,190
+这是最近这里的低点。
+this most recent low here.
+
+535
+00:38:44,130 --> 00:38:50,410
+一旦你把一根蜡烛关上这个低低的，然后你正在寻找继续下来
+Once you get a close of a candle below this low, Then you're
+looking for the continuation down
+
+536
+00:38:50,410 --> 00:38:54,850
+你的目标在双顶上是最近的低秋千。
+and your target on the double top is the most recent swing low.
+
+537
+00:38:55,410 --> 00:38:59,250
+所以，如果我们看到这样的一个动作在你看到移动前，你看到更高一点，
+So if we had seen a move like this before you saw the move
+higher,
+
+538
+00:38:59,650 --> 00:39:02,270
+这是你的目标右下方的这条路。
+this would be your target right the way down here.
+
+539
+00:39:02,730 --> 00:39:04,750
+所以它不一定有一个
+So it doesn't necessarily have a
+
+540
+00:39:06,270 --> 00:39:10,690
+以价格为基础的目标，如头部和肩膀。
+sort of price -based target as in the head and shoulders.
+
+541
+00:39:11,290 --> 00:39:14,230
+它更希望回到最近的低位摇摆。
+It more is looking for a move back to the most recent swing low.
+
+542
+00:39:14,630 --> 00:39:17,770
+但是，你也可以考虑一下，头和肩。
+However, you could like a head and shoulders also consider.
+
+543
+00:39:18,660 --> 00:39:22,080
+距离也与那里距离相当，并补充说，如果中断，
+That distance there as well and add that to the break will
+
+544
+00:39:23,600 --> 00:39:27,380
+少一点，所以我肩膀上肩膀上前双倍都是这样
+be a little bit less. So that's how I'd look at double top and
+ahead in shoulders.
+
+545
+00:39:28,100 --> 00:39:29,740
+你会再停在双层顶部
+You'll stop on the double top again.
+
+546
+00:39:30,670 --> 00:39:36,910
+你要么把车停在离这条线近一点的地方要么你把车停在这里
+You've either got your stop on a close back above this line here
+or you can have the
+
+547
+00:39:36,910 --> 00:39:38,870
+就在顶部上方
+stop right above the top.
+
+548
+00:39:40,430 --> 00:39:44,550
+很明显车站越大被击中的机会就越少但当然
+Obviously, the larger the stop, the less chance of it being hit,
+but of course,
+
+549
+00:39:44,730 --> 00:39:47,490
+如果你确实被击中了，那么这将是一个更大的损失。
+if you do get hit, then it's going to be a bigger loss.
+
+550
+00:39:47,950 --> 00:39:52,690
+所以拿这个做双上加双上特别当它是一个
+That's why there is some decent risk reward in taking this as a
+double top, particularly if it's a
+
+551
+00:39:52,690 --> 00:39:56,470
+特别是根据你到达那里的方式
+strong level, particularly based on the way that you get there as
+well.
+
+552
+00:39:56,890 --> 00:40:00,300
+所以要小心在双顶和头和肩上。
+So do watch out for that on the double tops and head and
+shoulders.
+
+553
+00:40:01,020 --> 00:40:06,220
+这就是逆向模式。让我们再向前看，看看一些延续性
+So that's reversal patterns. Let's have a little move on and have
+a look at some continuation
+
+554
+00:40:06,220 --> 00:40:11,580
+模式。是否所有都取决于您将选择哪种交易员，取决于什么最适合
+patterns. Does all depend on the type of trader that you're going
+to be as to what works best for
+
+555
+00:40:11,580 --> 00:40:11,780
+你，你... ... . 你...
+you.
+
+556
+00:40:12,460 --> 00:40:16,580
+现在旗帜，三角形，忏悔都有非常相似的特征
+Now flags, triangles, penance all have very similar
+characteristics.
+
+557
+00:40:17,380 --> 00:40:19,680
+这最终只是他们如何被画出来的例子
+It's ultimately just a case of how they're drawn.
+
+558
+00:40:20,540 --> 00:40:21,880
+但国旗是
+But a flag consists
+
+559
+00:40:22,920 --> 00:40:26,540
+这就是你冲动的动作
+of a flag pole. So that's your impulsive move higher.
+
+560
+00:40:27,410 --> 00:40:29,370
+然后市场就倒闭了
+You then get the market coming off.
+
+561
+00:40:32,810 --> 00:40:38,110
+现在，这里发生的事情是，你看到人们获利（止盈）
+It arranged downwards. Now, what's happening here is you're
+seeing people take profit,
+
+562
+00:40:38,530 --> 00:40:40,830
+市场正在巩固，
+the market is consolidating and
+
+563
+00:40:42,180 --> 00:40:46,120
+我们现在看能不能买到更多
+we're seeing now if we can get any more buying.
+
+564
+00:40:46,360 --> 00:40:48,740
+需要新的动力才能吸引更多的买家
+You need a new impetus to get more buyers up here.
+
+565
+00:40:48,820 --> 00:40:53,940
+记住，如果你一直买下来，你真的想买这个区域
+Remember, if you've been buying down here, are you really going
+to be wanting to buy in this area up
+
+566
+00:40:53,940 --> 00:40:54,200
+这里？
+here?
+
+567
+00:40:54,990 --> 00:40:57,790
+可能不会下一个买家要到哪里去？
+Possibly not. So where's the next buying going to come in?
+
+568
+00:40:58,190 --> 00:41:00,130
+也许这个新的动力，也许这个新消息，
+Perhaps this new impetus, perhaps this new news,
+
+569
+00:41:00,870 --> 00:41:03,810
+不管是什么你都在找延续
+whatever it is, You're looking for a continuation.
+
+570
+00:41:04,790 --> 00:41:09,630
+如果你打破了这条线，国旗的斜坡，那么你正在寻找一个更高级的延续。
+If you break this line, the slope of the flag, you're then
+looking for a continuation higher.
+
+571
+00:41:10,250 --> 00:41:12,450
+这就是你休息时间的入口
+That's where your entry is on the break.
+
+572
+00:41:13,210 --> 00:41:19,320
+也是为了帮忙，你希望看到休息时音量也增加，你停了
+To help out as well, you want to see volume increasing on the
+break as well and your stop is going
+
+573
+00:41:19,320 --> 00:41:21,100
+是在下面移动。
+to be a move back below.
+
+574
+00:41:22,380 --> 00:41:28,500
+国旗线下坡和趋势或低于最近的低点
+The flag line, the sort of downward slope and trend or
+alternatively below the most recent low.
+
+575
+00:41:28,940 --> 00:41:31,300
+你们两个停了，就目标而言
+There you two stops. In terms of target,
+
+576
+00:41:32,040 --> 00:41:38,050
+目标指在刹车上添加的旗杆的高度。
+your target is the height of the flag pole added onto the brake.
+
+577
+00:41:38,530 --> 00:41:39,110
+所以你，你
+So you
+
+578
+00:41:40,210 --> 00:41:42,290
+可在刹车上添加。
+can add that on over the brake.
+
+579
+00:41:42,770 --> 00:41:46,350
+正如我之前说过的，很明显，如果你在这里有一个水平，
+Gives you a target. As I said before, obviously if you've got a
+level here,
+
+580
+00:41:47,010 --> 00:41:51,530
+这就是你要找的而不是准确的目标
+that's what you're going to be looking for as opposed to the
+exact precise target.
+
+581
+00:41:51,970 --> 00:41:53,250
+我总是觉得情况就是这样
+I always feel that that is the case.
+
+582
+00:41:54,310 --> 00:41:58,270
+三角，非常相似的事情
+Triangles, very much the same kind of thing at
+
+583
+00:41:59,240 --> 00:42:03,910
+在旗杆顶部，你可以看到这种动作。
+the top of a flagpole and you then see this type of action.
+
+584
+00:42:05,550 --> 00:42:08,570
+三角形不太好我们再画一幅画吧
+That's not a particularly good triangle. Let's have another go at
+drawing that.
+
+585
+00:42:09,810 --> 00:42:11,610
+所以，你把它看作是一个延续，
+So you see it as a continuation,
+
+586
+00:42:15,340 --> 00:42:16,020
+好多了，我们走
+much better.
+
+587
+00:42:16,800 --> 00:42:21,240
+就是这样，你现在有的就是这种旗帜
+There we go. So what you have then is this type of flag.
+
+588
+00:42:22,460 --> 00:42:24,100
+可以说是三角形直肠
+Could be called a triangle, a pennant.
+
+589
+00:42:24,520 --> 00:42:27,980
+再说一次，你正在寻找突破向上继续。
+Again, you're looking for the break upwards for the continuation.
+
+590
+00:42:28,700 --> 00:42:33,330
+然而，这又给你们一个迹象，如果我们真的开始崩溃，
+However, this is then giving you an indication that if we do
+start breaking down,
+
+591
+00:42:33,810 --> 00:42:37,430
+然后，我们又有第二位行动了。
+then We have got another secondary move down.
+
+592
+00:42:37,670 --> 00:42:39,870
+所以，请睁大眼睛看好这一点。
+So do keep your eyes open for that.
+
+593
+00:42:40,110 --> 00:42:41,890
+三角形两边都移动
+You've got the move both way of triangles.
+
+594
+00:42:42,290 --> 00:42:46,990
+再说一次，你有国旗，但这是一个略微狡猾的交易实际建立。
+Again, you have with a flag, but it's a slightly trickier trade
+to actually establish.
+
+595
+00:42:47,890 --> 00:42:49,730
+如果你卖这么低
+If you sell this low,
+
+596
+00:42:50,430 --> 00:42:53,290
+最终你还不能站得住而且它会回来的
+ultimately you're not going to get on side enough and it's going
+to come back up.
+
+597
+00:42:53,350 --> 00:42:56,630
+你这样低价卖同样的低价卖
+You sell this low the same and you sell this low the same.
+
+598
+00:42:57,490 --> 00:43:02,930
+这是一个更狡猾的交易可以看到，而用三角形，你已经得到了趋势线在两个
+It's a trickier trade to see, whereas with a triangle, you've got
+the trend lines in both
+
+599
+00:43:02,930 --> 00:43:03,450
+方向。
+directions.
+
+600
+00:43:04,840 --> 00:43:07,660
+这样你就能从两方面得到交易。
+And so that gives you a trade in both ways.
+
+601
+00:43:08,390 --> 00:43:12,830
+如果这是继续交易，一些我没有用国旗指出，但这是
+If it is to be a continuation trade, something that I didn't
+point out with the flag, but this is
+
+602
+00:43:12,830 --> 00:43:13,790
+(a) 涉及两者，
+pertinent to both,
+
+603
+00:43:15,330 --> 00:43:19,250
+如果这些撤退队得到超过50%的回程（回撤）
+if these pullbacks get more than 50 % of the way back,
+
+604
+00:43:19,880 --> 00:43:22,780
+一般认为，它不会
+it is generally considered that it will not
+
+605
+00:43:23,500 --> 00:43:28,800
+旗帜实际上已经过去并用完。
+turn into a continuation trade and effectively the flag is over
+and done with.
+
+606
+00:43:29,300 --> 00:43:32,010
+所以，你不一定是调查它。
+So you won't necessarily be looking into it.
+
+607
+00:43:32,490 --> 00:43:35,270
+不论这是否完全属实，这有点武断。
+Whether this is entirely true, this is a little bit arbitrary.
+
+608
+00:43:37,260 --> 00:43:43,490
+我知道我用DAX交易很多我很喜欢看市场
+I do know I trade the DAX quite a lot and I'm quite a big fan of
+seeing a market
+
+609
+00:43:43,490 --> 00:43:45,470
+回撤到618号回收站
+pullback to the 618 retracement.
+
+610
+00:43:45,810 --> 00:43:52,010
+菲博纳契奇号是618号的返回618号，然后你看到继续（回撤）
+The Fibonacci is that is pullback to the 618 and you then see a
+continuation on
+
+611
+00:43:52,010 --> 00:43:58,390
+从那里。所以用你的市场来衡量它，但普遍共识是，如果
+from there. So gauge it by your market but the general consensus
+is if
+
+612
+00:43:58,390 --> 00:43:59,650
+50%的回报 50%
+it comes back 50 %
+
+613
+00:44:00,300 --> 00:44:02,000
+那么它就不再是交易了
+then it is no longer trade.
+
+614
+00:44:02,720 --> 00:44:05,980
+另外，如果我画这个三角形为你大一点一点，
+Also, if I draw this triangle a little bit bigger for you,
+
+615
+00:44:09,300 --> 00:44:11,280
+如果市场
+if the market
+
+616
+00:44:12,380 --> 00:44:18,040
+在三角形下下方的三分之二以上，再一次，它被视作交易
+gets more than two thirds of the way down the triangle, again, it
+is then deemed that the trade is
+
+617
+00:44:18,040 --> 00:44:21,140
+我们一旦过了这个关头
+not really on for a continuation. So once we get past this point,
+
+618
+00:44:21,960 --> 00:44:24,140
+你其实不是在寻找任何一种方式的突破。
+you're not actually looking for a break either way.
+
+619
+00:44:24,920 --> 00:44:30,120
+可能你现在正在寻找市场继续向更广阔的
+And potentially you are then looking for the market to just
+continue moving sideways into a larger
+
+620
+00:44:30,120 --> 00:44:31,400
+巩固阶段。
+consolidation phase.
+
+621
+00:44:38,540 --> 00:44:42,840
+对，这里有一些例子以及你如何看待这些交易。
+Right, here's some examples and how you'd actually look at
+trading them.
+
+622
+00:44:43,460 --> 00:44:47,380
+所以首先，我们到了这里，我们得到了国旗，
+So first up, we have got over here, we have got a flag,
+
+623
+00:44:47,600 --> 00:44:47,960
+排
+the
+
+624
+00:44:49,220 --> 00:44:52,160
+DAX 下方的旗帜示例。
+example of a flag to the downside in the DAX.
+
+625
+00:44:52,380 --> 00:44:57,380
+我们所看到的是，我们已经有一个移动从11583到22,
+What we've seen is we've had a move down from 11583 to 22,
+
+626
+00:44:57,380 --> 00:44:59,500
+所以，你已经得到了大约60秒的动作。
+so you've got around about a 60 tick move.
+
+627
+00:45:01,200 --> 00:45:03,420
+然后你就想进一步休息了
+You're then looking for a further break on that.
+
+628
+00:45:04,170 --> 00:45:08,450
+我们实际上在国旗上得到的是达不到目标
+What we've actually got on this flag is a fail to reach the
+target.
+
+629
+00:45:09,130 --> 00:45:11,690
+或许这就是你为什么看到这个快速上升的原因。
+And that is perhaps why you see this very quick move up.
+
+630
+00:45:11,830 --> 00:45:16,650
+一旦它被否决了在下面的这些低点，你得到一个非常快的移动回到上面。
+Once it's rejected down at these lows down here, you get a very
+quick move back up.
+
+631
+00:45:17,590 --> 00:45:19,370
+就像我说的，60滴滴目标。
+Like I say, 60 tick target.
+
+632
+00:45:20,220 --> 00:45:24,570
+大约三十多岁左右，我们打破了国旗
+We break the flag around about 30s.
+
+633
+00:45:26,060 --> 00:45:29,400
+我们确实看到量的增加，看看下面的体积。
+We do see the increased volume. Look at this volume building up
+down here.
+
+634
+00:45:31,930 --> 00:45:33,230
+休息时间也给你
+And you get the break. No.
+
+635
+00:45:34,410 --> 00:45:37,310
+这在交易上可能很难办到
+This could be quite a tricky one in terms of getting a trade on.
+
+636
+00:45:37,450 --> 00:45:42,810
+如果你不在蜡烛上，很快，你就会得到相当艰难的交易。
+If you weren't in on this candle straight away, very quick,
+you've then got quite a tough trade on.
+
+637
+00:45:43,190 --> 00:45:49,240
+你作为第二思想的第二思想是在这种低的状态下
+What you have got as a secondary thought is on the break of this
+low here and
+
+638
+00:45:49,990 --> 00:45:52,850
+靠近下面，你就能有机会卖了
+a close below it, you've then got the opportunity to have a sell.
+
+639
+00:45:53,530 --> 00:45:57,830
+是的，你有更大的风险你最终会在这里销售，
+Yes, you have got a bigger risk on it that you are ultimately
+going to be selling down here,
+
+640
+00:45:58,760 --> 00:46:05,910
+但您可以停止在11522区域上空停留，并寻找一个续
+but you can have you stop just above the 11522 area and look for
+a continuation a
+
+641
+00:46:05,910 --> 00:46:06,490
+再低一点
+little bit lower.
+
+642
+00:46:07,250 --> 00:46:10,270
+所以，正如我说的，它并没有完全成为目标。
+So as I say, it didn't quite make the target.
+
+643
+00:46:10,610 --> 00:46:12,950
+我们在那上面做了大约40滴
+We did about 40 ticks on that.
+
+644
+00:46:13,190 --> 00:46:15,150
+所以也永远要意识到这一点。
+So always be aware of that as well.
+
+645
+00:46:16,540 --> 00:46:18,060
+考虑缩小规模。
+Consider scaling. This could well,
+
+646
+00:46:19,090 --> 00:46:22,550
+这11488岁实际上相当不错。
+these 11488s are actually quite a good level.
+
+647
+00:46:22,890 --> 00:46:25,990
+我有一个例子，我们以前用过这个例子
+I've got an example. We used that example earlier on.
+
+648
+00:46:26,690 --> 00:46:30,810
+在演示文稿中，所以有1.1.48。
+In the presentation, so there's 1.1.48.
+
+649
+00:46:31,070 --> 00:46:33,890
+这是很好的水平所以它一直保持在那里
+It's very good level and that's why it held there.
+
+650
+00:46:34,370 --> 00:46:39,170
+你再次得到的是，正如我用头和肩膀指出的，你得到了一个再测试。
+What you've got again, as I pointed out with the head and
+shoulders, is you've got a retest.
+
+651
+00:46:39,710 --> 00:46:44,260
+我经常认为，再测试在某种意义上是更好的交易。
+Retests, I often think, are in a way the better trade.
+
+652
+00:46:44,800 --> 00:46:48,200
+你不一定是想让它继续下去并一直跑到目标
+You're not looking necessarily for it to continue and go all the
+way to the target.
+
+653
+00:46:48,700 --> 00:46:50,580
+你在找一点利润
+You're looking for a bit of profit to be taken.
+
+654
+00:46:51,430 --> 00:46:53,410
+多卖点东西进来
+A little bit of extra selling to come in.
+
+655
+00:46:53,590 --> 00:46:58,150
+所以在重新测试时，我只想找出下一个逻辑水平。
+So on the retests, I would just be looking for the next logical
+level.
+
+656
+00:46:58,650 --> 00:47:01,710
+所以，你将回过头往下看回到这个低。
+So you're going to be looking back down towards this low.
+
+657
+00:47:01,990 --> 00:47:07,170
+所以它们不会是巨大的交易，但是，你知道，你正在寻找10,15秒脱下来的
+So they're not going to be huge trades, but you know, you're
+looking 10, 15 ticks taken off that
+
+658
+00:47:07,170 --> 00:47:09,670
+重新测试，你得到两枪对它了。
+retest and you get two shots at it as well.
+
+659
+00:47:10,090 --> 00:47:12,350
+所以我就在那里寻找交易
+So that's where I'd be looking for trades.
+
+660
+00:47:13,260 --> 00:47:15,640
+正如我所说，在停止，进入，
+As I say, in terms of stops, entries,
+
+661
+00:47:17,360 --> 00:47:19,220
+这就是你的本意
+there's your intended
+
+662
+00:47:19,900 --> 00:47:22,780
+输入。 您的停止必须在上面。
+entry. Your stop is going to have to be up above.
+
+663
+00:47:23,650 --> 00:47:26,990
+这里显示你接近11550
+Here which puts you up towards around 11550.
+
+664
+00:47:27,170 --> 00:47:29,330
+所以，你正在采取大约20 滴答停止交易。
+So you're taking about a 20 tick stop on the trade.
+
+665
+00:47:30,280 --> 00:47:32,320
+但你有三比一的风险奖励
+But you have got a three to one risk reward.
+
+666
+00:47:32,440 --> 00:47:33,700
+你的目标是60
+Your target is 60.
+
+667
+00:47:35,260 --> 00:47:37,140
+正如我所说，这里是一个非常明确的层次。
+As I say, it's a very clear level there.
+
+668
+00:47:37,320 --> 00:47:39,180
+所以你的目标更可能是40
+So your target is more likely to be 40.
+
+669
+00:47:40,040 --> 00:47:41,880
+交易中还有2比1的风险奖励
+Still two to one risk reward on the trade.
+
+670
+00:47:42,440 --> 00:47:45,080
+并且你一直得到与你的音量连续体的支持。
+And you've been backed up by the volume continuum with you.
+
+671
+00:47:45,580 --> 00:47:48,080
+这就是你练习的基本旗帜
+So that's your basic flag in practice.
+
+672
+00:47:48,780 --> 00:47:51,200
+正如我所说，不一定总是去目标。
+As I say, doesn't necessarily always go to target.
+
+673
+00:47:51,880 --> 00:47:55,820
+继续说吧，我们这里的包包里有双层底。
+So moving on, we have got here a double bottom in the bund.
+
+674
+00:48:03,110 --> 00:48:06,230
+正如你所看到的，非常相似的图片，
+And as you see very much like the picture,
+
+675
+00:48:06,950 --> 00:48:10,470
+我们得到了一个低在这里，其次是另一个低。
+we got a low down here, followed by another low.
+
+676
+00:48:10,830 --> 00:48:16,540
+明显地拒绝它们到达的低点上面的蜡烛都长了根根
+Notice both candles have got big wicks on them, clearly rejecting
+the lows that they reach.
+
+677
+00:48:17,420 --> 00:48:18,520
+所以，我们已经见过两次了。
+So twice we've seen this.
+
+678
+00:48:19,930 --> 00:48:26,070
+正如我所说，当我早些时候说话时，你的风险交易更加严格。
+And as I say, when I was talking earlier, you've got the tighter
+risk trade.
+
+679
+00:48:26,490 --> 00:48:31,190
+更严格的风险交易就是在第二次低沉时买下这个低低点。
+The tighter risk trade is to have a go at buying this low on the
+second dip to it.
+
+680
+00:48:31,720 --> 00:48:35,900
+或者只是从低层走下去如果你看到它迅速下移到低层
+Or by just off the low, if you see this move down quickly into
+the low,
+
+681
+00:48:36,980 --> 00:48:42,070
+然后买82,3,4, 库存低于81。
+then buying 82s, 3s, 4s with a stock below 81.
+
+682
+00:48:42,590 --> 00:48:46,130
+所以也许股票可能只有78股
+So maybe a stock could be as little as 78s.
+
+683
+00:48:46,250 --> 00:48:47,870
+给自己三四滴
+Give yourself three, four ticks on that.
+
+684
+00:48:50,450 --> 00:48:52,410
+这样你就能早点入行
+And that gets you in nice and early for the trade.
+
+685
+00:48:53,170 --> 00:48:58,710
+很明显，你必须坐过相当一点点的虚无直到我们得到真正的交易。
+Obviously you've then got to sit through quite a bit of
+nothingness until we get the actual trade.
+
+686
+00:48:59,030 --> 00:49:01,910
+实际交易是买这根蜡烛
+And the actual trade is going to be buying this candle.
+
+687
+00:49:02,950 --> 00:49:05,170
+现在，这个计划已经很顺利了。
+Now, this has worked out very nicely.
+
+688
+00:49:05,930 --> 00:49:10,330
+你踩到了6302的刹车
+You've got the brake of the 6302s.
+
+689
+00:49:10,630 --> 00:49:13,190
+这边还有一次重新测试
+You've also got a retest over here.
+
+690
+00:49:13,530 --> 00:49:14,370
+这是理想的。
+That is ideal.
+
+691
+00:49:15,050 --> 00:49:19,770
+如果你不是第一次上马，第一次刹车，你有一个重新测试回来，
+If you're not in on this first move up, the first brake, you've
+got a retest back,
+
+692
+00:49:20,150 --> 00:49:21,490
+这是你进去的机会
+that's your chance to get in.
+
+693
+00:49:22,490 --> 00:49:26,810
+如果我进去了，我想把车停在下面
+If I'm getting in there, I'm looking to have my stop below this
+
+694
+00:49:28,770 --> 00:49:29,070
+高。
+high.
+
+695
+00:49:30,440 --> 00:49:34,780
+当然，为了接近，如果你在寻找关闭蜡烛的基础上，我会在下面寻找接近
+Certainly for a close, if you're looking on a closing candle
+basis, I'd be looking for a close below
+
+696
+00:49:34,780 --> 00:49:35,400
+这么高
+that high.
+
+697
+00:49:45,630 --> 00:49:50,870
+不一定是说移动的移动，所以我会寻找一个近
+It's not necessarily saying that the moves over, so I would be
+looking for a close below that
+
+698
+00:49:50,870 --> 00:49:51,050
+身高。
+height.
+
+699
+00:49:51,960 --> 00:49:53,880
+然后，你得到了继续。
+You have then got the continuation.
+
+700
+00:49:55,400 --> 00:49:56,100
+- 目标 - 正确，
+Target -wise,
+
+701
+00:49:57,100 --> 00:49:58,840
+这是你最近的摇摆高位
+here's your most recent swing high.
+
+702
+00:49:59,360 --> 00:50:04,330
+很明显，摇摆高的表情因为我们在双底线上最终到达了
+Obviously, the look of a swing high because we're on a double
+bottom which is eventually reached.
+
+703
+00:50:04,930 --> 00:50:10,190
+我确实喜欢寻找的另一件事情与一个双底底的完全无关
+Another thing that I do like to look for in this is not exactly
+anything to do with a double bottom
+
+704
+00:50:10,190 --> 00:50:11,890
+却能推动蜡烛
+but impulse candles.
+
+705
+00:50:12,550 --> 00:50:13,530
+所以这里的蜡烛
+So this candle here,
+
+706
+00:50:14,300 --> 00:50:15,880
+这个陡峭的红蜡烛
+this steep red candle,
+
+707
+00:50:17,110 --> 00:50:22,950
+第一次回到脉冲蜡烛的峰峰通常是一个地区
+tops of those candles, the first move back to the very peak of an
+impulse candle is often an area
+
+708
+00:50:22,950 --> 00:50:25,190
+在那里你会看到一点点的抵抗或支持。
+where you see a little bit of resistance or support.
+
+709
+00:50:25,870 --> 00:50:30,990
+所以，我本来会至少一直看着这个区域，如果你想缩小一点点
+So I would have been looking At least to this area, if you're
+looking to scale out of a little bit
+
+710
+00:50:30,990 --> 00:50:34,650
+这将是你第一个规模的目标
+of your trade, that's going to be the target for your first
+little bit of a scale.
+
+711
+00:50:35,250 --> 00:50:37,350
+否则，你的主要目标就在这里
+Otherwise, there's your main target.
+
+712
+00:50:38,540 --> 00:50:44,130
+所以即使你走大路，并且让你的车站在80年代以下的休息时间。
+So even if you take the big stop, And have your stop below 80s on
+the break of this.
+
+713
+00:50:44,630 --> 00:50:47,670
+再一次，你得到大约二比一的风险奖励。
+Once again, you're getting about a two to one risk award.
+
+714
+00:50:47,890 --> 00:50:52,590
+大约20到25滴答损失你得到46分
+You're getting 46 to the upside for around about a 20, 25 tick
+loss.
+
+715
+00:50:53,310 --> 00:50:58,250
+所以，这就是我看起来如何玩这些类型的价格模式到你的双底底，
+So that's how I'd look to be playing those types of price
+patterns to your double bottom,
+
+716
+00:50:58,650 --> 00:50:59,370
+双上方。
+double top.

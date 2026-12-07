@@ -1,0 +1,1651 @@
+1
+00:00:01,410 --> 00:00:04,860
+基础分析，第5天关键的事情。
+Fundamental analysis, day five key things.
+
+2
+00:00:05,200 --> 00:00:10,520
+首先，你需要一些宏观经济学的理解。
+Let's go through them. First up, you need a bit of a macro
+economics understanding.
+
+3
+00:00:11,770 --> 00:00:14,630
+我不会多谈这个的
+I'm not going to dwell too much on this.
+
+4
+00:00:15,510 --> 00:00:20,050
+但基本上，你需要了解的宏观经济的主要领域是GDP,
+But essentially, the main areas of macro economics that you need
+to understand are GDP,
+
+5
+00:00:21,980 --> 00:00:24,850
+失业和通货膨胀。
+employment or unemployment and inflation.
+
+6
+00:00:27,210 --> 00:00:29,110
+现在，国内生产总值是全部货物。
+Now GDP is total goods.
+
+7
+00:00:31,040 --> 00:00:35,420
+这种就业是不言自明的，通货膨胀是价格的上涨。
+This employment is self -explanatory. Inflation is the rise of
+prices.
+
+8
+00:00:36,510 --> 00:00:40,030
+现在，这是很好的如果你借钱，
+Now, this is good if you're borrowing money,
+
+9
+00:00:41,120 --> 00:00:43,280
+如此好的保护者。
+so good saver.
+
+10
+00:00:52,020 --> 00:00:52,660
+为什么？
+Why is this?
+
+11
+00:00:53,990 --> 00:01:00,310
+如果你是救世主，你还有一千元
+If you are a saver and you have $1,000 in the
+
+12
+00:01:00,310 --> 00:01:04,290
+银行，或银行的1 000英镑，如果通货膨胀正在上升，
+bank, or £1,000 in the bank, if inflation is going up,
+
+13
+00:01:04,490 --> 00:01:10,910
+今年或明年的1000英镑不会像现在这样多收买你
+this £1,000 this year or next year will not buy you as much as it
+does at the moment.
+
+14
+00:01:13,730 --> 00:01:17,270
+即使你赚了5%的利息
+What's happening is even if you are earning, say, 5 % interest,
+
+15
+00:01:18,720 --> 00:01:20,180
+你每年挣50美元
+you're earning $50 a year,
+
+16
+00:01:21,220 --> 00:01:23,320
+如果通货膨胀上升8,
+if inflation is rising at 8,
+
+17
+00:01:27,000 --> 00:01:30,260
+你实际上损失了30, 两者的区别。
+you're effectively losing 30, the difference between the two.
+
+18
+00:01:30,420 --> 00:01:31,900
+这就是你真正的通货膨胀
+So that's your real inflation.
+
+19
+00:01:32,720 --> 00:01:36,530
+因为一年后
+You're actually losing that. Because in a year's time,
+
+20
+00:01:37,210 --> 00:01:40,870
+8%的通货膨胀率意味着1
+what the inflation rate at 8 % means is that 1
+
+21
+00:01:42,390 --> 00:01:46,210
+明年1000磅会少买8%
+,000 pound is going to buy you 8 % less next year.
+
+22
+00:01:46,830 --> 00:01:49,370
+而借款人认为，这很好，因为
+Whereas for a borrower, this is good because
+
+23
+00:01:50,740 --> 00:01:57,390
+你的贷款金额会维持不变所以随着时间的推移你从理论上讲应该赚到的
+Your loan amount is going to stay the same, so over time what
+you're earning theoretically should
+
+24
+00:01:57,390 --> 00:02:02,300
+与通货膨胀和通货膨胀同时上升，因此，你偿还的数额实际上低于
+rise with inflation as well, and therefore the amount that you
+pay back is actually less compared to
+
+25
+00:02:02,300 --> 00:02:03,180
+你目前赚的钱
+what you're currently earning.
+
+26
+00:02:03,880 --> 00:02:07,230
+这就是你对经济学的一般看法。
+So that's your general idea of economics.
+
+27
+00:02:07,870 --> 00:02:14,470
+如果通货膨胀上升约2%左右，一般认为通货膨胀是相当好的。
+Inflation is generally seen as a reasonably good thing if it's
+rising around about 2%.
+
+28
+00:02:14,860 --> 00:02:16,400
+就业，
+Employment,
+
+29
+00:02:17,280 --> 00:02:19,260
+你所看到的是三种不同的类型。
+you're looking at three different types.
+
+30
+00:02:19,480 --> 00:02:20,180
+所以，你有结构，
+So you've got structural,
+
+31
+00:02:23,730 --> 00:02:24,910
+和
+frictional and
+
+32
+00:02:26,740 --> 00:02:27,280
+周期性。
+cyclical.
+
+33
+00:02:32,160 --> 00:02:35,780
+这些基本归结到结构上是你们的产业真的改变了
+And these basically come down to structure is if your industry
+actually changes.
+
+34
+00:02:36,500 --> 00:02:38,420
+例如，关闭地雷，
+So, for example, mines closing,
+
+35
+00:02:40,120 --> 00:02:43,560
+工业已经改变，失业来源于那里
+the industry has changed. That's where the unemployment comes
+from.
+
+36
+00:02:44,240 --> 00:02:46,340
+工作之间是互相调和的
+Frictional is when you're in between jobs.
+
+37
+00:02:46,600 --> 00:02:49,420
+少见的是你离开一个工作立即开始另一个工作
+It's rare that you just leave one job and start another one
+immediately.
+
+38
+00:02:50,340 --> 00:02:53,880
+周期性失业与商业周期有关。
+And then cyclical unemployment is to do with the business cycle.
+
+39
+00:02:54,840 --> 00:02:55,420
+所以最终
+So, ultimately,
+
+40
+00:02:56,440 --> 00:02:58,560
+宏观经济以供求为中心，
+macroeconomics is based around supply and demand,
+
+41
+00:02:59,470 --> 00:03:01,150
+货物在贵国的供应情况。
+supply for the goods in your country.
+
+42
+00:03:04,550 --> 00:03:07,850
+所以，货物的供应，需求，你创造的那些货物。
+So, supply of goods, demand for those goods that you create.
+
+43
+00:03:08,450 --> 00:03:10,550
+同时，劳动力的供应和需求也包括在内。
+Also, the supply and demand of labour as well.
+
+44
+00:03:12,300 --> 00:03:15,630
+一般来说 GDP在上升
+As a general rule, GDP going up,
+
+45
+00:03:17,370 --> 00:03:19,390
+就业将随之而来。
+employment will rise with it.
+
+46
+00:03:20,520 --> 00:03:25,340
+很明显当你思考的时候如果你在生产更多产品你需要更多人
+Quite obvious when you think about it, if more goods are being
+produced, you need more people to
+
+47
+00:03:25,340 --> 00:03:29,870
+因此，对就业的需求会增加，
+produce them, therefore demand for employment rises,
+
+48
+00:03:31,170 --> 00:03:36,110
+这样做可能会产生效果
+people will get more jobs. What this does potentially have the
+effect of doing though is
+
+49
+00:03:37,060 --> 00:03:43,260
+通货膨胀不断上升，因为随着更多的人挣更多的钱，他们就会花更多的钱去买那些
+Increasing inflation, because as more people earn more money,
+they then spend more money on those
+
+50
+00:03:43,260 --> 00:03:43,520
+货物。
+goods.
+
+51
+00:03:44,860 --> 00:03:48,740
+如果无法以需求的速度生产货物
+If the goods can't be produced as fast as the demand for them,
+
+52
+00:03:48,900 --> 00:03:50,560
+然后价格开始上涨。
+then the prices start to rise.
+
+53
+00:03:51,220 --> 00:03:53,160
+这就是你如何结束一个商业周期。
+And that's how you end up with a business cycle.
+
+54
+00:03:53,380 --> 00:03:56,170
+你最终会遇到这样的山峰和沟槽
+You end up with these sort of peaks and troughs.
+
+55
+00:03:56,610 --> 00:03:57,590
+归根到底，一般而言
+Ultimately, generally,
+
+56
+00:03:59,080 --> 00:04:01,430
+你走高了，这就是你的生产力
+you are moving higher. That's your productivity.
+
+57
+00:04:02,170 --> 00:04:07,510
+如果国家继续生产产品，是的，经济可能会过热。
+If the country is continuing to produce things, yes, the economy
+can get a bit overheated.
+
+58
+00:04:09,070 --> 00:04:13,130
+随着通货膨胀开始上升，当你得到这个回收，积累起来。
+As inflation starts to rise, as you get this pick up, this build
+up.
+
+59
+00:04:13,840 --> 00:04:17,740
+但是随着通货膨胀的上升公司的成本就会上升
+But as the inflation rises, it then pushes costs up for
+companies.
+
+60
+00:04:18,740 --> 00:04:21,460
+然后你开始看到就业下降因为他们在削减成本。
+You then start seeing employment fall because they're cutting
+costs.
+
+61
+00:04:21,760 --> 00:04:23,860
+这就是你眼中经济下滑的原因
+And that's how you see the economy dipping back down.
+
+62
+00:04:24,540 --> 00:04:28,360
+所以，你确实看到了这种商业循环，这种流动。
+So you do see this kind of business cycle, this flow.
+
+63
+00:04:29,260 --> 00:04:32,740
+随着时间的流逝，这是交易的关键
+As time goes by. And that is very key for trading.
+
+64
+00:04:33,040 --> 00:04:34,400
+这就是整个问题所在。
+And that is the whole point of this.
+
+65
+00:04:35,360 --> 00:04:39,380
+理解宏观经济是在哪里你实际上会得到一个交易。
+Understanding the macroeconomics is for where you're actually
+going to get a trade.
+
+66
+00:04:40,730 --> 00:04:43,380
+从经济数据来看，
+in terms of economic data,
+
+67
+00:04:44,670 --> 00:04:45,370
+不交易，不交易，不贸易，
+not trading, trading,
+
+68
+00:04:46,150 --> 00:04:47,650
+从经济数据来看，
+in terms of economic data,
+
+69
+00:04:48,710 --> 00:04:51,210
+您在商业周期中的位置非常重要。
+where you are in the business cycle is very important.
+
+70
+00:04:51,470 --> 00:04:54,670
+而且，你在哪里货币政策也是关键。
+Also, where you are for monetary policy is key as well.
+
+71
+00:04:54,850 --> 00:04:56,610
+记住那个商业周期
+So remember that business cycle.
+
+72
+00:04:58,670 --> 00:05:04,110
+以及两个关键领域的货币政策为何某些数字更重要。
+And monetary policy at the two key areas as to why certain
+figures will be more important.
+
+73
+00:05:04,590 --> 00:05:06,310
+美国的数字是
+US figures are
+
+74
+00:05:07,310 --> 00:05:10,190
+因为美国是最大的经济体。
+the most important because the US is the largest economy.
+
+75
+00:05:10,870 --> 00:05:12,250
+它影响到越来越多的人。
+It affects more and more people.
+
+76
+00:05:13,390 --> 00:05:17,150
+大多数市场都与美国进行某种程度的贸易。
+And most markets do some degree of trade with the US.
+
+77
+00:05:17,570 --> 00:05:19,250
+因此，美国的数字非常重要。
+So US figures are very important.
+
+78
+00:05:19,550 --> 00:05:21,490
+关键，非农场工资单（非农就业数据）
+Key ones, nonfarm payrolls,
+
+79
+00:05:22,990 --> 00:05:23,830
+零售销售，
+retail sales,
+
+80
+00:05:27,080 --> 00:05:29,000
+和你的通货膨胀消费者价格指数。
+and then your inflation CPI.
+
+81
+00:05:30,500 --> 00:05:36,020
+GDP数字。还有很多其它数字，但它们基本上都加入到这些
+GDP numbers. There's quite a lot of other numbers, but they are
+all essentially adding into those
+
+82
+00:05:36,020 --> 00:05:37,900
+数字，如你所知。
+numbers, as you already know.
+
+83
+00:05:39,070 --> 00:05:41,960
+一般也保留这些
+In general as well, keep these
+
+84
+00:05:42,780 --> 00:05:46,460
+或知道结果如何
+things in mind or know what the result
+
+85
+00:05:48,160 --> 00:05:51,480
+a 数字将对某些市场有用。
+of a figure is going to do for certain markets.
+
+86
+00:05:51,800 --> 00:05:52,860
+所以对股票有利吗？
+So is it good for stocks?
+
+87
+00:05:55,480 --> 00:05:56,520
+这对债券有利吗？
+Is it good for bonds,
+
+88
+00:05:58,550 --> 00:05:59,030
+货币，
+currency,
+
+89
+00:06:00,930 --> 00:06:01,590
+初级商品。
+commodities.
+
+90
+00:06:03,860 --> 00:06:06,000
+不同的数字将产生更大的变化。
+And varying figures will make a bigger difference.
+
+91
+00:06:06,400 --> 00:06:09,800
+比如说，股票跟通胀率不怎么像。
+So, for example, stocks don't follow the inflation rate that
+much.
+
+92
+00:06:10,020 --> 00:06:15,440
+它们将直接影响到货币政策，因为如果通货膨胀
+They will in times when it is going to directly affect monetary
+policy because if inflation is
+
+93
+00:06:15,440 --> 00:06:18,940
+许多政策可能越来越严格。
+rising, much policy is likely to become tighter.
+
+94
+00:06:19,440 --> 00:06:25,400
+因此，利率将上升。 因此，股票很可能开始产生效果或开始下降。
+So, interest rates will rise. So, stocks may well then start to
+have an effect or start to fall.
+
+95
+00:06:25,930 --> 00:06:30,270
+通货膨胀将对债券和货币产生更大程度的影响。
+Inflation is going to affect bonds and currencies to a much
+greater degree.
+
+96
+00:06:30,950 --> 00:06:31,710
+在就业方面，
+Whereas employment,
+
+97
+00:06:32,490 --> 00:06:38,670
+这对股票储备非常重要因为更多的人工作一般都有好处
+that's going to be very important for stocks because more people
+in jobs is generally good for
+
+98
+00:06:38,670 --> 00:06:42,850
+公司希望扩大并了解什么是重要的。
+companies wishing to expand and be very aware of what is
+important.
+
+99
+00:06:43,730 --> 00:06:47,790
+一般来说，对经济有利的东西对股票有利，
+As a general rule, things that are good for the economy are good
+for stocks,
+
+100
+00:06:48,430 --> 00:06:52,150
+对经济有利的东西通常对债券不利。
+things that are good for the economy are generally bad for bonds.
+
+101
+00:06:53,490 --> 00:06:55,930
+这基本上是个冒险游戏
+This is a risk play, basically.
+
+102
+00:06:57,600 --> 00:07:03,990
+随着事情的改善，你会承担更多的风险这样你就可以拥有股票而不是债券
+That as things improve, you will take more risks so you will own
+stocks rather than bonds,
+
+103
+00:07:04,290 --> 00:07:06,130
+基本上这就是剧本的理念。
+essentially that is the idea of the play.
+
+104
+00:07:07,030 --> 00:07:12,430
+现在，当它涉及到贸易，这是关键的事情，这就是你真正需要的
+Now, when it comes down to trading and this is the key thing,
+this is what you really need to be
+
+105
+00:07:12,430 --> 00:07:16,210
+想想，你打算如何交换这些经济数据发布？
+thinking about, is how are you going to trade these economic
+releases?
+
+106
+00:07:16,650 --> 00:07:17,390
+这么说你有号码了
+So you've got the number.
+
+107
+00:07:21,170 --> 00:07:25,190
+你需要为自己建立什么是什么会是一个外星？
+What you need to be establishing for yourself is what would be an
+outlier?
+
+108
+00:07:26,790 --> 00:07:29,290
+超出射程的...
+What would be out of range that would...
+
+109
+00:07:29,860 --> 00:07:31,580
+让你真正接受一个交易
+Get you to actually take on a trade.
+
+110
+00:07:31,980 --> 00:07:36,020
+所以这是第一件事。当你总结出来，什么是外星？
+So that's the first thing. When you'll sum it up, what will be an
+outlier?
+
+111
+00:07:36,200 --> 00:07:42,650
+所以说范围是非农用工资单上的，预计为200, 范围是（非农就业数据）
+So say the range is on nonfarm payrolls, it's expected at 200 and
+the range is
+
+112
+00:07:42,650 --> 00:07:45,530
+150至250。
+150 to 250.
+
+113
+00:07:46,490 --> 00:07:50,530
+如果你不在射程范围之外可能会造成一些动作因为没有人会想到
+And if you're outside the range, it's likely to create a bit of a
+move because no one is expecting
+
+114
+00:07:50,530 --> 00:07:56,170
+想想这个数字在达到创纪录水平方面做了些什么？
+it. Also, think about what the number has been doing in terms of
+are we at record levels?
+
+115
+00:07:59,850 --> 00:08:02,170
+是否有趋势开始？例如，
+Is there a trend beginning? So for example,
+
+116
+00:08:02,930 --> 00:08:07,870
+如果你开始看到GDP下降我们接近零，
+if you'd started seeing GDP fall and we're getting closer to
+zero,
+
+117
+00:08:08,430 --> 00:08:10,490
+那么，我们能否进入衰退？
+are we then possibly stepping into a recession?
+
+118
+00:08:10,870 --> 00:08:14,610
+看看实际的数字，这些数字过去是如何出来的。
+So look at the actual figure, how these numbers have come out in
+the past.
+
+119
+00:08:15,190 --> 00:08:17,730
+这很重要，把那些事记在心里
+That is very important. Get those things in your mind.
+
+120
+00:08:18,190 --> 00:08:20,930
+然后，当然，接下来的事情是市场结构。
+And then the next thing, of course, is market structure.
+
+121
+00:08:22,580 --> 00:08:24,790
+记住，市场结构如何？
+So remember that. How's the market structured?
+
+122
+00:08:25,190 --> 00:08:26,370
+如果你有
+If you've got a
+
+123
+00:08:27,220 --> 00:08:31,800
+市场已经产生了有点双重硬当我们下车，我们交易
+market that has Produced a bit of a double tough when we're
+coming off and we're trading around
+
+124
+00:08:31,800 --> 00:08:32,140
+在这里。
+here.
+
+125
+00:08:32,940 --> 00:08:36,520
+如果你得到一个对市场有好处的号码你会休息吗？
+If you get a number that is good for the market, are you going to
+get a break?
+
+126
+00:08:36,780 --> 00:08:38,540
+这会引发更高的动作吗？
+Is that going to initiate a move higher?
+
+127
+00:08:39,180 --> 00:08:41,220
+还要多少个数字？
+And also, what number has it got to be?
+
+128
+00:08:41,640 --> 00:08:44,460
+所以记住市场是如何结构的
+So keep that in mind how the market is structured.
+
+129
+00:08:44,960 --> 00:08:51,020
+如果市场或许在强劲的上扬，它更更多，也许你想要思考
+If the market is perhaps in a very strong up move, it is more
+that perhaps you want to be thinking
+
+130
+00:08:51,020 --> 00:08:53,160
+如何让这个动作继续下去。
+about what's going to get that move to continue.
+
+131
+00:08:53,420 --> 00:08:57,200
+你总是在看，有没有数字将得到一个延续？
+You're always looking at, is there a number that will get a
+continuation?
+
+132
+00:08:58,590 --> 00:09:01,530
+是否有一个数字会得到逆转？
+And is there a number that will get a reversal?
+
+133
+00:09:02,640 --> 00:09:09,070
+如果你看不到其中之一存在，那么也许你看不到逆转如果这个市场是
+If you don't see that one of those is there, so perhaps you don't
+see a reversal if this market is
+
+134
+00:09:09,070 --> 00:09:13,440
+趋势越高，那么这是一个问题有多大，
+trending higher, then it's a question of how big,
+
+135
+00:09:13,800 --> 00:09:17,620
+要让继续下去有多远
+how far out of line has it got to be to get that continuation
+going,
+
+136
+00:09:18,000 --> 00:09:19,880
+让你实际交换它。
+to get you to actually trade it.
+
+137
+00:09:20,530 --> 00:09:23,930
+所以接下来，你想看看你的实际计划。
+So next up, you want to be looking at your actual plan.
+
+138
+00:09:24,330 --> 00:09:25,910
+所以，你对每个数字的计划，
+So your plan for every figure,
+
+139
+00:09:27,240 --> 00:09:29,000
+你如何交换它？
+how you are going to trade it.
+
+140
+00:09:29,280 --> 00:09:30,180
+那你打算怎么办？
+So what are you going to do?
+
+141
+00:09:31,590 --> 00:09:35,570
+你将直视数字你首先得判断
+You're going to be looking straight at the number and you first
+got to judge,
+
+142
+00:09:36,090 --> 00:09:37,330
+够过分吗？
+is it out of line enough?
+
+143
+00:09:41,050 --> 00:09:44,910
+拥有你的射程并知道该怎么做如果它不是出轨。
+And have your range and also know what to do if it's not out of
+line.
+
+144
+00:09:45,250 --> 00:09:46,850
+是否也有交易呢？
+Is there a trade on that as well?
+
+145
+00:09:47,530 --> 00:09:53,950
+说你预期200,号码就来了
+So say you're expected at 200 and the number comes in
+
+146
+00:09:53,950 --> 00:09:54,910
+210岁。
+at 210.
+
+147
+00:09:57,180 --> 00:09:58,960
+这能创造出多少动作？
+How much of a move is this going to create?
+
+148
+00:09:59,280 --> 00:10:03,040
+说这是非农用工资单股票（非农就业数据）
+Say this is nonfarm payrolls and is in equities.
+
+149
+00:10:03,420 --> 00:10:08,960
+你将会看到一个向上移动然后实际上它不是那么大和向下移动反向
+Are you going to see a move up and then actually it's not that
+big and a move back down as opposed
+
+150
+00:10:08,960 --> 00:10:10,100
+如果这是310?
+to if this was 310?
+
+151
+00:10:11,520 --> 00:10:15,420
+你的期望是看到这样的交易退后继续
+Your expectation will be to see a trade a bit like this, pull
+back and continue.
+
+152
+00:10:16,380 --> 00:10:20,100
+然后，你将看到相反的210a
+Are you then going to see instead on the 210 a
+
+153
+00:10:20,980 --> 00:10:25,260
+移动，再高一点，
+move, a little bit more of a move higher,
+
+154
+00:10:27,010 --> 00:10:27,350
+回来
+come back.
+
+155
+00:10:28,390 --> 00:10:33,790
+失败率高，然后当你打破这里时，你寻找一个条目可以让数字返回到后面 。
+Failed high and then as you break here, you look for an entry
+actually to fade the number back.
+
+156
+00:10:34,130 --> 00:10:37,290
+所以这就是你必须想到的。如果10点出头，你打算怎么办？
+So that's what you've got to have in mind. What are you going to
+do if it comes out to 10?
+
+157
+00:10:37,530 --> 00:10:39,030
+如果310出局你会怎么做？
+What are you going to do if it comes out to 310?
+
+158
+00:10:39,800 --> 00:10:43,740
+注意这一点，从你对市场的期望来看，是否你将看到
+Be very aware of that in terms of what you expect the market to
+do, whether you're going to see
+
+159
+00:10:43,740 --> 00:10:48,640
+继续交易类型，后退和离开，或者你会看到一个淡化？
+continuation type trade, pull back and go, or are you going to
+see a fade?
+
+160
+00:10:50,150 --> 00:10:52,350
+接下来的事情是处决。
+Now the next thing is execution.
+
+161
+00:10:56,260 --> 00:10:58,160
+想想你到底要怎么打它
+Think about how exactly you're going to hit it.
+
+162
+00:10:58,500 --> 00:11:00,400
+你要去市场吗？
+Are you going to just hit market?
+
+163
+00:11:01,650 --> 00:11:06,570
+如果你愿意的话，你愿意打到市场中市场中任何一边的市场
+And if you are, How many prices are you willing to hit market
+either side of where the market's
+
+164
+00:11:06,570 --> 00:11:06,790
+交易吗？
+trading?
+
+165
+00:11:07,470 --> 00:11:08,450
+有多远？
+So how far?
+
+166
+00:11:12,010 --> 00:11:16,190
+再回到3.10的例子，市场的变化，比如说，
+Again, going back to example of 3.10, the market moves, say,
+
+167
+00:11:16,770 --> 00:11:18,710
+在你进入之前 10 美元的价格。
+10 prices before you can get in.
+
+168
+00:11:18,850 --> 00:11:22,870
+你还愿意在那里买吗？
+Are you still willing to buy it there? Do you think the move is
+going to continue enough?
+
+169
+00:11:23,330 --> 00:11:25,470
+还是等撤退？（回撤）
+Or are you going to wait for a pullback?
+
+170
+00:11:25,710 --> 00:11:27,310
+你会等待号码出来，
+Are you going to wait for the number to come out,
+
+171
+00:11:28,240 --> 00:11:28,620
+分析它，
+analyze it,
+
+172
+00:11:29,700 --> 00:11:31,880
+然后交换？（回撤）
+and then trade? So wait for that pullback.
+
+173
+00:11:34,340 --> 00:11:38,120
+研究数字后，你会知道它会不会撤退
+From studying the numbers, you're going to know whether it's
+likely to pull back.
+
+174
+00:11:38,360 --> 00:11:39,960
+看看数字的细微差别。
+So look at the nuances of numbers.
+
+175
+00:11:40,660 --> 00:11:41,340
+记下。
+Note down.
+
+176
+00:11:42,380 --> 00:11:44,180
+在每个数字上都作笔记。
+Take notes on every number.
+
+177
+00:11:44,650 --> 00:11:46,730
+记住，非常关键，记下笔记
+Remember that. Very key. Take your notes.
+
+178
+00:11:49,180 --> 00:11:54,780
+这样做可以让你回过头来找到一些细微的细微差别
+What this will do is allow you to then look back and you might be
+able to find nuances that actually
+
+179
+00:11:54,780 --> 00:11:58,000
+数字是什么不重要它总是遵循某种模式
+it doesn't matter what the number is. It always follows a certain
+pattern.
+
+180
+00:11:58,540 --> 00:12:01,920
+这么说吧，你有没有一个模式的剧本
+So that's going to tell you, do you have a pattern play on it.
+
+181
+00:12:04,780 --> 00:12:06,700
+想想看，想想你的游戏模式
+So think about that. Think about your pattern play.
+
+182
+00:12:06,980 --> 00:12:10,160
+有什么东西可以一直执行吗？
+Is there something there that you can consistently just execute?
+
+183
+00:12:11,020 --> 00:12:12,740
+还是有消逝？
+Or is there a fade on it?
+
+184
+00:12:13,160 --> 00:12:15,800
+如果有退步，它还要走多远？
+And if there is a fade, how far has it got to go?
+
+185
+00:12:16,060 --> 00:12:16,260
+再说一遍，
+Again,
+
+186
+00:12:17,380 --> 00:12:18,540
+关键是距离有多远
+it's all about how far.
+
+187
+00:12:19,670 --> 00:12:26,490
+如果您始终从你的笔记中注意到，S & P 移动 10 把手
+If you consistently, from your notes, notice that the S &P moves
+10 handles on
+
+188
+00:12:26,490 --> 00:12:28,090
+非农场工资单（非农就业数据）
+nonfarm payrolls.
+
+189
+00:12:29,760 --> 00:12:31,740
+这个数字还没那么远。
+And the number is not that far out.
+
+190
+00:12:32,040 --> 00:12:35,880
+如果你达到10,那么你已经拥有了消退的潜力。
+If you get to 10, then you've got the potential of a fade.
+
+191
+00:12:36,970 --> 00:12:41,970
+如果你有这种动作，请非常清楚自己的市场，知道数字。
+If you get that type of move. So be very aware of know your
+market and know the number as well.
+
+192
+00:12:42,350 --> 00:12:43,110
+什么太远了？
+What is too far?
+
+193
+00:12:44,100 --> 00:12:47,580
+市场已经走得太远了
+What or not necessarily too far? You can't ever say that the
+market has gone too far.
+
+194
+00:12:48,060 --> 00:12:53,080
+但是，什么是足以产生可能的淡化贸易？
+But what is far enough that is likely to then produce a possible
+fade trade?
+
+195
+00:12:53,760 --> 00:12:55,600
+所以要非常清楚这些事情。
+So be very aware of those things.
+
+196
+00:12:56,520 --> 00:12:57,340
+做笔记
+Make those notes.
+
+197
+00:12:58,560 --> 00:13:04,100
+记住数字变化的每个方面以及你的笔记要做的是
+Remember, every aspect of how figures change and also what your
+notes are going to do is it's going
+
+198
+00:13:04,100 --> 00:13:06,180
+来显示你对某些数字的受欢迎程度。
+to show you popularity of certain figures.
+
+199
+00:13:07,290 --> 00:13:11,380
+所以，当某个人需要更集中的舞台，
+So as a certain figure takes more centre stage,
+
+200
+00:13:12,020 --> 00:13:14,860
+然后，你就可以开始交易稍微更积极一点。
+you're then going to be able to start trading that a little bit
+more actively.
+
+201
+00:13:15,560 --> 00:13:20,200
+例如，住房现在对数字而言是一个很大的问题。
+For example, housing is now much of a muchness for a figure.
+
+202
+00:13:20,760 --> 00:13:26,120
+然而，2008年，当您面临金融危机时，住房数量是特别重要的。
+However, 2008, when you had the financial crisis, housing numbers
+were exceptionally important.
+
+203
+00:13:27,950 --> 00:13:28,390
+最后，
+So finally,
+
+204
+00:13:29,220 --> 00:13:32,820
+做同样的事情当它来到公司和
+Do the same thing when it comes down to company and
+
+205
+00:13:36,570 --> 00:13:37,350
+政府新闻。
+government news.
+
+206
+00:13:39,130 --> 00:13:40,930
+以你的公司新闻来说
+So in terms of your company news,
+
+207
+00:13:43,140 --> 00:13:44,720
+你将要看到的，你的收入。
+things that you're going to be looking at, your earnings.
+
+208
+00:13:48,780 --> 00:13:49,200
+现在记住
+Now remember,
+
+209
+00:13:50,130 --> 00:13:51,130
+你在找每股收益，
+you're looking for EPS,
+
+210
+00:13:52,150 --> 00:13:53,190
+你在找收入，
+you're looking for revenues,
+
+211
+00:13:54,840 --> 00:13:57,240
+并且你正在寻找任何类型的四年指导。
+and you're looking for any kind of four -year guidance.
+
+212
+00:13:57,720 --> 00:13:59,700
+它们是你将要寻找的三个领域
+They're the three areas that you're going to be looking for.
+
+213
+00:14:00,340 --> 00:14:17,540
+所以，
+so,
+
+214
+00:14:17,860 --> 00:14:26,560
+例如，
+for example,
+
+215
+00:14:27,870 --> 00:14:30,600
+如果你在看市场，你就会看市场。
+if you're looking at the market, you're going to be looking at
+the market. Tech companies are very
+
+216
+00:14:30,600 --> 00:14:30,800
+重点不明。
+unfocused.
+
+217
+00:14:31,720 --> 00:14:34,180
+他们将会是那些产生更大动作的人。
+They're going to be the ones that produce the bigger move.
+
+218
+00:14:34,440 --> 00:14:35,340
+所以，这是
+So it's
+
+219
+00:14:36,280 --> 00:14:37,200
+全部到部门，
+all down to sector,
+
+220
+00:14:39,090 --> 00:14:44,350
+如果你对某个部门有很多关注，那就是你想去的地方
+sex to focus. If you get a lot of focus on a certain sector, then
+that's where you want to be
+
+221
+00:14:44,350 --> 00:14:46,110
+你想看看这些公司
+trading. You want to be looking at those firms,
+
+222
+00:14:47,710 --> 00:14:49,750
+重回2008年的银行
+again, going back to 2008 banks.
+
+223
+00:14:52,330 --> 00:14:55,590
+汽车非常关键因为他们持有大量贷款
+And autos were very key because they held a lot of loans.
+
+224
+00:14:55,850 --> 00:15:02,250
+汽车公司也是一样。现在你看到的技术公司越来越多，所以他们有
+The auto companies did too. Whereas now you're seeing a lot more
+tech companies and so they have
+
+225
+00:15:02,250 --> 00:15:04,270
+焦点
+the focus in
+
+226
+00:15:05,430 --> 00:15:06,050
+数值 2017.
+2017.
+
+227
+00:15:07,270 --> 00:15:08,850
+几年来一直这样
+That's been the case for a couple of years.
+
+228
+00:15:09,930 --> 00:15:13,470
+确保你知道哪些部门是最重要的。
+Make sure you know what sectors are the most important.
+
+229
+00:15:13,810 --> 00:15:16,910
+同样，收入也没有在规定的时间出现。
+Again, the earnings do not come out at set time.
+
+230
+00:15:17,590 --> 00:15:22,570
+所以记下你的笔记，你的笔记会给你一个线索，会给你一点点
+So take your notes, your notes are going to give you a clue and
+that will give you a little bit of
+
+231
+00:15:22,570 --> 00:15:27,690
+当你在交易这些类型的东西时以额外速度来交换和它完全一样
+extra speed when you're trading these type of things and trade it
+exactly the same.
+
+232
+00:15:28,370 --> 00:15:28,790
+得到你的计划，
+Get your plan,
+
+233
+00:15:30,730 --> 00:15:32,450
+确切地知道你将如何执行，
+know exactly how you're going to execute,
+
+234
+00:15:35,240 --> 00:15:36,220
+在那里你期望得到出来。
+where you expect to get out.
+
+235
+00:15:36,930 --> 00:15:41,310
+或者你期望市场走多远以及什么能让你停下来
+Or how far you expect the market to go and what is going to give
+you a stop.
+
+236
+00:15:41,550 --> 00:15:43,950
+告诉你，现在是时候摆脱这种交易。
+What is going to tell you it is time to get out of that trade.
+
+237
+00:15:44,570 --> 00:15:48,630
+所以，当你在看公司新闻的时候，有些事情你想要思考。
+So, there are the things you want to be thinking about when
+you're looking at company news.
+
+238
+00:15:49,230 --> 00:15:50,270
+其它公司新闻
+Other company news,
+
+239
+00:15:51,610 --> 00:15:51,910
+并购和收购，
+M &A,
+
+240
+00:15:53,490 --> 00:15:55,130
+记得
+remember that the
+
+241
+00:15:57,740 --> 00:16:01,060
+购买股份的公司会增加。
+company being bought their shares will rise.
+
+242
+00:16:02,080 --> 00:16:03,100
+所以继续
+So keep
+
+243
+00:16:04,330 --> 00:16:08,570
+再说一遍大小总是关键
+that in mind. Again, size is always the key to this.
+
+244
+00:16:09,850 --> 00:16:12,190
+我给你展示了孟山都和买家的榜样
+I showed you the example of Monsanto and buyer.
+
+245
+00:16:12,570 --> 00:16:15,270
+购买一个非常，非常大的成分在DAX。
+Buy a very, very big component in the DAX.
+
+246
+00:16:15,790 --> 00:16:22,880
+所以这将对DAX产生巨大的影响而Monsanto, 并不是那么大的一部分
+So that's going to massively influence the DAX whereas Monsanto,
+not such a big component of the
+
+247
+00:16:23,110 --> 00:16:25,810
+S&P. 影响较小。
+S &P. So less impact there.
+
+248
+00:16:26,230 --> 00:16:26,410
+再说一遍，
+Again,
+
+249
+00:16:27,340 --> 00:16:29,040
+收购公司。
+the acquiring company.
+
+250
+00:16:31,940 --> 00:16:34,160
+他们的股份一般都会下降
+Their shares will generally fall.
+
+251
+00:16:36,480 --> 00:16:41,210
+也注意任何谣言和否认
+Watch out as well for any kind of rumors and denials.
+
+252
+00:16:41,830 --> 00:16:44,830
+这些领域总是可以进行潜在贸易的领域。
+These are always areas where you can have a potential trade.
+
+253
+00:16:45,390 --> 00:16:49,500
+现在，合并和收购新闻总是临时的。
+Now, M &A news is always going to be ad hoc.
+
+254
+00:16:49,780 --> 00:16:52,080
+记住，如果这是临时新闻
+Remember that. So if it's ad hoc news.
+
+255
+00:16:53,480 --> 00:16:58,200
+意思是，你不一定能够交易它只是，你不会知道
+It means that you are not necessarily going to be able to trade
+it just, you're not going to know
+
+256
+00:16:58,200 --> 00:17:02,340
+等它出来的时候你要很快了解你的市场
+when it's going to come out. So you've got to be very quick to
+know your market,
+
+257
+00:17:02,360 --> 00:17:06,260
+了解市场成分了解市场影响
+know the components of your market, and know the implications of
+that.
+
+258
+00:17:06,500 --> 00:17:09,420
+所以，因为这个临时的，了解你的市场。
+So because this ad hoc, know your market.
+
+259
+00:17:12,400 --> 00:17:15,640
+还要注意交易的转移
+And also watch out for that removal from an exchange.
+
+260
+00:17:16,320 --> 00:17:19,060
+我在FTSI给你展示了一个很好的例子
+I've showed you a great example of it in the FTSI,
+
+261
+00:17:20,920 --> 00:17:22,600
+如何影响最亲近的人。
+how it can affect the closest.
+
+262
+00:17:23,700 --> 00:17:26,060
+所以要小心从最后的清除。
+So do watch out for that removal from the close.
+
+263
+00:17:26,660 --> 00:17:30,220
+最后，我们讨论的是政府拍卖
+Now, last up, we were talking about government auctions.
+
+264
+00:17:31,350 --> 00:17:31,930
+快速提醒
+Quick reminder,
+
+265
+00:17:32,670 --> 00:17:38,750
+在政府拍卖会上你将会看到的主要剧本被卖进拍卖会因为人民
+the main play that you're going to see on a government auction is
+selling into it because the people
+
+266
+00:17:38,750 --> 00:17:42,470
+谁是拍卖的一部分将会得到这些债券。
+who are part of the auction are going to be getting these bonds.
+
+267
+00:17:43,170 --> 00:17:49,500
+因此，它们通过出售债券市场来对冲或预先进行对冲，
+Therefore, they hedge them or they pre -hedge them by selling the
+bond market that is
+
+268
+00:17:49,500 --> 00:17:50,120
+相关。
+relevant.
+
+269
+00:17:50,820 --> 00:17:53,980
+所以说意大利的BTP在拍卖前会卖掉
+So, say Italian BTPs will get sold prior to the auction.
+
+270
+00:17:54,700 --> 00:17:59,250
+如果卖的比他们本该卖的还多那你就会看到套期交易
+Then, if they've sold more than they should have, You will then
+see the hedging
+
+271
+00:18:00,010 --> 00:18:03,270
+由于位置不健全，杂乱无章而向另一方向流动。
+Hedging flow the other way as positions are unwound.
+
+272
+00:18:03,490 --> 00:18:05,790
+这是关键的事情，你想注意了拍卖。
+That's the key thing you want to be watching out for on auctions.
+
+273
+00:18:06,290 --> 00:18:07,910
+这就是给你机会的原因
+That's what's going to give you the opportunity.
+
+274
+00:18:08,690 --> 00:18:14,790
+价格交易你不一定会知道
+It is going to be very much based on how the price trades you're
+not necessarily going to know how
+
+275
+00:18:14,790 --> 00:18:20,290
+人们必须做很多套期保值或有多少他们实际上得到了拍卖。
+much hedging people have got to do or how much they've actually
+got of an auction.
+
+276
+00:18:20,970 --> 00:18:21,130
+现在
+Now,
+
+277
+00:18:21,920 --> 00:18:27,380
+大小，再次，是关键，如果这是一个非常小的拍卖或一个水龙头。
+size, again, is key if it's a very small auction or a tap.
+
+278
+00:18:28,480 --> 00:18:33,920
+TAP是他们拍卖重新保证债券已经了。
+TAP is where they are auctioning a re -assurance of a bond that
+is already out.
+
+279
+00:18:34,380 --> 00:18:35,560
+其影响力较小。
+These have less influence.
+
+280
+00:18:36,280 --> 00:18:39,240
+大型的，新的拍卖是那些我们正在关注的。
+Big sized, new auctions are the ones that we're watching out for.
+
+281
+00:18:39,960 --> 00:18:44,680
+现在，你想要注意的关键事情就是要掩护和尾巴
+Now, key things you want to be watching out for is bid to cover
+and your tail.
+
+282
+00:18:45,160 --> 00:18:47,280
+这两件事是最重要的如果你记得的话
+They're the two main things. Now, if you remember,
+
+283
+00:18:49,150 --> 00:18:51,230
+银行才是你想要的
+what you'd have is banks
+
+284
+00:18:52,010 --> 00:18:55,230
+将按不同产量提交投标，
+will submit their bids at different yields for
+
+285
+00:18:55,880 --> 00:18:58,790
+不管拍卖规模是多少
+whatever the auction size is.
+
+286
+00:18:59,620 --> 00:19:06,660
+一旦央行获得，或政府获得
+Once the central bank has got, or the government has got the
+amount of
+
+287
+00:19:07,440 --> 00:19:10,220
+出价是他们需要的然后他们就会有一个截断价格
+bids that they need, they will then have a cut -off price.
+
+288
+00:19:10,700 --> 00:19:17,020
+任何超过此截断价价位的投标者都得不到补偿但实际显示的是你的
+Anyone bidding above this cut -off price does not get filled, but
+what it does show is your
+
+289
+00:19:17,020 --> 00:19:23,440
+所以，如果你有，比如说，有200亿用于100亿的拍卖，
+bid to cover. So if you've, say, got 20 billion for a 10 billion
+auction,
+
+290
+00:19:24,500 --> 00:19:26,520
+然后，你有一个投标覆盖 2 到 1 。
+then you have a bid to cover of 2 to 1.
+
+291
+00:19:26,680 --> 00:19:30,500
+这显示了良好的需求，但尾巴是从这里来的。
+This is shown good demand. But this is where the tail comes in.
+
+292
+00:19:31,400 --> 00:19:35,890
+任何人谁没有得到填充构成尾巴的一部分。
+Anyone who doesn't get filled constitutes part of the tail.
+
+293
+00:19:36,050 --> 00:19:39,070
+所以，这就是离定居点的距离
+So that is the distance from the settlement
+
+294
+00:19:40,720 --> 00:19:44,300
+价格最高，出至出价最远。
+price and out to the furthest bid.
+
+295
+00:19:44,980 --> 00:19:49,620
+所以如果你看到人们实际上要求的产量要高很多，更高得多，那么它显示
+So if you're then seeing that people are actually asking much,
+much higher yields, then it shows a
+
+296
+00:19:49,620 --> 00:19:53,920
+有点缺乏信心，所以有两件关键事情你需要注意
+little bit of lack of confidence. So there are the two key things
+you want to be watching out for.
+
+297
+00:19:54,040 --> 00:19:54,240
+所以
+So
+
+298
+00:19:54,950 --> 00:19:58,010
+展示拍卖的力量
+that's going to show the strength of the auction.
+
+299
+00:19:59,090 --> 00:19:59,330
+还有
+And
+
+300
+00:20:00,310 --> 00:20:02,830
+同样，如果你看到一个非常低的投标覆盖，
+Likewise, if you see a very low bid to cover,
+
+301
+00:20:04,060 --> 00:20:10,200
+最终你可能会与一个未满额拍卖会提供大量弱点，然后你
+you could end up with an unfilled auction and that provides a
+great deal of weakness and you then
+
+302
+00:20:10,200 --> 00:20:15,280
+开始看到进一步下移，因为这表明对某个人的债券的需求很少
+start seeing a further move lower as that shows very little
+demand for the bonds of a certain
+
+303
+00:20:15,280 --> 00:20:15,640
+政府。
+government.
+
+304
+00:20:16,300 --> 00:20:19,520
+所以，这是关键的事情与任何这个宏观新闻。
+So that's the key thing with any of this macro news.
+
+305
+00:20:20,240 --> 00:20:24,080
+永远记住你的计划如何执行
+Always remember your plan exactly how you're going to execute.
+
+306
+00:20:24,940 --> 00:20:29,820
+这可以与个体行业分开但有一个计划，你将要做什么，
+This can be separate from individual trades, but have a plan
+exactly what you're going to do and
+
+307
+00:20:29,820 --> 00:20:31,480
+非常精确地执行它 。
+execute it very precisely.
+
+308
+00:20:32,160 --> 00:20:37,000
+这些机会会经常出现，所以你确实有很多机会练习。
+These opportunities will come up very regularly, so you do have a
+lot of chance to practice.
+
+309
+00:20:37,500 --> 00:20:43,300
+回到过去回到你做过的事回到你进去的地方出来的地方看看你能不能改进
+Go back over exactly what you did, where you got in, where you
+got out, and see if you can improve
+
+310
+00:20:43,300 --> 00:20:46,620
+所以这是宏观新闻的关键
+that in any way. So that's the key thing with the macro news.
+
+311
+00:20:48,060 --> 00:20:52,540
+做好准备，做好准备确切知道它会如何影响市场
+Just be ready, be very well prepared for it, and know exactly how
+it's going to influence the market
+
+312
+00:20:52,540 --> 00:20:53,140
+你交易。
+that you're trading.

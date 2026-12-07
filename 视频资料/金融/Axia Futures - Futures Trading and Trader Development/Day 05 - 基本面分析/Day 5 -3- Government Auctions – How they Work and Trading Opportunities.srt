@@ -1,0 +1,861 @@
+1
+00:00:00,390 --> 00:00:02,630
+政府债券拍卖，如何运作。
+Government bond auctions, how they work.
+
+2
+00:00:03,400 --> 00:00:08,620
+因此，在这个例子中，我要说，政府正试图卖出价值100亿的债券。
+So, in this example, I'm going to say government is trying to
+sell a 10 billion worth of a bond.
+
+3
+00:00:09,280 --> 00:00:13,860
+他们要做的是到银行去征求对这笔保证书的投标
+What they will do is they will go out to the banks and solicit
+bids for this bond.
+
+4
+00:00:14,420 --> 00:00:18,280
+投标将以一定产量的金额的形式提出。
+The bids will come in the form of an amount for a certain yield.
+
+5
+00:00:18,780 --> 00:00:21,500
+这样你就会得到一长长长长的
+So you'll then get a big long line of
+
+6
+00:00:23,110 --> 00:00:23,850
+出价。
+bids.
+
+7
+00:00:25,430 --> 00:00:27,990
+所以，你会得到一个投标一定的金额在
+So you'll get a bid for a certain amount at
+
+8
+00:00:28,930 --> 00:00:30,830
+沿着这条线的不同产量不同。
+various different yields along this line.
+
+9
+00:00:31,940 --> 00:00:36,040
+现在，政府的所作所为是，因为他们想要卖掉100亿美元，
+Now, what the government does is, because they want to sell $10
+billion,
+
+10
+00:00:36,500 --> 00:00:38,420
+一旦他们有价值100亿美元的出价
+once they've got $10 billion worth of bids,
+
+11
+00:00:39,190 --> 00:00:42,190
+他们可以说，对，我们在这里有一个禁产，
+they can say, right, we're going to have a cut -off here,
+
+12
+00:00:43,250 --> 00:00:46,110
+并说这个截断点 - 占2.7%。
+and say this cut -off is 2.7%.
+
+13
+00:00:46,110 --> 00:00:50,510
+任何出价低于2.7%的人都会拿到债券
+Anyone who's bid below 2.7 % gets their bonds,
+
+14
+00:00:51,150 --> 00:00:53,790
+所以所有这些银行都已经很长了
+so all of these banks are now long.
+
+15
+00:00:56,410 --> 00:01:02,490
+所有这些银行都得不到任何东西因为他们的收益率太高了
+And all of these banks don't get anything because they bid a
+yield that is too high for the
+
+16
+00:01:02,490 --> 00:01:04,350
+政府愿意卖掉它
+government to be willing to sell that.
+
+17
+00:01:04,550 --> 00:01:09,270
+这样他们就能拿下所有100亿任何低于2.7的物品
+So they can get all 10 billion away for anything under 2.7.
+
+18
+00:01:09,490 --> 00:01:10,410
+所以他们都拿到了债券
+So they all get their bonds.
+
+19
+00:01:12,210 --> 00:01:14,590
+这在交易方面意味着什么？
+Now, what does this mean in terms of trading?
+
+20
+00:01:15,390 --> 00:01:18,170
+所有的银行都已经很长了
+Well, all of these banks are now long.
+
+21
+00:01:18,530 --> 00:01:21,130
+所以他们需要做的是避免这种风险。
+So what they need to do is they need to hedge that risk.
+
+22
+00:01:21,710 --> 00:01:24,070
+经常发生的事情是进入拍卖。
+What will often happen is coming into the auction.
+
+23
+00:01:24,470 --> 00:01:26,310
+所以在拍卖真正定价之前
+So before the auction is actually priced,
+
+24
+00:01:27,110 --> 00:01:33,130
+所以，在他们真正知道这个数字会是什么之前，他们会有一个粗略的想法，
+So, before they actually know exactly what this number is going
+to be, they'll have a rough idea and
+
+25
+00:01:33,130 --> 00:01:38,250
+他们会想，对，我出价2.5, 所以我可能要拿到我想要的债券。
+they'll be thinking, right, I'm bidding 2.5, so I'm probably
+going to get the bonds that I want.
+
+26
+00:01:38,710 --> 00:01:44,790
+他们所做的是，因为他们知道他们会很长他们卖掉未来
+What they do is, because they know they're going to be long, is
+they sell the futures in
+
+27
+00:01:45,030 --> 00:01:50,970
+等他们已经预先隐藏了他们要准备的债券
+anticipation of being long so that they have already pre -hedged
+the bonds that they're going to
+
+28
+00:01:50,970 --> 00:01:51,130
+获取。
+get.
+
+29
+00:01:51,810 --> 00:01:55,830
+发生什么了，或者有贸易，银行是，
+What happens, or where there is a trade, Bank is,
+
+30
+00:01:56,170 --> 00:02:01,320
+虽然有两种交易，有一种交易，事实上，他们可能得不到它们，
+while there's two trades, there's a trade on the fact that they
+may not get them,
+
+31
+00:02:01,820 --> 00:02:08,140
+如果出于某种原因，实际上对这些债券的需求量巨大，而且它们的价格
+if for some reason, actually is a huge demand for these bonds and
+they price
+
+32
+00:02:08,140 --> 00:02:09,820
+以2.3点计。
+them at 2.3.
+
+33
+00:02:11,100 --> 00:02:16,300
+发生的情况是每个人谁的套住他们的2.5 认为他们要很长，
+What happens is everyone who's hedged their 2.5 thinking they're
+going to be long,
+
+34
+00:02:16,700 --> 00:02:21,530
+突然间，它只是短，他们缺少未来，所以他们不得不买他们备份，
+all of a sudden it's just short and they're short of futures so
+they have to buy them back up and
+
+35
+00:02:21,530 --> 00:02:23,010
+在那里你得到一个集会。
+that's where you get a rally out.
+
+36
+00:02:24,730 --> 00:02:31,030
+另外，你还得到了上层情况，套期保值流动将市场维持一段时间
+Also, you get the upper situation whereby the hedging flow holds
+the market down for a period
+
+37
+00:02:31,030 --> 00:02:33,210
+时间，但最终
+of time, but ultimately it's
+
+38
+00:02:33,870 --> 00:02:34,110
+人为的。
+artificial.
+
+39
+00:02:34,770 --> 00:02:37,870
+这只是套期保值流动，不再是长期流动。
+It is just hedging flow. It is no longer term flow.
+
+40
+00:02:38,700 --> 00:02:42,680
+不会再有任何继续的动作了。你可以看到，市场又回到了上来。
+There's not going to be any continuation move. So again, you see
+the market come back up.
+
+41
+00:02:43,000 --> 00:02:45,480
+这是拍卖的一般模式
+That's a general pattern on an auction.
+
+42
+00:02:46,150 --> 00:02:49,110
+现在，你确实得到了一些其他信息与拍卖。
+Now, you do get a bit of other information with an auction.
+
+43
+00:02:49,390 --> 00:02:51,550
+你得到的是你得到的投标覆盖。
+What you get is you get a bid to cover.
+
+44
+00:02:55,610 --> 00:03:00,030
+B2C,要覆盖的标价比率是
+B2C, what the bid to cover ratio is it's the amount
+
+45
+00:03:00,740 --> 00:03:04,980
+与他们想要出售的金额有关的债券投标
+of bonds bid for in relation to the amount they're trying to
+sell.
+
+46
+00:03:05,400 --> 00:03:07,940
+所以政府想卖掉，告诉他们100亿。
+So the government is trying to sell, tell them 10 billion.
+
+47
+00:03:08,480 --> 00:03:14,780
+如果他们得到200亿的债券标价，那么这就是所有这些标价的总数
+If they get bids of 20 billion for the bonds, so that's the total
+of all of these bids
+
+48
+00:03:14,780 --> 00:03:19,020
+沿着这条线，不管价值多少，因此，如果他们得到标价200亿，
+along the line, no matter what value, therefore, if they get bids
+for 20 billion,
+
+49
+00:03:19,660 --> 00:03:22,200
+然后，你有一个投标覆盖比例为2。
+then you've got a bid to cover ratio of two.
+
+50
+00:03:23,970 --> 00:03:29,610
+高溢价溢价比率通常意味着债券需求良好。
+High bid to cover ratio generally implies that there is good
+demand for the bonds.
+
+51
+00:03:30,230 --> 00:03:30,650
+不过
+However,
+
+52
+00:03:32,250 --> 00:03:35,250
+你带尾巴进来就变得棘手了
+where this becomes tricky is when you bring in a tail.
+
+53
+00:03:35,690 --> 00:03:40,410
+尾巴是距离平均投标覆盖，
+A tail is the distance from the average bid to cover,
+
+54
+00:03:40,810 --> 00:03:42,050
+抱歉平均出价
+or sorry, the average bid.
+
+55
+00:03:43,000 --> 00:03:46,320
+所以说平均出价是2.6
+So say the average bid is here 2.6.
+
+56
+00:03:47,310 --> 00:03:50,310
+这是距离最遥远的投标的距离
+It's the distance to the most distant bid.
+
+57
+00:03:52,270 --> 00:03:56,110
+所以如果尾尾尾是非常，非常长的，那么如果这是说
+So if the tail is very, very long, so if this was say
+
+58
+00:03:57,120 --> 00:04:00,460
+3.6,你会得到1%的尾巴。
+3.6, you would get a 1 % tail.
+
+59
+00:04:03,530 --> 00:04:07,270
+这意味着有很多人要求
+That implies that there's a lot of people asking for a
+
+60
+00:04:08,630 --> 00:04:10,270
+获得债券的收益率要高得多。
+much higher yield to take the bonds.
+
+61
+00:04:10,750 --> 00:04:17,190
+当你看到债券受到不利影响，意味着对债券的需求不大时，
+Where you see an adverse effect for the bonds implying that there
+is not a great deal of demand for
+
+62
+00:04:17,190 --> 00:04:21,530
+公债是你们看到的低价
+the government bonds is where you see a very low bid
+
+63
+00:04:22,180 --> 00:04:23,460
+覆盖和
+to cover and
+
+64
+00:04:24,210 --> 00:04:25,590
+一条高尾巴
+a high tail.
+
+65
+00:04:27,710 --> 00:04:29,850
+所以如果你看到这两个，低标覆盖，
+So if you see these two, low bid to cover,
+
+66
+00:04:31,710 --> 00:04:36,210
+高尾巴，这意味着很少有人愿意出价
+high tail, what this is implying is that there's very few people
+willing to bid.
+
+67
+00:04:37,450 --> 00:04:43,760
+但那些投标者实际上要求
+But also those who are bidding are actually asking for a very
+
+68
+00:04:43,760 --> 00:04:45,100
+高额债券，
+high amount of bonds,
+
+69
+00:04:46,110 --> 00:04:47,850
+所以为什么你有这么大的尾巴
+hence why you've got this large tail.
+
+70
+00:04:48,510 --> 00:04:52,650
+因此，这基本上意味着对保证书的需求非常有限。
+So that basically implies that demand for the bond is very
+limited.
+
+71
+00:04:53,390 --> 00:04:55,950
+这会敲敲敲敲击效果的设置
+This has the knock on effect of putting
+
+72
+00:04:57,210 --> 00:05:02,770
+流入市场时，对这些债券的需求较低，因此这些债券被出售。
+a flow into the market that demand is low for those bonds and
+therefore those bonds get sold.
+
+73
+00:05:03,450 --> 00:05:06,510
+这反过来又提高了产量，因此下一次拍卖
+That in turn increases the yield and so the next auction
+
+74
+00:05:08,360 --> 00:05:13,500
+更远的投标者可以在这个3.6区得到他们的补给
+Those people bidding further away up at this 3.6 area can get
+their fill.
+
+75
+00:05:14,120 --> 00:05:20,680
+最终，关键取走的真正是银行接受债券的银行
+Ultimately, the key takeaway really is that the banks taking the
+bonds will
+
+76
+00:05:20,680 --> 00:05:21,100
+长。
+be long.
+
+77
+00:05:22,500 --> 00:05:28,520
+于是他们就会对冲拍卖然后拍卖结束时流动就会逆转
+And so they will hedge into the auction, and then that flow is
+reversed at the end of the auction.
+
+78
+00:05:28,860 --> 00:05:30,300
+这就是总的模式。
+That is the general pattern.
+
+79
+00:05:31,040 --> 00:05:37,260
+当然，困难是用价格阶梯来衡量，而不是没有具体的时间。
+The difficulty, of course, is gauging it on a price ladder,
+rather that there's not a specific time
+
+80
+00:05:37,260 --> 00:05:39,960
+你不知道拍卖什么时候要定价
+you don't know when the auction's going to be priced.
+
+81
+00:05:40,540 --> 00:05:46,420
+所以最终你只需要看梯子，看情况，看市场如何发展
+So ultimately you've just got to watch the ladder, watch what
+happens, and see how the market comes
+
+82
+00:05:46,420 --> 00:05:47,340
+拍卖结束后
+out of the auction.
+
+83
+00:05:49,190 --> 00:05:50,190
+让我们继续前进吧。
+So let's move on.
+
+84
+00:05:51,270 --> 00:05:55,470
+这是我提到的这个常见模式，我用法国的拍卖来做这个例子。
+Here's that common pattern that I've spoken about, and I'm using
+French auctions in this example.
+
+85
+00:05:55,730 --> 00:06:01,460
+我之所以使用法国拍卖会是因为每个月的开始，我相信
+The reason I use a French auction is at the beginning of each
+month, I believe the first Thursday of
+
+86
+00:06:01,460 --> 00:06:01,920
+每个月
+every month,
+
+87
+00:06:02,750 --> 00:06:05,570
+法国拍卖了大量债券。
+France auctions a large number of bonds.
+
+88
+00:06:05,890 --> 00:06:08,290
+它们在不同产量之间做这些事。
+They do them across various different yields.
+
+89
+00:06:08,890 --> 00:06:11,210
+所以，你得到了很多债券被拍卖的所有一次。
+So you get a lot of bonds getting auctioned all at once.
+
+90
+00:06:11,770 --> 00:06:14,430
+所以，你得到了很多套期保值流动流入市场。
+So you get a lot of hedging flow coming into the market.
+
+91
+00:06:15,120 --> 00:06:18,960
+这就是为什么你看到这个大上升的音量
+This is why you see this big pick up in volume as
+
+92
+00:06:20,160 --> 00:06:23,140
+流动流入市场，然后倒转
+the flow comes into the market. It is then reversed.
+
+93
+00:06:23,300 --> 00:06:27,420
+你从这些例子中看到了非常非常非常的好的，你得到的移动，
+You've seen it very, very nicely on these examples that you get
+the move down,
+
+94
+00:06:27,740 --> 00:06:28,440
+特别特别特别特别
+particularly
+
+95
+00:06:29,540 --> 00:06:31,780
+11月和12月，
+In November and December,
+
+96
+00:06:32,660 --> 00:06:39,320
+一月份的套期保值流并不是那么低迷你刚刚得到了直线移动。
+the hedging flow is not so much to the downside in January and
+you just got the move straight up.
+
+97
+00:06:40,190 --> 00:06:43,090
+这本可以有多种因素。
+This could have been a variety of factors.
+
+98
+00:06:43,370 --> 00:06:46,880
+这可能就是人们
+This could be the possibility that people
+
+99
+00:06:47,760 --> 00:06:54,560
+拍卖时没有他们预期的田地，所以他们翻了身，
+didn't get the fields that they expected on the auction and so
+then they over hedged themselves and
+
+100
+00:06:54,560 --> 00:06:55,420
+他们得冲高一点
+they had to rush higher.
+
+101
+00:06:59,140 --> 00:07:05,980
+本来可以发生的事情是你得到的下降下降来来，然后市场转过身来
+What could have happened is you get the drop down that comes and
+then the market turns around on
+
+102
+00:07:05,980 --> 00:07:13,090
+事实上，必须扭转推动市场下滑的资金流动，因为它是人为的。
+the fact that the flow that has pushed the market down has to be
+reversed because it is artificial.
+
+103
+00:07:25,480 --> 00:07:26,860
+好吧，这就是法国拍卖会
+Okay, so this is the French auction.
+
+104
+00:07:27,600 --> 00:07:31,640
+我以略微快的速度播放，因为它是一个相当长的过程经历。
+I'm playing this at a slightly faster speed because it is quite a
+long process that goes through.
+
+105
+00:07:32,480 --> 00:07:36,700
+我们目前看到的是燕麦脱落了所以你的燕麦在右下角
+What we've seen so far is the oats have come off, so your oats in
+the bottom right corner,
+
+106
+00:07:37,340 --> 00:07:38,560
+将左边的梯子捆起来。
+buns the ladder on the left.
+
+107
+00:07:39,750 --> 00:07:40,370
+燕麦脱落了
+Oats have come off.
+
+108
+00:07:41,470 --> 00:07:45,830
+记得包包不需要脱下来
+It's dragged the bundler. Remember the bundt doesn't necessarily
+need to be coming off, but it's
+
+109
+00:07:45,830 --> 00:07:47,550
+顺着燕麦的移动拖下来了
+dragged down by the movement in the oat.
+
+110
+00:07:47,810 --> 00:07:49,490
+我们现在看到包子得到投标的回调。
+We're now seeing the bundt getting bid back up.
+
+111
+00:07:49,690 --> 00:07:51,790
+这就是我们交易员进入的原因
+This is how why our trader has entered.
+
+112
+00:07:52,670 --> 00:07:57,590
+你可以看到这35个区域周围的体积
+Got along the bundt. You can see that little pick up in volume
+around these 35 area,
+
+113
+00:07:57,750 --> 00:07:58,750
+4000大功劳。
+4000 lots done.
+
+114
+00:07:59,470 --> 00:08:01,760
+然后你开始看到这个滴液回到包里
+And then you start to see this drip back up in the buns.
+
+115
+00:08:02,300 --> 00:08:05,220
+同时，我们要去那边看看燕麦
+Meanwhile though, we're going to have a look over towards the
+oats.
+
+116
+00:08:06,830 --> 00:08:08,530
+他在等着呢
+He's in a lot of waiting around.
+
+117
+00:08:10,260 --> 00:08:12,800
+现在的情况是套期保值还在继续
+What's going on is this hedgings continuing.
+
+118
+00:08:13,380 --> 00:08:17,740
+数量巨大穿过了0102000区域
+It's a huge amount of volumes going through a 0102000 area.
+
+119
+00:08:18,300 --> 00:08:21,520
+这是，你知道，交易大约200, 很多已经做了。
+This was, you know, trading around 200, lots have been done.
+
+120
+00:08:21,860 --> 00:08:25,860
+过去几分钟里，我们很快看到 23000的移动。
+Over the past few minutes, we've very quickly seen this move up
+to 23000.
+
+121
+00:08:26,400 --> 00:08:30,560
+这就是套期保值要完成的地方。银行们都期待到那里去。
+And this is where that hedgings getting done. The banks that are
+expecting to get there.
+
+122
+00:08:31,710 --> 00:08:37,470
+燕麦是预先隐藏的所以你才看到这继续出售
+Fills of oats are pre -hedging them, and that's how come you're
+seeing this continued selling.
+
+123
+00:08:38,070 --> 00:08:42,810
+一旦你拿到了释放，一旦你推通过销售，这就是当你要去开车
+Once you get that release, once you push through that selling,
+that's when you're going to drive
+
+124
+00:08:42,810 --> 00:08:47,490
+当你看到燕麦开始向上移动的时候
+higher. That's when you're going to see the oats start to move on
+back up the page,
+
+125
+00:08:47,490 --> 00:08:49,830
+这将会继续拖着包子。
+and this will continue to drag the buns with it.
+
+126
+00:08:50,430 --> 00:08:54,690
+所以，在那一刻，你再次看到，燕麦向上推到6
+So at the minute, you're seeing, once again, the oats push up to
+six is straight the way back to
+
+127
+00:08:54,690 --> 00:08:54,970
+3个
+threes,
+
+128
+00:08:55,770 --> 00:08:57,130
+并且再次，卖继续。
+and again, that selling continues.
+
+129
+00:08:57,990 --> 00:09:00,690
+最终，你会对自己着想，你用燕麦做交易。
+Eventually, you're going to be thinking to yourself, you're
+trading the oats.
+
+130
+00:09:01,290 --> 00:09:06,130
+一旦你开始跳过67秒，这就是当速度加快，在那里我们走过67秒。
+Once you start getting through 67s, this is when the speed picks
+up and there we go with through 67s
+
+131
+00:09:06,130 --> 00:09:06,670
+现在
+now,
+
+132
+00:09:07,530 --> 00:09:13,190
+挣扎着一点点，经常发生的事情是套头套头套
+up to 9s. Struggling a little bit, what often happens is the
+hedging is then done a little bit
+
+133
+00:09:13,190 --> 00:09:13,430
+稍后。
+later.
+
+134
+00:09:14,290 --> 00:09:19,820
+你会看到一旦做了很多的套期保值市场兴起时你就会看到销售
+You'll see that once a lot of hedging has been done, you then see
+selling as the market moves up
+
+135
+00:09:19,820 --> 00:09:24,310
+意味着移动会有点挣扎开始的时候
+to... It means that the move struggles a little bit to start
+with,
+
+136
+00:09:24,710 --> 00:09:27,890
+然后它开始继续前进，我们现在进入了燕麦里的十几岁
+and then it starts moving on. We're now into the teens in the
+oats.
+
+137
+00:09:28,310 --> 00:09:31,370
+45 -60年代左右的包包
+The buns holding around those 45 -60s.
+
+138
+00:09:31,650 --> 00:09:33,270
+五十岁时有一点点上升
+There is a little level up at 50s,
+
+139
+00:09:33,970 --> 00:09:37,670
+所以，这就是什么将保持面包稍微更远一点。
+and so that's what's going to hold the buns a little bit further
+as well.
+
+140
+00:09:38,330 --> 00:09:38,610
+但是，你看，
+But you see,
+
+141
+00:09:39,960 --> 00:09:44,540
+包子里没有真正的撤退这是一次机会（回撤）
+there's nothing really selling. There's no real pullback in the
+buns, and this is a chance again for
+
+142
+00:09:44,540 --> 00:09:46,960
+我们的交易，或许是为了更长的时间，一会儿再多一点。
+our traded, perhaps to get longer, a little bit more in a moment.
+
+143
+00:09:47,810 --> 00:09:49,670
+找找50多岁时的踢球
+Look for that kick on through 50s.
+
+144
+00:09:50,290 --> 00:09:50,550
+燕麦。
+Oats.
+
+145
+00:09:51,200 --> 00:09:55,160
+再说一次，他们现在撑不住了 14岁，只是稍微绕圈子
+Again, they're holding up now, 14s, just a little bit of hedging
+around there,
+
+146
+00:09:55,500 --> 00:09:58,220
+看到音量在14岁左右上升，它正在挣扎。
+seeing that volume pick up around 14s, it's struggling there.
+
+147
+00:09:58,800 --> 00:10:03,700
+但是当我们继续通过拍卖，当我们接近定价，这就是你要去的时候
+But as we continue through the auction, as we move closer to the
+pricing, that's when you're going
+
+148
+00:10:03,700 --> 00:10:09,600
+让你的推推和你正在寻找的小闪闪一闪，一点点的能量爆裂
+to get that push up and you're looking for that little flick,
+that little burst of energy and that's
+
+149
+00:10:09,600 --> 00:10:12,980
+我们的交易员现在建了这个位置
+what gets you out. Our traders built this position a little bit
+more now.
+
+150
+00:10:13,830 --> 00:10:16,730
+我们即将接近定价和
+We're approaching around about the time of pricing and
+
+151
+00:10:17,830 --> 00:10:23,670
+我们仍然继续看到这刚刚停止在繁荣再次围绕50个区域。
+we still continue to see this just holding off in the boom again
+around that 50 area.
+
+152
+00:10:24,190 --> 00:10:27,550
+我们在等50岁那人出来你有机会出来
+We're waiting for that pop through 50 and that's your opportunity
+to get out.
+
+153
+00:10:28,040 --> 00:10:30,780
+燕尾服队仍然保持高水平
+Oats are still holding high teams as well.
+
+154
+00:10:31,980 --> 00:10:36,680
+现在他们开始分手，推到19到20, 但我们继续坚持，
+Now they're starting to break, push up 19s up to 20s, but we keep
+holding,
+
+155
+00:10:36,800 --> 00:10:38,060
+保持低调一点
+keep holding down a little bit.
+
+156
+00:10:39,390 --> 00:10:41,670
+我们现在只是在等待推高一点的动力。
+And we are now just waiting for that little push higher.
+
+157
+00:10:43,090 --> 00:10:45,230
+你去那里，你看到燕麦进入20年代。
+There you go, you see the oats into the 20s now.
+
+158
+00:10:45,570 --> 00:10:49,610
+现在他们开始推高，你得到的闪光在包子里更高高达55岁，
+Now they start pushing up and you get that flick higher in the
+buns up to 55s,
+
+159
+00:10:49,690 --> 00:10:53,070
+燕麦现在直达20年代中期，30个地区
+6s. The oats now up into the mid -20s, 30s area.
+
+160
+00:10:53,530 --> 00:10:59,090
+这就是你摆脱交易的好途径这是拍卖的最好方式
+That's where you get out of the trade. That is a bit of an ideal
+way of trading an auction.

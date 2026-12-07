@@ -1,0 +1,2858 @@
+1
+00:00:02,790 --> 00:00:07,170
+欢迎来到第四天今天我们要看卷量和价格（成交量分布）
+Hello, welcome to day four. Today we're going to be looking at
+volume profile as well as the price
+
+2
+00:00:07,170 --> 00:00:11,750
+梯子和他们两个如何能给你更多的洞察力比标准K线台
+ladder and how both of them can give you a little bit more
+insight than just a standard candlestick
+
+3
+00:00:11,750 --> 00:00:11,950
+图表。
+chart.
+
+4
+00:00:12,610 --> 00:00:16,850
+所以，我们将会去举几个不同的例子，并且只是看看几个战略
+So we'll be going for a few different examples and just having a
+look at a few strategies along
+
+5
+00:00:16,850 --> 00:00:17,510
+这些线条。
+those lines.
+
+6
+00:00:18,170 --> 00:00:18,770
+让我们开始吧。
+So let's crack on.
+
+7
+00:00:22,050 --> 00:00:23,710
+首先，我们要处理卷量分析（成交量分布）
+First up, we're going to tackle volume profile.
+
+8
+00:00:24,410 --> 00:00:27,670
+我会告诉你它到底告诉你什么
+I'll be showing you what exactly it actually tells you.
+
+9
+00:00:28,410 --> 00:00:30,970
+还有价值的重要性。
+And also the importance of value.
+
+10
+00:00:31,390 --> 00:00:37,190
+这是卷量图表中的主要指标之一，也是其他一些小指标之一（成交量分布）
+This is one of the main indicators on a volume profile chart, as
+well as some of the other small
+
+11
+00:00:37,190 --> 00:00:39,690
+细微的细微差别非常重要值得注意。
+nuances that are very important to be looking out for.
+
+12
+00:00:40,050 --> 00:00:42,230
+然后我们再看看不同的白天类型
+We're then going to look at a couple of different day types.
+
+13
+00:00:42,970 --> 00:00:48,690
+了解不同的白天类型将会给你们更深入的了解贸易类型
+Understanding the different day types will give you a much
+greater idea of the types of trades that
+
+14
+00:00:48,690 --> 00:00:50,850
+您想在某一天受雇。
+you want to be employing on a certain day.
+
+15
+00:00:51,390 --> 00:00:56,890
+这样你就可以有一个很好的方法来定日甚至在你开始的时候定周
+So it gives you a good way of ordering your days and even
+ordering your weeks when you take it on to
+
+16
+00:00:56,890 --> 00:00:57,730
+a 较长的时间尺度。
+a longer timescale.
+
+17
+00:00:58,400 --> 00:01:00,760
+接下来，我们将会看到一些实际的交易形态。
+Next up, we'll be looking at some actual trade setups.
+
+18
+00:01:01,100 --> 00:01:04,160
+你如何实际应用它？你如何从中挣到钱？
+How do you actually apply it? How can you make some money from
+this?
+
+19
+00:01:04,380 --> 00:01:09,000
+我们将要研究的两种继续型交易市场从一个
+We're going to be looking at both continuation type trades where
+the market moves away from a
+
+20
+00:01:09,000 --> 00:01:13,760
+某个区域，在那里你可以看到一个变化的值，我们再次谈论它，
+certain area where you see a shifting value, which again we will
+be talking about,
+
+21
+00:01:14,220 --> 00:01:20,540
+在市场保持平衡或恢复平衡的情况下，也进行平衡类型设置。
+and also balance type setups where the market remains in balance
+or reverse back to balance.
+
+22
+00:01:21,700 --> 00:01:24,720
+最后，我们再看看价格阶梯。
+And finally, we'll then be looking at price ladder.
+
+23
+00:01:25,730 --> 00:01:31,390
+价格阶梯上你实际上看到了每个人的订单
+Your price ladder is where you actually see the orders from every
+person transacting within a
+
+24
+00:01:31,390 --> 00:01:31,770
+市场。
+market.
+
+25
+00:01:32,550 --> 00:01:37,790
+我们将研究几种不同的方式执行基于价格阶梯的交易。
+And we're going to be looking at a few different ways of
+executing trades based on the price ladder.
+
+26
+00:01:38,030 --> 00:01:41,650
+我有一个好的例子一个更积极的类型。
+I've got a nice example of a more aggressive type.
+
+27
+00:01:45,440 --> 00:01:49,780
+所以，我们正在研究一些东西我一直在交易的东西和一点点的外观
+So, we're looking at some of the things that I've been trading as
+well as a little bit of a look
+
+28
+00:01:49,780 --> 00:01:55,840
+亚历克斯也进过这道道道所以今天的梯子就到此结束
+into Alex's course as well. So, that's going to be the completion
+of the ladder part of the day.
+
+29
+00:01:56,440 --> 00:02:00,860
+最后，为了完成一个贸易发展并为你们做一个小测验
+And finally, just to finish off with a trade development and a
+little quiz for you guys.
+
+30
+00:02:01,160 --> 00:02:05,600
+这也会经历我们过去已经讨论过的一些事情
+This will also just be going through some of the things we've
+already touched on throughout the last
+
+31
+00:02:05,600 --> 00:02:09,000
+4天，所以你只要保持开关，保持你的思考。
+four days. So just to keep you switched on, keep you thinking.
+
+32
+00:02:09,960 --> 00:02:13,920
+让我们继续前进，从音量简介开始（成交量分布）
+So let's move on and start off with volume profile.
+
+33
+00:02:19,400 --> 00:02:20,080
+它显示什么？
+What does it show?
+
+34
+00:02:21,000 --> 00:02:23,740
+在这里，你得到了整个一天的简介。
+Here, what you've got is an entire day of profile.
+
+35
+00:02:25,940 --> 00:02:29,880
+每封信都称为TPO, 时间价格机会。
+Each letter is known as a TPO, a time price opportunity.
+
+36
+00:02:30,500 --> 00:02:34,980
+基本上它展示了半个小时内交易的每一件价格。
+Basically it displays every price that has been traded over a
+half an hour period.
+
+37
+00:02:35,320 --> 00:02:36,640
+所以，如果你看这个案子，
+So if you look at the case,
+
+38
+00:02:37,320 --> 00:02:39,560
+这是今天头半个小时
+that's the first half an hour of the day.
+
+39
+00:02:40,100 --> 00:02:45,060
+基本上案件和案件底部都显示其中高低
+And basically the top of the case and the bottom of the case
+indicate the high and the low of that
+
+40
+00:02:45,060 --> 00:02:48,620
+头半个小时的蜡烛现在总是半小时的时间
+first half hour candle. Now it's always a half an hour period.
+
+41
+00:02:49,780 --> 00:02:55,530
+这是从欧洲会话中摘取的概况，所以我们才开始K & L 。
+This is a Profile taken from a European session, so that's why we
+start on K &L.
+
+42
+00:02:55,950 --> 00:03:01,430
+简介开始于美国，所以今天的首字母是A和B,
+Profile began in America, so the first letters of the day are A
+and B,
+
+43
+00:03:01,650 --> 00:03:06,390
+开始于英国时间1:30。
+which start at 1.30 UK time.
+
+44
+00:03:07,400 --> 00:03:10,580
+所以这就是为什么你得到微小的差异和为什么我们开始K & L。
+So that's why you get that slight difference and why we start on
+a K &L.
+
+45
+00:03:11,080 --> 00:03:14,580
+所以每封信代表半小时的时间
+So that's why each letter represents a half hour period.
+
+46
+00:03:14,880 --> 00:03:18,080
+它们相向相向，这就是为什么你得到这个钟形。
+They layer on top of each other, and that's why you get this bell
+shape.
+
+47
+00:03:20,350 --> 00:03:24,210
+所以这就是它首先展示给你们的，价格的分布，
+So that's what it's showing you firstly, the distribution of
+prices,
+
+48
+00:03:24,210 --> 00:03:26,590
+大部分交易商白天都在那里（交易员）
+where the majority of traders happen for the day.
+
+49
+00:03:26,950 --> 00:03:28,590
+那显然是最广的地区
+That's obviously the widest area.
+
+50
+00:03:28,950 --> 00:03:31,250
+最半个小时的交易时间都在那里
+That's where the most half an hour periods have traded.
+
+51
+00:03:31,830 --> 00:03:34,610
+所以这就是价格被接受的地方相当多整天。
+So that's where prices have been accepted quite a lot throughout
+the day.
+
+52
+00:03:35,240 --> 00:03:38,240
+所以让我们来讨论一下这些小的复杂之处。
+So let's crack on what's all the little intricacies.
+
+53
+00:03:38,800 --> 00:03:42,260
+首先，你已经得到了开放的，开放的价格一天，漂亮和简单。
+First up, you've got the open, opening price of the day, nice and
+simple.
+
+54
+00:03:42,780 --> 00:03:46,420
+你得到你的最初平衡这是交易的第一个小时
+You've then got your initial balance. This is the first hour of
+trade.
+
+55
+00:03:48,310 --> 00:03:54,490
+在最初的平衡期，它通常处于与过夜的平衡状态并且公正
+During the initial balance, it's often positioned to be in
+balance from the overnight and also just
+
+56
+00:03:54,490 --> 00:03:56,170
+测试不同的价格。
+testing different prices out.
+
+57
+00:03:56,950 --> 00:04:03,260
+通常最初的余额在贸易方面略为疲软，因为地位本身就位
+Usually the initial balance is slightly thinner on trade as
+positions establish themselves
+
+58
+00:04:03,260 --> 00:04:06,200
+然后在白天的稍后时间，你得到更大的流动。
+and then you get a bigger flow later on in the day.
+
+59
+00:04:07,820 --> 00:04:09,840
+最初的平衡只是给你这个指示
+The initial balance is just giving you that indication.
+
+60
+00:04:10,420 --> 00:04:14,160
+初始余额越小，价值越有可能偏离。
+The smaller the initial balance, the more likely the value will
+move away from it.
+
+61
+00:04:14,220 --> 00:04:15,540
+我们稍后再谈这个
+We'll move on to this a little bit later.
+
+62
+00:04:16,320 --> 00:04:21,580
+如果你得到一个大的初期平衡，人或参与者提前来到
+If you get a large initial balance thing, people or participants
+have come in very early and
+
+63
+00:04:21,580 --> 00:04:24,140
+白天非常迅速地设立了阵地。
+established positions very quickly during the day.
+
+64
+00:04:24,720 --> 00:04:27,120
+这就是你最初的平衡让你看到的。
+So that's what your initial balance shows you.
+
+65
+00:04:27,380 --> 00:04:32,280
+你没有M&N指纹，有些人也会考虑在初步平衡中。
+You don't have the M &N prints, which some people will also
+consider into initial balance.
+
+66
+00:04:33,510 --> 00:04:36,550
+因为它们在欧洲也是现金交易时间的开始。
+Because they are the start of the cash trading hours as well in
+Europe.
+
+67
+00:04:37,030 --> 00:04:41,970
+所以这取决于你，但通常你总是看在它的第一个小时。
+So it's up to you, but generally you always look at the first
+hour on it.
+
+68
+00:04:42,110 --> 00:04:45,080
+接下来，你将拥有量价值区间域。
+So next up, you've got the volume value area.
+
+69
+00:04:45,680 --> 00:04:50,440
+这是70%的量交易当天，
+This is where 70 % of volume has been traded for the day,
+
+70
+00:04:50,440 --> 00:04:53,750
+每天分发。
+distributed throughout the day.
+
+71
+00:04:54,310 --> 00:04:59,430
+所以，这是平均 70%的大多数人工作的地方。
+So it's an average where the majority 70 % worked.
+
+72
+00:05:00,450 --> 00:05:05,870
+这再次展示了价值被接受的地方，大部分的量是
+And, again, this is showing you where value's been accepted,
+where the majority of volume has been
+
+73
+00:05:05,870 --> 00:05:08,470
+人们乐于围绕这些价格进行交易。
+traded. So people are happy to trade around these prices.
+
+74
+00:05:09,150 --> 00:05:12,610
+市场可以在那里进行交易你可以看到随着市场转移
+The market's comfortable to transact there, and you see as the
+market moves away,
+
+75
+00:05:13,330 --> 00:05:15,510
+它回来后，它花了很多时间的价值。
+it comes back, it spends a lot of time in value.
+
+76
+00:05:15,810 --> 00:05:20,410
+所以这就是为什么价值非常重要的原因价值的转移是市场轮廓的关键
+So that's why value's very important, and it's the shift of value
+that is key in market profile.
+
+77
+00:05:21,410 --> 00:05:25,230
+现在，在价值范围内，它并不总是在价值范围内的，但经常。
+Now, within value, it's not always within value, but quite often.
+
+78
+00:05:26,050 --> 00:05:30,910
+大部分时间，你有一个成交量控制点，这是你的量控制点。
+For the majority of the time, you have a VPOC, this is your
+volume point of control.
+
+79
+00:05:31,470 --> 00:05:36,450
+所以这就是价格，最大的量整天都在做，你的观点是
+So that's the price where the most volume is being done
+throughout the day, and you have your point
+
+80
+00:05:36,450 --> 00:05:41,530
+这是花费时间最多的价格，所以最不同的时间段
+of control. That's the price where the most time has been spent,
+so the most different time periods
+
+81
+00:05:41,530 --> 00:05:43,030
+已经通过这一价格进行了交易。
+have traded through that price.
+
+82
+00:05:44,070 --> 00:05:48,590
+他们通常在同一个区域附近因为一般来说如果你在一个区域花更多的时间
+They're usually around about the same area because generally if
+you spend more time in an area,
+
+83
+00:05:49,090 --> 00:05:50,850
+在这一领域，也可以建造更多的体积。
+more volume can build in that area as well.
+
+84
+00:05:51,630 --> 00:05:55,870
+因此，他们的关键性领域注意在市场往往会引回他们，
+So their key areas to watch out for in the market will often
+gravitate back towards them,
+
+85
+00:05:55,870 --> 00:05:57,210
+特别是如果他们非常突出。
+particularly if they're very prominent.
+
+86
+00:05:58,960 --> 00:06:00,620
+接下来，我们有一个买 - 在毛巾。
+Next up, we've got a buy -in towel.
+
+87
+00:06:01,460 --> 00:06:06,280
+这些照片出现在低处，在那里你得到单一的打印，所以只有一个网，造成一个低（单列印记）
+These appear at the low where you get single print, so just one
+netter, creating a low,
+
+88
+00:06:07,000 --> 00:06:08,820
+然后市场又回到了平衡。
+and then the market moves back into balance.
+
+89
+00:06:09,260 --> 00:06:13,620
+这表明，市场已经走低，测试价格降低，
+What this indicates is that the market has moved lower, tested
+lower prices,
+
+90
+00:06:14,120 --> 00:06:17,020
+然后找到买家他们又把市场推向后退
+and then found buyers, and they have pushed the market back up.
+
+91
+00:06:17,500 --> 00:06:22,580
+同样，如果你在顶部看到一个单列印记尾巴那就是卖尾巴的地方
+Likewise, if you see a single print tail at the top, that's the
+selling tail where,
+
+92
+00:06:22,580 --> 00:06:27,720
+价格再次上涨卖主也上市将价格推向回落
+again, prices have moved higher, and sellers have come into the
+market, push prices back down.
+
+93
+00:06:28,770 --> 00:06:30,270
+故事就是这么说的
+So that's what the tales tell you.
+
+94
+00:06:31,030 --> 00:06:34,670
+而且你还有一个很接近的，显然，最后一笔交易价格。
+And also you have a close, obviously, the last traded price.
+
+95
+00:06:35,110 --> 00:06:39,070
+与一天实际关闭的地点有关，密切关系非常重要。
+The close is very important in relation to where it actually
+closes on the day.
+
+96
+00:06:39,800 --> 00:06:40,980
+所以这就是它展示给你的。
+So that's what it's showing you.
+
+97
+00:06:42,000 --> 00:06:44,600
+他们是你想要看的小元素
+They're the little elements of it that you want to be looking at.
+
+98
+00:06:45,000 --> 00:06:50,300
+我们现在要谈谈为什么这些都很重要以及他们真正告诉你的关于今天和今天的事
+We'll now move on to why these are all important and what they
+really tell you about the day and
+
+99
+00:06:50,300 --> 00:06:51,060
+这是怎么回事。
+what's going on.
+
+100
+00:06:53,860 --> 00:06:55,780
+所以我们知道资料的所有不同部分。
+So we know all the different parts of the profile.
+
+101
+00:06:56,100 --> 00:06:58,440
+现在我们必须着手真正告诉我们的事
+Now we've got to move on to what is actually really telling us.
+
+102
+00:06:58,880 --> 00:07:02,380
+现在做这个，你需要问自己三个问题真的。
+Now to do this, you need to be asking yourself three questions
+really.
+
+103
+00:07:02,910 --> 00:07:05,150
+你需要问自己市场在做什么
+You need to be asking yourself what the market is doing.
+
+104
+00:07:05,860 --> 00:07:08,860
+工作有多好是谁在控制？
+How good a job is it making of it and who is in control?
+
+105
+00:07:09,540 --> 00:07:15,200
+这将告诉您移动的可能性是如何继续维持移动的发展，
+This is going to tell you how likely moves are to continue to
+sustain the development of the move,
+
+106
+00:07:15,620 --> 00:07:17,020
+他们有多么可能逆转，
+how likely they are to reverse,
+
+107
+00:07:17,780 --> 00:07:20,380
+以及市场将如何从某些水平上进行交易。
+and also how the market is going to trade off certain levels.
+
+108
+00:07:21,240 --> 00:07:25,500
+所以，我首先要从实际看稍微倒退了一下谁在控制谁。
+So I'm going to start off by actually looking slightly backwards
+at who is in control.
+
+109
+00:07:26,200 --> 00:07:32,140
+现在我将这细分为三种不同的参与者如果你读的不同
+Now, I've broken this down to three different types of
+participants that if you read different
+
+110
+00:07:32,140 --> 00:07:35,990
+不同的参与者有不同的细微差别。
+things that There's various nuances of different participants.
+
+111
+00:07:36,630 --> 00:07:37,450
+我倒想看看这三张
+I'd say look at this three.
+
+112
+00:07:38,830 --> 00:07:44,050
+首先，你有一天的时间框架，这些是你的本地的道具类型交易商（交易员）
+First up, you have the day timeframe. These are your more local
+prop type traders,
+
+113
+00:07:44,270 --> 00:07:45,610
+就像我们在这里一样
+very much like we are here.
+
+114
+00:07:46,750 --> 00:07:48,190
+在大计中，
+In the grand scheme of things,
+
+115
+00:07:49,090 --> 00:07:52,110
+更短期的，他们不会在一夜之间工作
+they're more short -term. They won't often hold positions
+overnight.
+
+116
+00:07:53,030 --> 00:07:56,450
+而且，它们的大小也不是能影响市场的东西。
+Also, their size is not something that's going to be able to
+influence the market.
+
+117
+00:07:57,110 --> 00:08:01,000
+因此，当日间时间框架增加时，它们对水平的响应性要大得多
+So therefore, they're a lot more reactive to levels when there's
+more more daytime frame
+
+118
+00:08:01,000 --> 00:08:02,680
+参加人数。
+participants in.
+
+119
+00:08:03,060 --> 00:08:04,600
+市场会变小
+The market will react off smaller,
+
+120
+00:08:05,280 --> 00:08:06,780
+很明显的高度
+very obvious levels.
+
+121
+00:08:07,710 --> 00:08:09,850
+这说明你有日间框架
+And that's an indication that you've got the daytime frame.
+
+122
+00:08:10,350 --> 00:08:15,870
+也是因为他们体型不足无法真正推动市场或影响新的
+It's also because of their lack of size unlikely to actually
+drive the market or influence a new
+
+123
+00:08:15,870 --> 00:08:21,770
+一般来说，你会看到市场反向，直到你得到更大的主动性类型移动。
+trend. Generally, you'll see the market reverse until you get a
+larger sort of initiative type move.
+
+124
+00:08:22,630 --> 00:08:25,370
+接下来，你有一个中期时间框架。
+Next up, you've got a medium term time frame.
+
+125
+00:08:26,660 --> 00:08:30,760
+这些参与者确实有能力影响较小的动作。
+These participants do have the ability to influence smaller
+moves.
+
+126
+00:08:31,740 --> 00:08:36,240
+他们将会对更高层次的反应更敏捷一些所以他们会看关键
+They're going to be a lot more responsive to larger levels, so
+they're going to be looking at key
+
+127
+00:08:36,240 --> 00:08:42,780
+摆动高，摆动低，诸如此类的东西，而不是边边的细微差别
+swing highs, swing lows, that kind of thing, rather than the
+nuances of where of the edges
+
+128
+00:08:42,780 --> 00:08:48,540
+日间货运商更感兴趣（交易员）
+of value throughout the day and things like that, the daytime
+freight trader is more interested in.
+
+129
+00:08:50,370 --> 00:08:53,550
+他们将担任几天职务，
+They will hold their positions for a few days, as
+
+130
+00:08:54,290 --> 00:08:56,950
+我说，他们会有一点点影响力
+I say, they're going to have a little bit of influence.
+
+131
+00:08:57,710 --> 00:09:03,750
+更多一些，当它们脱离了质量交易当它们突破某些
+More so, a little bit of influence as they get out of trades on
+mass when they break over certain
+
+132
+00:09:03,750 --> 00:09:04,190
+级别。
+levels.
+
+133
+00:09:04,850 --> 00:09:07,090
+最后，你还有另一个时间框架
+And then finally, you have what's known as the other timeframe.
+
+134
+00:09:07,730 --> 00:09:12,850
+其他时间框架参与者是体制化程度较高的基层参与者，
+Other timeframe players are the more institutionalised base
+participants,
+
+135
+00:09:13,470 --> 00:09:15,450
+所以他们要占据更大的位置
+so they're going to be taking on larger positions.
+
+136
+00:09:16,780 --> 00:09:19,960
+这些位置不能只以一个价格执行
+These are positions that can't be executed just at one price.
+
+137
+00:09:20,440 --> 00:09:24,760
+这是日间时间框架和中等时间框架可以做的
+It's something that the daytime frame and the medium time frame
+to a degree can do.
+
+138
+00:09:25,360 --> 00:09:29,200
+所以其他的时间框架参与者事实上你必须驱动市场
+So the other time frame participants, in fact, you've got to
+drive the market.
+
+139
+00:09:29,740 --> 00:09:34,780
+当看到一个持续移动，然后值移动，通常会显示您已经
+When you see a sustained move and then value shifting, this is
+usually an indication that you have
+
+140
+00:09:34,780 --> 00:09:36,420
+得到了其他的时间框架。
+got other time frame.
+
+141
+00:09:37,380 --> 00:09:40,960
+市场参与者，直到你看到任何变化，
+The participants in the market, and until you start seeing
+anything change,
+
+142
+00:09:41,660 --> 00:09:43,360
+那就是你需要好好思考的地方
+that's where you need to be thinking right.
+
+143
+00:09:43,520 --> 00:09:48,340
+这里显然有流动，所以市场告诉你，这些移动是持续的。
+There is clearly a flow here, and so the market is telling you
+that these moves are sustained.
+
+144
+00:09:48,820 --> 00:09:52,120
+如果你开始看到这种贸易，它们很可能继续。
+They are likely to continue if you start seeing that type of
+trade.
+
+145
+00:09:52,740 --> 00:09:57,060
+这就是理解不同类型参与者的重要性所在。
+So that's what's very important about understanding the different
+types of participants.
+
+146
+00:09:57,880 --> 00:10:04,170
+现在，从看市场实际正在做什么以及如何
+Now, in terms of looking at what the market is actually doing and
+also how
+
+147
+00:10:04,440 --> 00:10:09,360
+不错的工作就是做它。
+good a job is making of it. I've done this in a video type
+presentation,
+
+148
+00:10:10,080 --> 00:10:13,180
+随时都可以倒回去随时可以停止
+so feel free to rewind it, stop it at any point,
+
+149
+00:10:13,880 --> 00:10:15,120
+仔细想想我说的话
+think through what I've said.
+
+150
+00:10:15,900 --> 00:10:19,540
+也许能给你一个机会让你把事情记在心里
+It'll perhaps give you a chance just to get things set in your
+mind.
+
+151
+00:10:19,880 --> 00:10:24,420
+所以，看一眼这个，我们很快回来
+So have a watch of this and we'll come back in a moment.
+
+152
+00:10:24,680 --> 00:10:25,420
+一会儿见
+So see you in a little bit.
+
+153
+00:10:30,950 --> 00:10:33,110
+我要问你两个大问题
+I'm going to ask to answer those two big questions.
+
+154
+00:10:33,530 --> 00:10:35,570
+市场在干嘛？
+What's the market doing? How good are jobs are doing?
+
+155
+00:10:36,210 --> 00:10:40,590
+现在，价值是衡量市场工作做得好的关键指标。
+Now, value is the key indicator on how good a job a market is
+doing.
+
+156
+00:10:41,050 --> 00:10:43,530
+价值是否随着市场的移动而转移？
+Has value shifted with the move in the market?
+
+157
+00:10:44,570 --> 00:10:48,090
+其持续是不断提高还是更低？
+And is it being sustained continually higher or lower?
+
+158
+00:10:48,590 --> 00:10:49,390
+还是只是个范围？
+Or is it just ranging?
+
+159
+00:10:50,410 --> 00:10:54,510
+现在，我们从左边这个例子中得到了什么显然我们有一个趋势日期
+Now, what we've got in this example in the left, clearly we've
+had a bit of a trend date.
+
+160
+00:10:54,950 --> 00:10:56,030
+市场已经上升。
+The market has moved higher.
+
+161
+00:10:56,770 --> 00:10:57,590
+这是S&P。
+This is the S &P.
+
+162
+00:10:58,660 --> 00:11:00,280
+我们有多个单指纹（单列印记）
+We've got multiple single prints.
+
+163
+00:11:02,180 --> 00:11:08,460
+刚刚打中。现在，这表明，长期参与者已经进入
+Just hit. Now what that indicates is that longer term
+participants have come into the
+
+164
+00:11:08,460 --> 00:11:11,540
+由市场发起并驱动市场上升。
+market, initiated by and had driven the market higher.
+
+165
+00:11:12,260 --> 00:11:16,700
+我们也看到价值也随着移动而转移。
+We've also seen value has shifted right up with the move as well.
+
+166
+00:11:17,220 --> 00:11:23,560
+所以，这是一个好迹象，价格是相当高兴被接受在这些更高的地区。
+So this is a good sign that prices are quite happy to be accepted
+at these higher areas.
+
+167
+00:11:24,140 --> 00:11:26,140
+你得到了VPPOC的权利在高（成交量控制点）
+You have got the VPOC right at the high which
+
+168
+00:11:26,890 --> 00:11:29,850
+可能是一种软弱感，我马上解释
+Can be a sense of weakness, I'll explain that in a moment.
+
+169
+00:11:30,570 --> 00:11:35,710
+然后我们继续以更高的价值再次和
+And then we continue with value higher once again and
+
+170
+00:11:36,590 --> 00:11:38,850
+一次又一次一次又一次
+again and again.
+
+171
+00:11:39,890 --> 00:11:43,130
+所以这看起来是件不错的事
+So this is looking like a reasonably good thing.
+
+172
+00:11:43,750 --> 00:11:48,110
+价值在上升，我们这里实际上没有重叠。
+Value is shifting higher, we actually get no overlap here as
+well.
+
+173
+00:11:48,850 --> 00:11:52,180
+市场显然在做合理的工作
+So clearly the market is doing a reasonable job of it.
+
+174
+00:11:52,640 --> 00:11:54,300
+现在让我解释一下这个V -pop
+Now let me just explain this V -pop.
+
+175
+00:11:54,890 --> 00:12:00,620
+事实上，你的价格在一天的高位即接近接近接近接近，这表明人们
+The fact that you've got prices closing right at the very high of
+a day indicates that people
+
+176
+00:12:01,880 --> 00:12:05,540
+他们愿意在一天的限度内买东西
+are willing to buy at the very limit of a day.
+
+177
+00:12:06,860 --> 00:12:09,020
+现在，他们已经过了一夜。
+They are now long overnight.
+
+178
+00:12:09,640 --> 00:12:12,300
+他们需要在第二天继续工作。
+They are in need of continuation the following day.
+
+179
+00:12:12,640 --> 00:12:20,120
+如果第二天我们看不到继续的话那你就会有很多位置
+If we don't see continuation the following day, you've then got a
+lot of positioning towards
+
+180
+00:12:20,120 --> 00:12:24,220
+一天的顶端，如果我们开始起飞，它会开始走出。
+the top of the day, which if we start coming off, it's going to
+start getting out.
+
+181
+00:12:24,460 --> 00:12:26,680
+所以要非常清楚 成交量控制点 关闭的地方。
+So be very aware of where the VPOC closes.
+
+182
+00:12:27,340 --> 00:12:31,720
+更可取的《成交量控制点》应该出现在这个地区。
+A more preferable VPOC would have been around this area here.
+
+183
+00:12:32,240 --> 00:12:35,240
+如果你有那种东西，那么它确实表明
+If you've got that kind of thing, then it does show that
+
+184
+00:12:36,150 --> 00:12:40,570
+价值被接受更高，但并不正确在一个极端，所以这些职位是一点点
+Value's been accepted higher but not right at an extreme so those
+positions are a little bit
+
+185
+00:12:40,570 --> 00:12:40,890
+更强。
+stronger.
+
+186
+00:12:41,750 --> 00:12:47,950
+尽管如此，第二天我们看到，最初余额的试金刚起，然后又在
+Nevertheless, the following day we see a small test down in the
+initial balance and then balance in
+
+187
+00:12:47,950 --> 00:12:48,190
+高点。
+higher.
+
+188
+00:12:48,970 --> 00:12:53,630
+你通常在不平衡日之后看到平衡日，不平衡是趋势日，
+You usually see a balance day after an imbalance day, the
+imbalance is the trend day,
+
+189
+00:12:54,150 --> 00:12:55,830
+然后，你得到一个更平衡的一天，在接下来的一天。
+then you get a more balanced day the following.
+
+190
+00:12:56,930 --> 00:12:59,410
+然后，正如箭头所显示的，我们可以看到更高的值。
+We then, as the arrow indicates, see value higher.
+
+191
+00:12:59,950 --> 00:13:05,420
+现在，什么显示这个市场也许是失去了这样一个好的工作它在做什么。
+Now what is showing that this market is Perhaps losing such a
+good job of what it's doing.
+
+192
+00:13:05,780 --> 00:13:10,920
+你再次让人们晚到，衣服在高位
+Once again, you've got people very late on, the clothes is right
+at the high of the day.
+
+193
+00:13:11,940 --> 00:13:17,140
+这再次表明热情已经超乎寻常地迟到
+And this is indicating once again an over enthusiasm late on,
+
+194
+00:13:17,670 --> 00:13:20,030
+通常手势较弱，使市场更上扬，
+generally weaker hands, driving the market higher,
+
+195
+00:13:21,030 --> 00:13:21,470
+最后一点
+last thing.
+
+196
+00:13:22,730 --> 00:13:28,090
+我们在这里看到的，第二天，我们确实开始重新回到自己身上一点点。
+And what we see here, the next day is we do start coming back on
+ourselves a little bit.
+
+197
+00:13:29,030 --> 00:13:29,850
+趋势还没结束
+The trend's not over,
+
+198
+00:13:30,570 --> 00:13:33,450
+值仍然较高，所以要记住这一点 。
+value is still higher, so keep that in mind.
+
+199
+00:13:34,050 --> 00:13:39,230
+向前推，直到值开始降低，趋势还没有结束 。
+Take that forward. Until value starts shifting lower, the trend
+is not yet over.
+
+200
+00:13:39,510 --> 00:13:45,770
+然而，由于参加者时间过长而导致的这种弱点为时过晚，
+However, this weakness caused by participants getting long a
+little bit too late is
+
+201
+00:13:45,770 --> 00:13:48,070
+也许我们为什么很早就看到这个下降。
+perhaps why we see this dip off quite early.
+
+202
+00:13:49,190 --> 00:13:51,370
+他们开始在B - 打印移动更高。
+They start on the B -print to move higher.
+
+203
+00:13:51,670 --> 00:13:55,590
+我们的C指纹有新高，所以你可以看到最初的尝试更高了
+We get a new high on the C -print. So you do see an initial
+attempt higher,
+
+204
+00:13:56,130 --> 00:13:57,990
+但市场迅速回落。
+but very quickly the market falls back.
+
+205
+00:13:58,290 --> 00:14:00,470
+所以它的工作相当不错
+So it's doing a reasonably good job.
+
+206
+00:14:01,500 --> 00:14:03,980
+你需要看到的是价值从那里转移的地方。
+What you need to see is then where value shifts from there.
+
+207
+00:14:04,600 --> 00:14:07,860
+第二个例子，我们看到了非常广泛的约束性贸易。
+In the second example, we're seeing very range bound trade.
+
+208
+00:14:09,480 --> 00:14:14,400
+最终，你试图通过找到一个如何好的工作来达到什么目的
+And what, ultimately, what you're trying to achieve by finding
+out how good a job the market is
+
+209
+00:14:14,400 --> 00:14:20,210
+是在试着告诉自己你想从事什么样的行业
+doing is you're trying to actually tell yourself what kind of
+trades you want to be taking.
+
+210
+00:14:21,230 --> 00:14:24,610
+现在，我们已经有了两天完全没有移动的价值。
+Now, we've got two days of completely unmoved value.
+
+211
+00:14:26,380 --> 00:14:30,860
+考虑到这一点，你然后在思考，对，我不想看突破交易。
+With that in mind, you're then thinking, right, I don't want to
+be looking at breakout trades.
+
+212
+00:14:31,620 --> 00:14:33,840
+价值观目前没有改变
+It's values not shifting at the moment.
+
+213
+00:14:34,260 --> 00:14:36,100
+我们需要看到价值的开始
+We need to see value starting
+
+214
+00:14:36,810 --> 00:14:41,010
+建在这片区域之外的某个地方
+to build somewhere outside of this area here.
+
+215
+00:14:42,350 --> 00:14:44,170
+第二天你看不到它
+You don't see it the following day.
+
+216
+00:14:44,830 --> 00:14:48,730
+我们的尝试会更高点我们白天的开放程度会更高一点
+We get an attempt higher. We get the open a little bit higher on
+the day,
+
+217
+00:14:49,030 --> 00:14:53,690
+但很快你就会看到市场直接回落到价值上
+but very quickly you start seeing the market drop straight back
+into value.
+
+218
+00:14:54,600 --> 00:14:56,140
+你从B和C的指纹上看到了
+You see it on B's and C prints.
+
+219
+00:14:56,880 --> 00:14:58,080
+这使我们重新具有价值。
+That brings us back into value.
+
+220
+00:14:58,780 --> 00:15:01,680
+我们的C指纹呈下降趋势
+We trend right down to the other side on those C prints.
+
+221
+00:15:02,830 --> 00:15:04,730
+你已经开始思考了，对吧？
+And you're starting to think already, right?
+
+222
+00:15:04,930 --> 00:15:06,590
+市场并没有失去价值。
+The market is not moving out of value.
+
+223
+00:15:07,210 --> 00:15:12,060
+这个二等兵后来在K打印上向下移动。
+And this secondary move down later on on the K print.
+
+224
+00:15:12,670 --> 00:15:17,190
+这是一个消退的机会，因为你知道值不会在一天里改变。
+This is an opportunity for a fade because you know that value is
+not shifting on the day.
+
+225
+00:15:17,730 --> 00:15:22,790
+成交量控制点在前一天中午也保持了正确的敲击率，
+VPOC has remained right bang smack in the middle of the previous
+day as well,
+
+226
+00:15:23,310 --> 00:15:24,510
+所以值没有变化。
+so value is not changing.
+
+227
+00:15:25,210 --> 00:15:28,550
+市场在以相同价格维持价值方面做得很好。
+The market is doing a good job of maintaining value at the same
+prices.
+
+228
+00:15:30,090 --> 00:15:33,030
+任何移动远离它从这里下来。
+any kind of moves away from it down here.
+
+229
+00:15:34,150 --> 00:15:36,050
+我没有做一个好的工作转换价值。
+I'm not doing a good job of shifting value.
+
+230
+00:15:36,590 --> 00:15:41,970
+如果你看不到值随移动而移动，那么它就不会做一个好的工作了，而不是比它更可能
+If you don't see value shifting with the move, then it's not
+doing a good job more than likely to
+
+231
+00:15:41,970 --> 00:15:47,330
+看见一些逐渐消失的机会并移动到范围上回到价值
+see some kind of fade opportunity and move back up the range and
+back into value.
+
+232
+00:15:48,010 --> 00:15:54,350
+所以这就是价值所显示的，并且有两个问题需要回答才能告知你
+So that's what value's shown you and there are the two questions
+you need to answer to inform you as
+
+233
+00:15:54,350 --> 00:15:56,930
+您想要在当天从事何种类型的交易。
+to what type of trades you want to be taking on for the day.
+
+234
+00:16:13,710 --> 00:16:15,790
+好吧，让我们来看看几个不同的白天类型。
+Alright, let's have a look at a few different day types.
+
+235
+00:16:16,350 --> 00:16:18,910
+我将经历一些你所看到的更典型的事物
+I'm going to go through some of the more typical things you do
+see.
+
+236
+00:16:19,810 --> 00:16:24,850
+一天类型的重点是让你了解你想要做什么样的行业
+And the point of a day type is to give you an idea of the type of
+trades that you want to be
+
+237
+00:16:24,850 --> 00:16:28,750
+在那段日子里，你们要是能早一点领悟，
+implementing on those days. Now, if you can grasp it quite early,
+
+238
+00:16:28,990 --> 00:16:34,590
+我们将会有什么样的一天，那么它很容易离开做交易，
+what type of day we're going to have, then it's very easy to step
+away from doing trades that are
+
+239
+00:16:34,590 --> 00:16:38,610
+不适合这种日子或那种你将要看到的行业
+not suited to that kind of day or that kind of trade that you're
+going to see.
+
+240
+00:16:39,050 --> 00:16:40,930
+让我们从P形的一天开始
+So let's start off with a P -shaped day.
+
+241
+00:16:42,020 --> 00:16:43,540
+这表示短的覆盖面。
+This indicates short covering.
+
+242
+00:16:44,520 --> 00:16:50,900
+现在，我的意思是你再也不会有买房的主动权了
+Now, what I mean by this is you don't get an initiative buying
+through a longer
+
+243
+00:16:50,900 --> 00:16:56,820
+任期参与者实际担任新职位或创造新价值。
+term participant actually putting on a new position or creating
+new value.
+
+244
+00:16:57,800 --> 00:17:03,280
+你从中短期职位得到的
+You get it from shorter medium term positions who
+
+245
+00:17:04,250 --> 00:17:05,310
+然后必须离开。
+then have to get out.
+
+246
+00:17:06,290 --> 00:17:08,110
+那么，会发生什么是你
+So what happens is you
+
+247
+00:17:09,050 --> 00:17:15,800
+可以看到这个早期的转变远离最初的余额然后是日余额
+see this very early shift away from The initial balance and then
+the day balances
+
+248
+00:17:15,800 --> 00:17:17,780
+穿着P - 形状的高音。
+out at the highs in a P -shape.
+
+249
+00:17:18,360 --> 00:17:20,720
+所以它最初看起来确实有点像潮流日。
+So it does initially look like a bit of a trend day.
+
+250
+00:17:21,340 --> 00:17:27,860
+然而，你一急急急忙地跑出来，这就是脱口秀的短裤，买到
+However, as soon as you've got that rush out and this is the
+shorts getting out and buying to
+
+251
+00:17:28,120 --> 00:17:33,640
+将市场推高，然后将这一平衡推向市场接受价值的顶端
+move the market higher, you then get this balance towards the top
+where the market accepts value a
+
+252
+00:17:33,640 --> 00:17:36,660
+位高一点，但不再继续移动值 。
+bit higher but doesn't continue moving value any higher.
+
+253
+00:17:37,830 --> 00:17:41,790
+所以，让我们继续前进并看看你如何能够实际预测这些，
+So, let's move on and see how you can actually predict these,
+
+254
+00:17:41,970 --> 00:17:47,910
+因为它是可以做到的，并且会给你们一个线索早期关于什么类型的交易，
+because it is doable and that will then give you a clue very
+early on as to the types of trades that
+
+255
+00:17:47,910 --> 00:17:48,830
+你想寻找。
+you want to be looking for.
+
+256
+00:17:50,760 --> 00:17:52,840
+那么，我们几天前有什么？
+So, what did we have a couple of days before?
+
+257
+00:17:53,570 --> 00:17:58,530
+我们有一个开放的低值和一个移动的更高值移动上更高的页面上。
+We had an open low and a move higher value shifting higher up the
+page.
+
+258
+00:17:59,490 --> 00:18:01,530
+相当公平，所以我们看到了价值的转变
+Fair enough, so we've seen this shift in value higher.
+
+259
+00:18:02,390 --> 00:18:04,450
+在67楼的一级停在右侧
+Stopped right on the level at 67's.
+
+260
+00:18:06,320 --> 00:18:09,000
+这是剖面图的尺度，以免混淆。
+That's the scale for the profile, just so there's no confusion.
+
+261
+00:18:09,500 --> 00:18:11,960
+我知道在62点就在资料的高度附近
+I know it's at 62 right near that height on the profile.
+
+262
+00:18:13,060 --> 00:18:14,960
+所以它停在67号
+So it stops up at 67's.
+
+263
+00:18:15,940 --> 00:18:18,080
+然后，我们看到第二天，
+We then see the next day that
+
+264
+00:18:18,950 --> 00:18:20,670
+市场测试慢。
+the market tests slower.
+
+265
+00:18:21,540 --> 00:18:23,060
+我们得到了开放，价值，
+We get an open, in value,
+
+266
+00:18:24,140 --> 00:18:24,360
+上面这里
+up here.
+
+267
+00:18:25,710 --> 00:18:29,950
+我们看到一个更低的移动这是第二天的第一个小时
+We see a move lower. This is the first hour of the next day.
+
+268
+00:18:30,390 --> 00:18:33,110
+开着的地方在开着你调低下班
+We're on with where the open is. You get this shift lower.
+
+269
+00:18:33,670 --> 00:18:34,950
+我们追踪了资料
+We get a tail on the profile.
+
+270
+00:18:36,590 --> 00:18:37,910
+所以这就是买尾巴
+So that's actually buying tail.
+
+271
+00:18:38,940 --> 00:18:43,180
+买家进来，买家降低低价，并推价格回调更高。
+Buyers come in, buyer off the lows, and push that prices back
+higher.
+
+272
+00:18:43,960 --> 00:18:47,640
+你还有这个锤子在K线上
+You also have on the candlesticks this hammer.
+
+273
+00:18:48,520 --> 00:18:52,160
+风格蜡烛再次表明价格可能更高。
+Style candle, which again, indicates the prices could be going
+higher.
+
+274
+00:18:52,560 --> 00:18:57,640
+他们有。我们得到一个近近回到一天的顶部和B -Pock接近更高一天
+They do. We get a close right back at the top of the day and the
+B -Pock near the higher the day as
+
+275
+00:18:57,640 --> 00:19:02,720
+连续两天，B -Pock没有改变，尽管尝试的幅度更低。
+well. So two days in a row, B -Pock has not shifted despite the
+attempt lower.
+
+276
+00:19:03,260 --> 00:19:08,000
+所以现在市场里有短裤交易员们把市场推向这里
+So you've now got shorts in the market, the traders who push the
+market down here.
+
+277
+00:19:08,530 --> 00:19:12,990
+很多人觉得这可能会是短期的
+They're not all going to get out. A lot of them who are feeling
+that this could be a shorter term
+
+278
+00:19:12,990 --> 00:19:17,010
+除非我们开始看到67以上价格回升，否则高位将无法逃出。
+high are not going to get out until we start seeing prices back
+above 67.
+
+279
+00:19:18,540 --> 00:19:22,560
+所以，现在你已经得到了它在你的脑海中，有在市场上的短裤。
+So there you go, you've now got it in your head that there are
+shorts in the market.
+
+280
+00:19:23,200 --> 00:19:27,720
+他们能停手吗？他们在哪里可能停在67岁高位之上？
+Could they all stop out? Where are they likely to stop out above
+that recent high of 67?
+
+281
+00:19:28,580 --> 00:19:34,290
+这说明在67号的休息时间你想找一笔突破交易
+So this tells you that on a break of 67, you want to be looking
+for a breakout trade,
+
+282
+00:19:34,470 --> 00:19:35,410
+你想寻找动力，
+you want to be looking for momentum,
+
+283
+00:19:36,270 --> 00:19:37,830
+你将会寻找音量收集起来，
+you're going to be looking for volume to pick up,
+
+284
+00:19:38,510 --> 00:19:41,670
+价格开始被取出直接出价。
+for prices to start getting taken out and just taken straight
+bid.
+
+285
+00:19:42,150 --> 00:19:43,970
+你会在梯子上看到这个的
+You'll see this on the ladder as it happens.
+
+286
+00:19:44,710 --> 00:19:49,110
+并且要知道，通常这些类型的交易发生在白天很早的时候。
+And be aware that usually these types of trades happen quite
+early on in the day.
+
+287
+00:19:49,330 --> 00:19:51,170
+所以一旦我们超过这个最初的平衡
+So as soon as we get above this initial balance,
+
+288
+00:19:51,850 --> 00:19:56,170
+也就是66和1/4, 你开始看到移动速度越快越高。
+which is 66 and a quarter, you start seeing that move higher very
+quickly.
+
+289
+00:19:57,600 --> 00:20:03,150
+如果你不在上，再次，这就是理解什么样的日子，它会是什么，
+If you're not on it though, again, this is where understanding
+what type of day it's going to be,
+
+290
+00:20:03,490 --> 00:20:06,810
+然后，你可以开始计划你的交易稍微多一点围绕它。
+you can then start to plan your trades a little bit more around
+that.
+
+291
+00:20:07,250 --> 00:20:11,890
+你知道有可能会有一个巩固阶段在某个时刻，这就是我们
+You know that there's probably going to be a consolidation phase
+at some point, and that's what we
+
+292
+00:20:11,890 --> 00:20:12,470
+上来
+get up here.
+
+293
+00:20:13,570 --> 00:20:17,110
+所以，你现在在寻找进入的地方
+So, you're then looking for places to get in.
+
+294
+00:20:18,110 --> 00:20:18,970
+长或短，
+In a long or short,
+
+295
+00:20:19,630 --> 00:20:25,190
+我更喜欢从长方继续交易以防你再有主动权
+I prefer to continue to trade it from the long side, just in case
+you do get any more initiative
+
+296
+00:20:25,190 --> 00:20:27,830
+购买任何更高的，但是...
+buying any higher, but also...
+
+297
+00:20:27,950 --> 00:20:30,990
+试图测量顶部是更困难的一点点。
+Trying to gauge the top is that little bit more difficult.
+
+298
+00:20:32,190 --> 00:20:34,490
+所以这就是我所要关注的地区
+So, that's the area I'd be looking at.
+
+299
+00:20:34,630 --> 00:20:36,970
+这些指纹，你让F的动作更高了（单列印记）
+These single prints, you had the F's move higher.
+
+300
+00:20:37,630 --> 00:20:43,680
+然后G的返回下来创造了一个小 71和1/4。
+The G's then came back down and created a low around 71 and a
+quarter.
+
+301
+00:20:44,380 --> 00:20:48,900
+因此，我希望能买回71的底片
+I would therefore be looking to buy any dips back towards 71's.
+
+302
+00:20:49,400 --> 00:20:52,920
+你能停下来退到这个单列印记下面吗？
+Will you stop back below this single print?
+
+303
+00:20:53,180 --> 00:20:55,820
+所以，停止69个半 -ish。
+So, stops 69 and a half -ish.
+
+304
+00:20:56,780 --> 00:21:01,240
+风险奖励很紧然后你就想找回这个幅度的轮回
+Quite a tight risk reward and then you're just looking for
+rotation back up this range,
+
+305
+00:21:01,240 --> 00:21:06,680
+回到《保护残疾人及保护残疾人国际公约》,然后或许在一天的某个高度或某个地方，然后朝向《保护残疾人国际宣言》（成交量控制点）
+back up towards the VPOC and then perhaps somewhere towards the
+height of the day as well towards
+
+306
+00:21:06,680 --> 00:21:08,880
+77 - 76地区。
+the 77 -76 area.
+
+307
+00:21:09,680 --> 00:21:12,740
+所以这就是我在P形的一天要找的东西
+So that's what I'd be looking for on a P -shaped day.
+
+308
+00:21:13,320 --> 00:21:18,660
+它告诉你什么类型的交易你想在早期看什么然后想做什么
+It tells you the type of trading you want to be looking at early
+and then what you want to be doing
+
+309
+00:21:18,660 --> 00:21:23,240
+稍稍晚一点，因为你知道人们会开始出走，他们会
+a little bit later on as well because you know that people are
+going to start to get out and they'll
+
+310
+00:21:23,240 --> 00:21:23,940
+快点出去
+get out quick.
+
+311
+00:21:26,220 --> 00:21:28,100
+让我们来看看趋势日。
+So let's have a look at trend day.
+
+312
+00:21:28,520 --> 00:21:29,560
+这有点不同。
+This is slightly different.
+
+313
+00:21:31,000 --> 00:21:36,640
+你看到一个主动的动作，然后价值观继续上升随着移动，
+You see an initiative move and then values continues to rise with
+the move,
+
+314
+00:21:36,920 --> 00:21:40,680
+明显在趋势日更高。 趋势日低，你会看到值继续下降 。
+obviously on a trend day higher. Trend day low, you will see
+value continue to dip.
+
+315
+00:21:41,940 --> 00:21:44,180
+我们对此有一些线索吗？
+So have we had a few clues to this? Yes, we have.
+
+316
+00:21:45,460 --> 00:21:48,980
+我们的DAX范围很广
+We've got a large range on the DAX.
+
+317
+00:21:49,180 --> 00:21:53,720
+这是每天的图表。所以我们有一个月中最美好的部分，整个一月份，
+This is a daily chart. So we've had, well, the best part of a
+month, the whole of January,
+
+318
+00:21:53,940 --> 00:21:57,280
+接近，射程已锁定，1月份很晚了（突破）
+almost, range bound. This is late on in January, the breakout.
+
+319
+00:21:58,430 --> 00:21:59,490
+我们有一个
+We've had a
+
+320
+00:22:00,820 --> 00:22:04,080
+尝试失败 。
+failed attempt lower and close back in the range.
+
+321
+00:22:04,660 --> 00:22:08,940
+所以当你一看到这个，你应该认为我们很有可能测试一下
+So immediately when you see that, you should be thinking there's
+a good chance that we'll test the
+
+322
+00:22:08,940 --> 00:22:12,100
+范围的另一侧，然后很可能也打破它。
+other side of the range and then quite possibly break it as well.
+
+323
+00:22:12,760 --> 00:22:17,460
+这就是我们拥有的。我们有了突破，你看到了价值更高的转变。
+This is what we've got. We've got the breakout and you see value
+shift higher.
+
+324
+00:22:19,180 --> 00:22:23,180
+所以，这是第一次初次分手向这个高93。
+So that's on the first initial break up towards this high at 93.
+
+325
+00:22:24,490 --> 00:22:28,110
+然后，你得到93秒的分数和价值转移再次提高。
+You then get the break of 93s and value shift higher once more.
+
+326
+00:22:28,770 --> 00:22:32,490
+然后在白天的晚些时候，我们得到价值的变化再次提高。
+And then later on in the day, we get value shifting higher again.
+
+327
+00:22:34,250 --> 00:22:36,710
+就是这样，这就是你趋势日得到的
+So there you have it. That's what you get on a trend day.
+
+328
+00:22:37,030 --> 00:22:39,330
+你得到多个单指纹（单列印记）
+You get multiple single prints and
+
+329
+00:22:42,320 --> 00:22:44,100
+继续上市投标。
+this continued bid in the market.
+
+330
+00:22:44,420 --> 00:22:50,840
+所以有点像P -形的一天，你会看到更多的突破型交易
+So a bit like a P -shaped day, you are going to be looking at
+more breakout type trades and you're
+
+331
+00:22:50,840 --> 00:22:53,240
+也想看看...
+also going to be wanting to look at...
+
+332
+00:22:53,320 --> 00:22:56,340
+以趋势为基础的交易，这些是像撤退一样的东西（回撤）
+Trend -based trades. These are things like pullbacks.
+
+333
+00:22:56,720 --> 00:22:59,100
+我们再次看到这一退到一个印数（回撤、单列印记）
+Once again, we see this pullback to single print.
+
+334
+00:22:59,260 --> 00:23:03,480
+这也是我特别喜欢的交易，特别是在DAX。
+This is a particularly favorite trade of mine, particularly in
+the DAX as well.
+
+335
+00:23:03,620 --> 00:23:08,400
+然后，你得到这个回移，Qs做单一的打印（单列印记）
+I think it works very well. Then you get this moveback, the Qs
+make the single print,
+
+336
+00:23:09,040 --> 00:23:11,720
+Rs测试回来，这是你买的机会
+the Rs test back. That's your opportunity to buy.
+
+337
+00:23:12,530 --> 00:23:14,290
+然后市场又再次高涨
+And then the market moves higher once again.
+
+338
+00:23:14,890 --> 00:23:16,930
+继续往上移动
+So look for this continued move higher.
+
+339
+00:23:17,170 --> 00:23:18,870
+你会看到市场中大量流动。
+You will see a lot of flow in the market.
+
+340
+00:23:19,470 --> 00:23:21,430
+通常也会看到数量的增长。
+You will generally see volume increase as well.
+
+341
+00:23:21,610 --> 00:23:25,410
+你可以看到这里的音量接收器其实不是那么大的一天
+You do see volume pick up here. Not actually such a big day.
+
+342
+00:23:25,850 --> 00:23:26,230
+再说一遍
+So again,
+
+343
+00:23:27,090 --> 00:23:32,890
+以市场工作有多好而言，数量并不支持更高价值的情绪。
+in terms of how good a jobs the market doing, volume is not
+supporting the mood higher in value.
+
+344
+00:23:33,790 --> 00:23:35,550
+也增加了一点疑问。
+So does add a bit of question.
+
+345
+00:23:36,190 --> 00:23:37,810
+但是，你应该看到价值的移动更高。
+But you should see value shifting higher.
+
+346
+00:23:38,350 --> 00:23:42,860
+你应该找一个指纹然后从交易的角度来说，你必须撤退（回撤、单列印记）
+You should be looking for single prints. And then in terms of
+trades, you have to pullbacks and
+
+347
+00:23:42,860 --> 00:23:44,120
+继续型贸易。
+continuation type trades.
+
+348
+00:24:00,170 --> 00:24:00,750
+下一个
+Next up,
+
+349
+00:24:01,630 --> 00:24:02,310
+平衡日。
+balance day.
+
+350
+00:24:03,180 --> 00:24:08,140
+现在，平衡日得到的是双端都有尾尾巴，买进，买入，买进
+Now, what you get with balance day is you see a tail at both
+ends, you have buy -in -tail and a
+
+351
+00:24:08,140 --> 00:24:08,760
+卖尾巴
+selling tail.
+
+352
+00:24:09,810 --> 00:24:15,450
+另外，你很早就看到平衡日的东西是双方的断裂
+Also, something that early on you quite often see on a balance
+day is a break of both sides of the
+
+353
+00:24:15,450 --> 00:24:16,030
+初步余额。
+initial balance.
+
+354
+00:24:16,790 --> 00:24:20,720
+所以，我们得到它早期这些最后的指纹在这里。
+So we get it early on these end prints down here.
+
+355
+00:24:20,860 --> 00:24:24,220
+所以，你得到最后的打印休息时间这是现金头半小时
+So you get the end print break. This being the first half hour of
+the cash.
+
+356
+00:24:25,040 --> 00:24:30,930
+然后你得到结局市场转高和你得到的结局打破在另一侧。
+You then get the ends so the market turns higher and you get the
+ends break out on the other side.
+
+357
+00:24:31,460 --> 00:24:33,700
+然后我们看到旋转的两面方向。
+We then see rotation both directions.
+
+358
+00:24:34,220 --> 00:24:34,400
+你得到
+You get
+
+359
+00:24:35,920 --> 00:24:36,860
+P 时段，
+P's,
+
+360
+00:24:37,560 --> 00:24:37,900
+Q 时段，
+Q's,
+
+361
+00:24:38,770 --> 00:24:41,570
+很遗憾，因为这个缩放，你看不到Q的尾巴
+unfortunately because of the scaling, you don't see the tail on
+the Q.
+
+362
+00:24:42,270 --> 00:24:43,510
+所以Q越高越好
+So Q's go higher,
+
+363
+00:24:44,330 --> 00:24:44,950
+R调低点
+R's go lower,
+
+364
+00:24:46,570 --> 00:24:52,330
+所以，你可以看到，这个继续只是在旋转，在射程上和下。
+S's then come back in. So you are seeing this continued just
+rotation up and down the range.
+
+365
+00:24:53,170 --> 00:24:58,190
+特别是当你在M's和N的指纹上看见的时候
+What this tells you quite early on, particularly as you saw it on
+the M's and N prints, is that you
+
+366
+00:24:58,190 --> 00:24:59,990
+不想去寻找突破性交易。
+do not want to be looking for breakout trades.
+
+367
+00:25:00,610 --> 00:25:04,510
+你不想去寻找旗帜和继续交易的类型。
+You don't want to be looking for flags and continuation type
+trades.
+
+368
+00:25:04,990 --> 00:25:08,430
+当我们开始到达高点时，你正在寻找排气量下降。
+When we start getting to the high, you're looking for volume to
+dip off.
+
+369
+00:25:08,690 --> 00:25:14,130
+你在找某种图表图案让你能换回交易
+You're looking for some kind of chart pattern that gives you a
+trade for a reversal.
+
+370
+00:25:15,770 --> 00:25:21,070
+在任何级别上，超越了当今最极端的级别，变得更加强大。
+At any levels that are sort of beyond the extremes of the day,
+become stronger levels.
+
+371
+00:25:21,390 --> 00:25:22,990
+所以，给你一个可能的进入。
+So give you a possible entry there.
+
+372
+00:25:23,650 --> 00:25:25,990
+所以，这就是你想如何寻找交易这些平衡日。
+So that's how you want to look to trade these balance days.
+
+373
+00:25:26,790 --> 00:25:28,150
+平衡日相当常见。
+Balance days are quite common.
+
+374
+00:25:29,050 --> 00:25:30,730
+正如我所说的，市场从
+Market, as I say, shifts from
+
+375
+00:25:31,660 --> 00:25:38,000
+大部分时间，市场没有以适当的趋势类型走向
+Inbalance to balance. The majority of the time, the market is not
+trending in a proper trend type
+
+376
+00:25:38,000 --> 00:25:39,780
+一天，你确实看到了很多的平衡日
+day. You do see a lot of balance days.
+
+377
+00:25:40,360 --> 00:25:45,540
+所以习惯早早发现它们然后改变策略
+So getting used to spotting them early and then changing your
+strategy accordingly is very
+
+378
+00:25:45,540 --> 00:25:46,080
+很重要的。
+important.
+
+379
+00:25:47,410 --> 00:25:50,090
+但最终你会在平衡日看到这一点。
+But ultimately that is what you're going to see on a balance day.
+
+380
+00:25:50,550 --> 00:25:52,790
+这些确实需要很大的耐心。
+These do require a lot of patience.
+
+381
+00:25:53,170 --> 00:25:57,180
+贸易不仅开放，而且直奔你期望的地方。
+Trades do not just open and then move straight to where you
+expect.
+
+382
+00:25:57,740 --> 00:26:00,360
+当你在寻找这些逆向交易时
+When you are looking for these reversal trades,
+
+383
+00:26:01,180 --> 00:26:06,180
+所以说这是这里的一个水平，你设法进入了海滨的低谷。
+so say this was a level down here, you managed to get in towards
+these lows of the Seaprins.
+
+384
+00:26:06,800 --> 00:26:11,460
+你只是想回到这些交易的中点
+You're only really looking to, back to the midpoint on these
+trades,
+
+385
+00:26:12,360 --> 00:26:17,000
+可能回到最初的平衡水平低点。
+maybe back to the initial balance low. You're not looking
+necessarily to take the trade and run it
+
+386
+00:26:17,000 --> 00:26:18,240
+一路回到高处
+all the way back to the high.
+
+387
+00:26:19,110 --> 00:26:23,670
+回到中点回到最初的余额这就是你想要的
+Any movement back to the midpoint, back towards the initial
+balance, that's where you want to be
+
+388
+00:26:23,670 --> 00:26:30,090
+同样，在平衡日上，参与这个领域，
+taking the profits on them. Likewise, on a balance day, getting
+involved in this area,
+
+389
+00:26:32,210 --> 00:26:35,230
+以价值计算，这是一个相当危险的游戏。
+in value, is quite a dangerous game.
+
+390
+00:26:36,260 --> 00:26:40,800
+市场很容易从价值上移动市场也很容易移动
+It's very easy for the market to move higher from value, and it's
+very easy for the market to move
+
+391
+00:26:40,800 --> 00:26:47,730
+低一点，呆在外面，忍受这些逆向和反向的状态
+lower. So, staying out of there, being patient for these reversal
+and contrarian
+
+392
+00:26:47,730 --> 00:26:51,230
+贸易类型在平衡型日绝对是可取的。
+type trades is definitely advisable on a balance type day.
+
+393
+00:26:52,010 --> 00:26:56,690
+所以，让我们在稍稍有趣的一天，双倍分布。
+So let's move on slightly more interesting day, a double
+distribution.
+
+394
+00:26:57,860 --> 00:27:02,860
+现在，你现在得到的是你有两个非常突出的价值区间域在这里可以看到，
+Now what you get on these days is you get two very prominent
+value areas you can see here and
+
+395
+00:27:04,500 --> 00:27:08,800
+在这里。 对待这些第二天基本上作为两个不同的天。
+here. Treat these the next day essentially as two different days.
+
+396
+00:27:09,380 --> 00:27:11,640
+所以基本上你有一个成交量控制点这个
+So you've basically got a VPOC this
+
+397
+00:27:12,990 --> 00:27:15,790
+更低的一天，然后明显红色 成交量控制点 更高。
+lower day and then the obviously red VPOC up higher.
+
+398
+00:27:16,350 --> 00:27:17,990
+所以这就是你想要如何看待他们。
+So that's how you want to look to treat them.
+
+399
+00:27:18,290 --> 00:27:22,230
+通常都用单列印记的指纹来分辨
+They're generally split very clearly by single prints as well.
+
+400
+00:27:22,610 --> 00:27:24,350
+因此，这应作为
+So this should act as
+
+401
+00:27:25,680 --> 00:27:31,960
+如果我们关闭市场，市场应维持在上方的立场
+a A position that the market should hold above if we close
+
+402
+00:27:31,960 --> 00:27:35,300
+如果我们在底部关闭，在上部和下部。
+in the top part and below if we close in the bottom part.
+
+403
+00:27:36,030 --> 00:27:39,590
+所以这就是你想在双倍分配日寻找的东西。
+So that's what you want to look for on a double distribution day.
+
+404
+00:27:39,730 --> 00:27:45,430
+很明显发生的事情是我们移动了更高了你开始得到这样的P
+Clearly what has happened is we've moved higher and you are
+starting off to get this sort of P
+
+405
+00:27:45,430 --> 00:27:46,270
+- 形型的一天。
+-shaped type day.
+
+406
+00:27:48,030 --> 00:27:53,150
+不过，显然有新的信息或新的倡议，也许一个新的职位已经确定，
+However, clearly there's been new information or new initiative,
+perhaps a new position established,
+
+407
+00:27:54,190 --> 00:27:55,190
+提升市场，
+move the market higher,
+
+408
+00:27:56,460 --> 00:27:58,820
+并且用它来推出价值。
+And push value with it as well.
+
+409
+00:27:59,640 --> 00:28:04,620
+所以第二天的问题能否维持在这些高地的价值？
+So the question the next day comes down to, can value maintain at
+these higher areas?
+
+410
+00:28:05,060 --> 00:28:09,240
+是在那边再次被接受吗？还是要回来填满？
+Is it going to be accepted there again? Or does it come back and
+fill in?
+
+411
+00:28:10,010 --> 00:28:16,010
+如果您在双倍分配日打开两个价值区间域中间的某个地方，
+If you get an open somewhere in the middle of the two value areas
+on a double distribution day,
+
+412
+00:28:16,900 --> 00:28:19,900
+我更期待的行业是你实际上看到了
+my more expected trade is you actually see
+
+413
+00:28:21,480 --> 00:28:26,700
+填充的体积和我们将会看到在一个瞬间排满的体积在交易，
+The volume fill out and we'll have a look at that in a moment on
+volume filling out on trades,
+
+414
+00:28:27,220 --> 00:28:30,120
+但这是在双倍分发日之后我所期望的
+but that would be what I'd expect after a double distribution
+day.
+
+415
+00:28:30,360 --> 00:28:34,170
+就贸易而言，它将会是更多的信息。
+In terms of trades on it, it is going to be more the information.
+
+416
+00:28:35,200 --> 00:28:40,860
+这使你在这个第二位升到平衡的第二部分。
+That gets you on this secondary move up into the second part of
+balance.
+
+417
+00:28:41,500 --> 00:28:47,520
+但再一次，一旦你开始看到那个带的范围乐队，你得到这个销售尾巴当我们移动更高
+But again, once you start seeing that range band that you get
+this selling tail as we move higher as
+
+418
+00:28:47,520 --> 00:28:52,520
+一旦你看到那个卖尾巴的尾巴再说一遍你就会得到那个单一的印刷行业（单列印记）
+well, once you start seeing that selling tail, then again, you've
+got that single print trade and
+
+419
+00:28:53,050 --> 00:28:59,170
+你知道，你将不得不看到一点点的耐心并观看一天旋转。
+you know that you're going to have to see a little bit of
+patience and watch the day rotate.
+
+420
+00:28:59,790 --> 00:29:06,110
+在K线上，这个区域的价值分布较低。
+On the candlestick chart. This lower distribution of value is
+this area
+
+421
+00:29:06,110 --> 00:29:09,930
+基本上它是一个小趋势频道，
+here. It is essentially a small trend channel,
+
+422
+00:29:10,370 --> 00:29:12,230
+但是我们只是看到值旋转。
+but we are just seeing value rotate.
+
+423
+00:29:13,030 --> 00:29:15,430
+利息区域，最初余额的顶部。
+Area of interest, top of the initial balance.
+
+424
+00:29:16,950 --> 00:29:21,990
+最初的平衡中没有任何强力的推动这给了你一笔交易
+We don't see any strong push inside the initial balance, and
+that's giving you a trade there.
+
+425
+00:29:22,510 --> 00:29:25,910
+所以任何低到它，提供买和移动向上。
+So any dips down to it, do offer a buy and a move back higher.
+
+426
+00:29:26,860 --> 00:29:31,780
+正如我所说如果你最初认为今天是P形的一天那你就会看到
+And as I say, if you're initially thinking this is a P -shaped
+day, then you are going to be looking
+
+427
+00:29:31,780 --> 00:29:37,110
+大约10,11,12 区域在这里，
+to be getting out around those 10s, 11s, 12s area somewhere here,
+
+428
+00:29:37,830 --> 00:29:40,310
+看看那个P形的一天这就是你得到双倍分布的原因
+look at that P -shaped day. So that's what you've got to a double
+distribution.
+
+429
+00:29:42,400 --> 00:29:44,900
+再说一次，你正在寻找更多的回撤类型的交易，
+Again, you're looking more for pullback type trades,
+
+430
+00:29:45,660 --> 00:29:46,260
+范围 - 全球贸易。
+range -bound trade.
+
+431
+00:29:46,910 --> 00:29:52,170
+这是信息让你的下一步行动更上一层楼
+It's the information that gives you the next initiative move
+higher.
+
+432
+00:30:05,930 --> 00:30:07,750
+我每周开始做这个
+I do this at the beginning of every week.
+
+433
+00:30:07,930 --> 00:30:11,870
+我检查周刊的简介并标注本周的关键领域
+I check my weekly profiles and mark on the very key areas for the
+week,
+
+434
+00:30:12,070 --> 00:30:16,370
+特别是每周价值地区高，每周价值地区低（价值区间上沿、价值区间下沿）
+notably the weekly value area high, the weekly value area low,
+
+435
+00:30:17,020 --> 00:30:17,860
+每周的成交量控制点。
+the weekly VPOC.
+
+436
+00:30:19,770 --> 00:30:23,470
+这些都是关键领域我想考虑和形状简介。
+They're key areas that I want to be considering and also the
+shape of the profile.
+
+437
+00:30:23,810 --> 00:30:28,630
+如你所见，我们基本上有双重分发周在这里，在美国。
+As you can see, we've essentially got a double distribution week
+here on the U.S.
+
+438
+00:30:29,610 --> 00:30:35,490
+这样做的办法是让你可以计划好一点的时间计划好一点计划好你的想法
+What this will do is it allows you to plan your time a little bit
+better and plan how you think the
+
+439
+00:30:35,490 --> 00:30:39,500
+我们在这里看到的，这是我的旧图表之一
+week's going to develop. What we saw here, this is one of my old
+charts,
+
+440
+00:30:39,740 --> 00:30:40,400
+因此，说明。
+hence the annotation.
+
+441
+00:30:41,380 --> 00:30:43,240
+每天结尾时我都会记下图表
+I annotate charts at the end of each day,
+
+442
+00:30:44,380 --> 00:30:48,550
+这样我就能回顾一下分析一下我一天里做得有多好
+just so I can have a look back and analyse how well I've done on
+a day,
+
+443
+00:30:48,650 --> 00:30:50,450
+分析我一直在寻找的东西
+analyse things that I've been looking for.
+
+444
+00:30:51,420 --> 00:30:56,220
+我们在这里看到的，我们得到了一个倒转蜡烛在上周的末。
+What we saw here, we got a reversal candle at the end of the
+previous week.
+
+445
+00:30:57,170 --> 00:31:02,720
+红蜡烛是今天的第一天
+This red candle here is this day here for the beginning of the
+day.
+
+446
+00:31:02,900 --> 00:31:07,200
+现在还很早，现在，你得到什么，就像我说的，
+This is quite early on in the day. Now, what you get, as I said,
+
+447
+00:31:07,400 --> 00:31:12,400
+因为我们在这两个有价值的领域之间
+with that double distribution, because we're in between these two
+areas of value,
+
+448
+00:31:14,040 --> 00:31:19,220
+你期望在我们看到太多动作前填满一些东西，这就是你得到的。
+you expect some kind of filling out before we see too much move,
+and that is exactly what you get.
+
+449
+00:31:20,440 --> 00:31:24,740
+突然间，这告诉你一周的开始很可能是缓慢的，
+All of a sudden, what that tells you is the beginning of the
+week's likely to be slow,
+
+450
+00:31:25,100 --> 00:31:29,600
+尽管事实上你已经得到了这个非常清晰的反向蜡烛而你期待移动的更高
+despite the fact you've got this very clear reversal candle and
+you're expecting to move higher
+
+451
+00:31:29,600 --> 00:31:30,280
+整个星期。
+through the week.
+
+452
+00:31:31,110 --> 00:31:35,770
+最初，直到这个值或这个量值和值填补一点点，
+Initially, until this value or this volume and value fills out a
+little bit,
+
+453
+00:31:36,070 --> 00:31:41,500
+你不可能在一周内突然看到一个大动作
+it's unlikely that you're going to see a big move on the week
+straight off.
+
+454
+00:31:42,180 --> 00:31:43,960
+所以，等待它填满。
+So, wait for that to fill out.
+
+455
+00:31:44,160 --> 00:31:46,740
+你也有买东西的非常明显的机会
+You've got very clear opportunities for a buy as well.
+
+456
+00:31:46,960 --> 00:31:48,580
+上一个每周的成交量控制点
+You've got the previous weekly VPOC,
+
+457
+00:31:49,840 --> 00:31:53,620
+所以，你期待市场回来测试它。
+very prominent. So, you expect the market to come back and test
+it.
+
+458
+00:31:53,740 --> 00:31:54,300
+我们明白了
+We get that.
+
+459
+00:31:55,240 --> 00:32:00,800
+因为你期望的数量填满，它给你一个非常好的机会买一个
+And because you're expecting a fill out of volume, it gives you a
+very good opportunity to buy for a
+
+460
+00:32:00,800 --> 00:32:01,680
+高点旋转。
+rotation higher.
+
+461
+00:32:03,040 --> 00:32:07,820
+最终，为了看到贸易工作，你确实想超越这个每周价值区间。
+Ultimately, to see the trade work, you do want to get above this
+weekly value area.
+
+462
+00:32:08,590 --> 00:32:10,530
+如果您能超过周值高的地区（价值区间上沿）
+If you can get above the weekly value area high,
+
+463
+00:32:11,350 --> 00:32:17,110
+如果每周的上一天可以转换值，那么您就可以有机会提高页数
+you've then got the opportunity to move higher if you can shift
+value on the day above the weekly
+
+464
+00:32:17,110 --> 00:32:22,030
+值也高。 关键要注意的是，它正在查看复合体的体积 （价值区间上沿）
+value area high as well. Key thing to note, and this is looking
+at volume on a composite.
+
+465
+00:32:23,200 --> 00:32:29,160
+这个区域是综合图上 2934 最高体积区域。
+This area here is 2934's highest volume area on the composite
+chart.
+
+466
+00:32:29,440 --> 00:32:35,060
+这一综合分析的是较长时期的交易量。
+This composite looks at the volume traded over a longer period.
+
+467
+00:32:36,180 --> 00:32:42,140
+再一次，如果你从2934年的每周的上方开始看到这个轮回
+And so once again, if you start seeing this rotation through
+those 2934's back above the weekly
+
+468
+00:32:42,140 --> 00:32:45,400
+区域值高，然后您可以预计该移动会高（价值区间上沿）
+value area high, then you can be expecting that move high.
+
+469
+00:32:45,580 --> 00:32:51,260
+但在那之前，它只是让你知道如何期待这周再次出局。
+But until then, it just gives you that idea of how you expect the
+week to pan out once again.
+
+470
+00:32:52,710 --> 00:32:55,270
+它也让你在沙子上有点像一条线。
+It's also giving you a bit of a line in the sand.
+
+471
+00:32:55,630 --> 00:33:02,020
+这是在K线上你期待最后的机会买下市场
+This is where on a candlestick chart you expect the last chance
+to buy the market
+
+472
+00:33:02,020 --> 00:33:03,900
+将退出平均真实波幅83s。
+to be out of the ATR 83s.
+
+473
+00:33:04,240 --> 00:33:09,410
+然而，你确实意识到或者你确实注意到低值的弱价值区间域是下面5个秒（价值区间下沿）
+However, you do realize or you do notice the weak value area low
+is five ticks below.
+
+474
+00:33:09,890 --> 00:33:15,210
+要么给你一个股票要么给你买78和AT3的机会
+So it either gives you a stock below it or an opportunity to buy
+the 78s as well as the AT3s.
+
+475
+00:33:15,450 --> 00:33:19,710
+所以，这就是我如何看待每周的简介。 一定要在开始的时候，标记您的级别
+So that's how I look at a weekly profile. Make sure you mark your
+levels down at the beginning of
+
+476
+00:33:19,710 --> 00:33:20,010
+每周。
+the week.
+
+477
+00:33:22,910 --> 00:33:27,670
+这是一种把这一切结合在一起，但有些东西，我确实看到了相当多，
+This is kind of a putting it all together, but something that I
+do look at as well quite a lot,
+
+478
+00:33:28,150 --> 00:33:28,850
+一次设定。
+one time framing.
+
+479
+00:33:29,870 --> 00:33:36,710
+一时间框架是您在低高或高处的一致移动位置
+One time framing is where you get a consistent move of lower
+highs or higher
+
+480
+00:33:36,710 --> 00:33:37,070
+低点。
+lows.
+
+481
+00:33:37,790 --> 00:33:41,430
+在这个例子中，这是欧元的美元货币。
+So in this example, this is the Euro's dollar currency.
+
+482
+00:33:42,470 --> 00:33:46,830
+你得到一个较低的高，一个较低的高，低的高，较低的高，
+You get a lower high, a lower high, a lower high, a lower high,
+
+483
+00:33:47,030 --> 00:33:47,810
+a 低高。
+a lower high.
+
+484
+00:33:48,870 --> 00:33:54,370
+这说明市场永远不会反向测试也因为你看不到
+What this is showing is that the market is never testing back,
+but also because you're not seeing
+
+485
+00:33:54,370 --> 00:33:58,190
+任何扩展，你也没有看到任何真正的主动性降低。
+any extension, you're not seeing any real initiative lower
+either.
+
+486
+00:33:59,130 --> 00:34:03,150
+它表明，短期参与者控制着市场。
+It indicates that the shorter term players are in control of the
+market.
+
+487
+00:34:03,810 --> 00:34:08,450
+没有真正的主动性，也没有尝试真正的测试反向。
+There's no real initiative, there's no attempt to really test
+back either.
+
+488
+00:34:09,110 --> 00:34:13,390
+所以如果你从贸易的角度或作为交易商来考虑（交易员）
+So if you think of this from a trade point of view or as a
+trader,
+
+489
+00:34:14,610 --> 00:34:18,570
+如果你敢肯定这里有任何移动任何这个梯子
+if you're sure on any of this move here, any of this dip ladder,
+
+490
+00:34:19,680 --> 00:34:22,300
+你没有受到任何压力
+You've not been put under any pressure at all.
+
+491
+00:34:22,800 --> 00:34:27,620
+如果你在前一天高空停留，你从来没有受到任何压力。
+If you put your stop above the previous day's high, you've never
+been put under any pressure.
+
+492
+00:34:28,280 --> 00:34:30,100
+你每天都能加起来
+You've been able to add each day as well.
+
+493
+00:34:30,320 --> 00:34:34,580
+我说的是一个稍微更长的期，潜在的白天交易商不太可能持有这些交易（交易员）
+I'm talking for a slightly longer term, prospective day traders
+are unlikely to hold these trades.
+
+494
+00:34:35,630 --> 00:34:36,490
+但是
+But the
+
+495
+00:34:37,430 --> 00:34:41,240
+参加者坚持这样做的时间最短。
+shortest time frame participants are holding on to this.
+
+496
+00:34:41,420 --> 00:34:42,240
+他们没有压力
+They're under no pressure.
+
+497
+00:34:43,120 --> 00:34:49,480
+经常发生的事情是一次时间框架的结尾，你看到移动把它全部带走
+And what often will then happen is at the end of the one time
+framing, you see the move take it all
+
+498
+00:34:49,480 --> 00:34:52,040
+后退。这就是你得到的
+back. And that's what you get on
+
+499
+00:34:52,720 --> 00:34:53,820
+搬过来
+this move over here.
+
+500
+00:34:54,890 --> 00:34:59,430
+你也有一些可怜的高个子，穷个高个子的意思是，你看不到任何多余的东西。
+You've also got some poor highs. What is meant by poor high is
+you don't see any excess.
+
+501
+00:35:00,010 --> 00:35:02,250
+你想在高尾巴上看见
+You want to see at a high a tail.
+
+502
+00:35:02,820 --> 00:35:04,020
+这就是你在这里得到的。
+This is what you get here.
+
+503
+00:35:04,700 --> 00:35:07,720
+这表示高点，你看，销售在高点。
+That indicates the high. You see that selling comes in at the
+high.
+
+504
+00:35:08,220 --> 00:35:10,740
+我们没有看到任何过剩在所有这些天。
+We're not seeing any excess on all of these days.
+
+505
+00:35:11,300 --> 00:35:15,000
+这真是一件坏事，所以他们又成为目标了
+And that is quite a bad thing. So there, again, they become
+targets.
+
+506
+00:35:16,580 --> 00:35:18,340
+一次设定结束，
+Once the one time framing ends,
+
+507
+00:35:19,060 --> 00:35:20,970
+并且我们得到这个突破。
+which we get on this breakout.
+
+508
+00:35:22,020 --> 00:35:24,780
+那你的生意目标就很清楚了
+Then you've got some pretty clear targets for your trade.
+
+509
+00:35:25,460 --> 00:35:26,420
+现在我
+Now, I've
+
+510
+00:35:27,200 --> 00:35:29,100
+马克在这下面，有线索
+got Mark down here. There's your clue.
+
+511
+00:35:30,060 --> 00:35:34,580
+这是这个序列的第一天，并且它并不总有发生，我们没有真正得到
+It's the first day on this sequence and it doesn't always have to
+happen that we didn't actually get
+
+512
+00:35:34,580 --> 00:35:37,480
+也出现了新的低级所以有一点点线索
+a new low as well. So there's a little bit of a clue.
+
+513
+00:35:38,000 --> 00:35:40,780
+而且，今天的价值会提高。
+Also, value moves higher on this day.
+
+514
+00:35:41,200 --> 00:35:44,580
+所以，你得到一些想法也许移动结束了。
+So you're getting some ideas that perhaps the move is over.
+
+515
+00:35:45,660 --> 00:35:51,840
+第二天，我们觉得单指纹填满了这个，就像（单列印记）
+The following day, we feel the single prints fill out this like
+dip of...
+
+516
+00:35:52,200 --> 00:35:55,260
+这里的体积和时间的减少花在一个区域。
+Volume here and it's dip of time spent in one area.
+
+517
+00:35:56,010 --> 00:36:02,240
+填完之后炸药再往上移动当最终得到一个坚实的突破时
+You get that filled out and then you get the explosive move
+higher as you finally get a solid break
+
+518
+00:36:02,240 --> 00:36:05,560
+上一个高点。 你得到这个移动和
+of a previous high. You get this move up and
+
+519
+00:36:06,730 --> 00:36:09,210
+市场向高点关闭
+the market closes towards the highs of the day.
+
+520
+00:36:09,690 --> 00:36:13,030
+所以，这只是一个时间框架。这是值得注意的事情。
+So that's just a look at one timeframe. It's something to keep an
+eye out for.
+
+521
+00:36:13,550 --> 00:36:16,370
+当然，困难是选择转弯。
+The difficulty is picking the turn, of course.
+
+522
+00:36:17,410 --> 00:36:20,370
+市场可以有一个很长的时间框架。
+Markets can one time frame for quite long periods of time.
+
+523
+00:36:20,610 --> 00:36:26,050
+我特别看到包子花了大约11天还有S & P
+I've seen the buns in particular go for about 11 days as well as
+the S &P.
+
+524
+00:36:26,630 --> 00:36:32,130
+所以要了解你的市场，了解它能在多大程度上在一个时间框架内运行。
+So be aware of your market, be aware of the extent to which it
+can one time frame if it gets going.
+
+525
+00:36:32,670 --> 00:36:36,750
+但请记住，这是告诉你，在市场上的地位通常比较弱，
+But do remember that is telling you that positions are generally
+weaker in the market,
+
+526
+00:36:37,390 --> 00:36:39,870
+没有强势位置实际上在价值上适当转移。
+not strong positions actually properly shift in value.

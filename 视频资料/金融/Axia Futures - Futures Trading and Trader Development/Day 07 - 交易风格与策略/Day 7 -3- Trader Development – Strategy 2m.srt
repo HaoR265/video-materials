@@ -1,0 +1,176 @@
+1
+00:00:02,180 --> 00:00:06,100
+好了，这就是你的策略建立工作表，你可以在你的书本上添加的东西。
+Okay, so here's your strategy building worksheet, something that
+you can add into your playbook.
+
+2
+00:00:06,780 --> 00:00:13,320
+我建议保留Excel格式，为此为他们创建一个文件夹，并创建
+I would recommend keeping this in Excel format and so create a
+folder for them and create
+
+3
+00:00:13,320 --> 00:00:19,440
+原因在于所有公式都应适用于
+a new one for each different trade. Reason for this being is all
+of the formulas should work for the
+
+4
+00:00:19,440 --> 00:00:24,030
+交易。因此，当你在你的滴答中加上赢，
+trades. So as you add in your tick win,
+
+5
+00:00:24,230 --> 00:00:27,390
+你失去的滴答将增加这一切。
+your tick loss is going to add it all up for you.
+
+6
+00:00:27,650 --> 00:00:30,210
+现在有两件事要提
+Now a couple of things to just to mention.
+
+7
+00:00:30,710 --> 00:00:31,750
+就以下方面而言
+In terms of the
+
+8
+00:00:32,670 --> 00:00:38,410
+最初的风滴滴滴滴漏列，也就是您正在寻找的数 。
+Initial tick wind tick loss columns, that's the number of ticks
+that you're looking for on the
+
+9
+00:00:38,410 --> 00:00:38,710
+贸易。
+trade.
+
+10
+00:00:39,370 --> 00:00:44,440
+在利润和亏损方面，按实际的滴数来计算。
+Whereas in the profit and loss, do this in terms of actual ticks
+made.
+
+11
+00:00:44,960 --> 00:00:50,320
+所以我的意思是如果你用20秒最终在五倍，
+So what I mean by this is if you take a 20 tick wind up on a five
+lot,
+
+12
+00:00:50,660 --> 00:00:54,900
+然后利润将达到100 所以，你实际做的滴数。
+then your profit will be 100. So the number of ticks you actually
+made.
+
+13
+00:00:55,220 --> 00:00:57,100
+保证你保持这样。
+So make sure you keep it like that.
+
+14
+00:00:57,480 --> 00:01:01,400
+这样一来，你就能赚到每笔利润和利润的百分比
+That way you'll get your profit per lot as well as your profit
+percentage.
+
+15
+00:01:02,720 --> 00:01:05,120
+所以一切都应该对你很好
+So it should all work out quite nicely for you.
+
+16
+00:01:05,720 --> 00:01:10,280
+再说一遍说出你的行业降低标准如何执行
+Again, name your trade, get the criteria down in it, how you
+execute it,
+
+17
+00:01:10,380 --> 00:01:14,520
+你总是可以回到这些剧本上
+your risk, your performance. You can always just flick back to
+these playbooks as well.
+
+18
+00:01:15,000 --> 00:01:19,900
+如果您想要对此添加任何内容，那么也添加您想要的市场类型
+If you want to add anything to this, then add the type of market
+as well that you would want to be
+
+19
+00:01:19,900 --> 00:01:22,390
+将这些战略纳入贸易。
+trading these strategies in.
+
+20
+00:01:22,590 --> 00:01:23,890
+这是突破策略吗？
+Is this a breakout strategy?
+
+21
+00:01:25,190 --> 00:01:26,250
+也写在名字上
+Put that in the name as well.
+
+22
+00:01:26,950 --> 00:01:30,290
+所以，确保你知道它是否是一个突破策略，继续策略。
+So make sure you know whether it's a breakout strategy, a
+continuation strategy.
+
+23
+00:01:30,980 --> 00:01:34,980
+扭转或有范围限制的战略。
+A reversal or a range -bound strategy.
+
+24
+00:01:35,440 --> 00:01:41,260
+把所有那些东西都放下来，如果你看到一个市场，它就会很容易
+Get all of those things down. It will then make it very easy if
+you're seeing a market that's
+
+25
+00:01:41,260 --> 00:01:42,180
+易挥发。
+picking up in volatility.
+
+26
+00:01:42,920 --> 00:01:45,420
+你可以通过你的剧本移动，但寻找类型的交易。
+You can move through your play, but look for the types of trades.
+
+27
+00:01:46,260 --> 00:01:47,680
+看看他们最近的表现如何
+Look how they've been performing recently.
+
+28
+00:01:48,400 --> 00:01:52,080
+它会给你一个非常好的想法如何执行交易。
+It's going to give you a very good idea on how you can be
+executing the trade.
+
+29
+00:01:52,520 --> 00:01:53,580
+这一切都得花
+It takes all of that.
+
+30
+00:01:54,460 --> 00:01:59,140
+怀疑消失，任何犹豫不决，你只是按照你的剧本执行。
+Doubt away, any hesitation goes and you just execute according to
+your playbook.
+
+31
+00:01:59,480 --> 00:02:05,140
+所以在一段时间内建立这个系统，每一个新的战略，你把它投入进去，它将只是能够评估
+So build this this up over time, each new strategy you put it in,
+and it will just be able to assess
+
+32
+00:02:05,140 --> 00:02:09,940
+如何做，让事情更容易前进，所有只是增加你的过程。
+how you're going, make things a lot easier going forward, all
+just adds into your process.

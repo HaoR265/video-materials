@@ -1,0 +1,1385 @@
+1
+00:00:00,000 --> 00:00:04,820
+这是你每个月会得到的最大机会
+These are some of the biggest opportunities you will get on any
+month.
+
+2
+00:00:05,380 --> 00:00:08,810
+央行的重点是货币政策。
+The focus of the central bank is monetary policy.
+
+3
+00:00:11,970 --> 00:00:17,790
+其思想是，他们用这个来控制通货膨胀，并且它也创造了价格稳定，
+And the idea is they use this to control inflation and it also
+creates price stability in the
+
+4
+00:00:17,790 --> 00:00:23,790
+有些政府，抱歉，央行，控制汇率的差别更大
+economy. Some governments, sorry, central banks, do vary a little
+bit more to control exchange
+
+5
+00:00:23,790 --> 00:00:27,430
+利率，但我们要专注于货币政策方面。
+rates, but we're going to focus just on the monetary policy side
+of it.
+
+6
+00:00:27,830 --> 00:00:30,230
+如此短暂的事情你需要记住。
+So brief few things that you need to remember.
+
+7
+00:00:30,850 --> 00:00:37,260
+它们将控制通货膨胀，通过两个机构来建立稳定。
+They are going to control inflation and create stability through
+either the
+
+8
+00:00:37,260 --> 00:00:38,060
+资金供应，
+supply of money,
+
+9
+00:00:40,390 --> 00:00:42,910
+货币供应或成本
+money supply, or cost
+
+10
+00:00:45,450 --> 00:00:46,680
+钱的钱还有
+of money. And
+
+11
+00:00:49,950 --> 00:00:52,250
+货币成本是利率。
+the cost of money is the interest rate.
+
+12
+00:00:57,000 --> 00:01:03,180
+他们的两个工具，央行，他们真的有，或者它们就是两个目标或两个方法，他们可以
+Their two tools, the central bank has really, or they're the two
+goals or two ways that they can
+
+13
+00:01:03,180 --> 00:01:04,600
+影响通货膨胀。
+affect inflation.
+
+14
+00:01:06,060 --> 00:01:08,240
+那么他们怎么做到的？从利率开始，
+So how do they do it? Start with rates,
+
+15
+00:01:11,340 --> 00:01:16,880
+您需要记住的密钥利率。 现在这些利率因央行而异，但本质上您将有一个 refi
+key rates you need to remember. Now these vary by central bank,
+but essentially you will have a refi
+
+16
+00:01:16,880 --> 00:01:18,740
+利率，再融资利率。
+rate, refinance in rate.
+
+17
+00:01:19,400 --> 00:01:22,320
+这是与央行做生意的成本。
+That is the cost to do business with the central bank.
+
+18
+00:01:23,530 --> 00:01:26,030
+这就是商业银行的成本。
+So that's the commercial bank's cost.
+
+19
+00:01:26,760 --> 00:01:31,300
+从利息的角度来说，然后这个就传给客户了。
+In terms of interest, and this then gets passed on to customers.
+
+20
+00:01:34,020 --> 00:01:36,140
+这是你需要记住的关键所在
+That's the key thing you need to remember there.
+
+21
+00:01:36,600 --> 00:01:40,750
+REFI利率就是这样的所以任何市场
+That's what the REFI rate does. So any market
+
+22
+00:01:41,470 --> 00:01:47,870
+通过央行和央行开展业务的银行之间的业务
+operations between the banks that operate via the central bank
+and the central bank
+
+23
+00:01:47,870 --> 00:01:54,260
+重新筹资率本身就是将使用然后转而采用的利率。
+itself, the refinancing rate is the rate that will be used and is
+then passed on.
+
+24
+00:01:54,500 --> 00:02:00,090
+基本上就是央行贷款利率央行贷款利率
+It's essentially the rate for loans to the central bank, loans
+from the central bank.
+
+25
+00:02:01,940 --> 00:02:03,880
+接下来，你有一个存款率。
+Next up, you have a deposit rate.
+
+26
+00:02:05,400 --> 00:02:07,860
+这是为你们多余的储备准备的
+This is for your excess reserves.
+
+27
+00:02:09,300 --> 00:02:10,200
+银行
+So banks
+
+28
+00:02:12,160 --> 00:02:17,360
+必须在央行存放一定数额的存款。
+have to keep a certain amount of money on deposit at the central
+bank.
+
+29
+00:02:19,460 --> 00:02:23,940
+然后，他们还可以向央行追加资金，
+They can then put additional money at the central bank as well,
+
+30
+00:02:24,020 --> 00:02:29,140
+他们没有借出钱来，而且对钱有一定的利害关系。
+money that they have not lent out and receive some degree of
+interest on it.
+
+31
+00:02:31,080 --> 00:02:34,880
+现实中，你最终会遇到一个消极的不利结果
+What can actually happen is you end up with a situation of
+negative interest,
+
+32
+00:02:35,100 --> 00:02:36,180
+我们从欧洲央行看到了这一点。
+which we've seen from the ECB.
+
+33
+00:02:36,860 --> 00:02:42,500
+目的是强迫银行取走这些多余的储备借出它们来创造更多的钱
+The idea is to force the banks to take those excess reserves and
+lend them out to create more money
+
+34
+00:02:42,500 --> 00:02:43,740
+经济的复苏。
+in the economy.
+
+35
+00:02:44,580 --> 00:02:48,360
+然后额外的货币供应推高了通货膨胀。
+This then the extra money supply pushes up inflation.
+
+36
+00:02:49,060 --> 00:02:51,360
+这就是欧洲央行将通胀推高的目标。
+That was the goal of the ECB to push inflation up.
+
+37
+00:02:51,880 --> 00:02:57,610
+所以存款率的关键在于银行能用他们离开的钱赚多少钱
+So that's the key thing with a deposit rate is how much banks can
+earn on money that they leave
+
+38
+00:02:57,610 --> 00:02:59,810
+存放在央行。
+deposited at the central bank.
+
+39
+00:03:01,490 --> 00:03:07,910
+现在，利率的增、减显然将影响借款和借款。
+Now, obviously the increase or decrease of rates is going to
+affect borrowing and
+
+40
+00:03:07,910 --> 00:03:10,870
+这会影响整个国家
+that is what's going to affect the country as a whole.
+
+41
+00:03:11,720 --> 00:03:13,920
+它会影响公司债券，政府债券
+It's going to affect corporate bonds, government bonds.
+
+42
+00:03:14,180 --> 00:03:16,080
+这会影响房屋贷款抵押贷款
+It's going to affect home loans, mortgages,
+
+43
+00:03:17,060 --> 00:03:21,800
+一般来说，利率上升，借贷下降。
+car finance. So generally, rates going up, borrowing going down.
+
+44
+00:03:22,560 --> 00:03:28,580
+这就是他们如何控制经济，限制人们可以获取的资金数量
+And this is how they control the economy by limiting the amount
+of money that people can get access
+
+45
+00:03:28,580 --> 00:03:34,560
+通过利率，因为您不太可能想以更高利率借款。
+to via rates because you are less likely to want to borrow at a
+much higher rate.
+
+46
+00:03:35,220 --> 00:03:38,420
+下一步，我们可以继续资金供应。
+So next up, we can go on to the money supply.
+
+47
+00:03:39,390 --> 00:03:40,610
+它们如何影响资金供应？
+How do they affect money supply?
+
+48
+00:03:41,670 --> 00:03:45,910
+资金供应受到再融资业务的影响。
+Money supply is affected by refinancing operations.
+
+49
+00:03:49,390 --> 00:03:54,530
+如果你记得的话，你会有回购和反购
+If you remember, you'd have a repo and a reverse repo.
+
+50
+00:03:57,160 --> 00:03:59,720
+购票的想法是央行。
+The idea of the repo is central bank.
+
+51
+00:04:05,330 --> 00:04:08,330
+他们从商业上购买政府债券
+they buy government bonds from commercial
+
+52
+00:04:09,080 --> 00:04:11,160
+银行、购买债券和
+banks, buy bonds and
+
+53
+00:04:12,540 --> 00:04:15,000
+他们怎么办你买东西现金换成其他方式
+what happens to them. You buy something, cash goes the other way.
+
+54
+00:04:16,330 --> 00:04:19,710
+资金供应在反向回流中正在增加。
+Money supply is increasing on the reverse repost.
+
+55
+00:04:20,170 --> 00:04:22,210
+反弹率也是从这里来的。
+This is where the refi rate comes in as well.
+
+56
+00:04:24,240 --> 00:04:30,380
+用于这些再融资业务，因为这些业务基本上将允许我们的债券
+It is used for these refinancing operations because these
+essentially will be allowing the bonds we
+
+57
+00:04:30,380 --> 00:04:34,900
+购买一段时间，而不是购买
+bought for a certain period of time rather than
+
+58
+00:04:37,510 --> 00:04:39,250
+刚买好就搞定了
+Just bought and it's done.
+
+59
+00:04:39,650 --> 00:04:42,950
+这就是所谓的消毒。
+So that that is what is termed as sterilising.
+
+60
+00:04:43,740 --> 00:04:44,860
+所以，
+So the
+
+61
+00:04:49,160 --> 00:04:52,800
+银行会把现金寄出去但最终他们会想要回现金
+bank will send out the cash, but ultimately they will want it
+back.
+
+62
+00:04:53,020 --> 00:04:58,740
+其形式是反向回购央行出售债券
+And this comes in the form of a reverse repo where the central
+bank sells the bonds and
+
+63
+00:05:00,770 --> 00:05:03,910
+从商业银行拿回现金
+takes the cash back from the commercial banks.
+
+64
+00:05:04,610 --> 00:05:05,790
+这减少了货币供应。
+This reduces money supply.
+
+65
+00:05:08,140 --> 00:05:09,440
+以便
+And so as
+
+66
+00:05:11,270 --> 00:05:15,150
+经济中的钱少了就会看到经济放缓
+you've got less money in the economy, you then see a slowing down
+of
+
+67
+00:05:15,850 --> 00:05:18,970
+买入如此缓慢，低通胀。
+Buying and so a slower, lower inflation.
+
+68
+00:05:19,920 --> 00:05:22,000
+最后的是储备需求
+Final thing is reserve requirement.
+
+69
+00:05:27,180 --> 00:05:31,040
+银行必须在央行持有一定数额的资金。
+Banks must hold a certain amount of money with the central bank.
+
+70
+00:05:31,900 --> 00:05:38,240
+因此，如果它们增加储备金要求，储备金要求就相当于
+So if they boost up the reserve requirement, the reserve
+requirement is a percentage of
+
+71
+00:05:38,240 --> 00:05:38,920
+您的家庭成员
+your
+
+72
+00:05:40,470 --> 00:05:43,870
+可借出的总资产或总资产。
+total assets or the total assets that can be lent out.
+
+73
+00:05:44,050 --> 00:05:49,240
+所以说是10%,那么你总得在央行持有10%的股份。
+So say it's 10%, then you've got to always hold 10 % of that at
+the central bank.
+
+74
+00:05:49,740 --> 00:05:51,000
+如果他们把车推到20米
+If they boost it up to 20,
+
+75
+00:05:51,720 --> 00:05:56,590
+然后你可以少借点钱因为你得把20%的存款存到银行
+You can then lend less money because you've got to have 20 % held
+at the bank.
+
+76
+00:05:56,810 --> 00:05:59,210
+所以，这也是他们如何减少经济中的钱。
+So again, that's how they can reduce the money in the economy.
+
+77
+00:06:00,000 --> 00:06:03,180
+在欧洲使用不当
+Not particularly well used in Europe
+
+78
+00:06:04,120 --> 00:06:09,210
+以及美国，但它被人民选举理事会使用得很好，
+and the US, but it is quite well used by the PBOC,
+
+79
+00:06:09,550 --> 00:06:11,390
+中国人民银行
+the People's Bank of China.
+
+80
+00:06:13,660 --> 00:06:19,000
+它们将相当广泛地使用逆向回购和准备金要求费率。
+They will use reverse repo and the reserve requirement rate quite
+extensively.
+
+81
+00:06:20,250 --> 00:06:22,110
+所以要小心那些动作。
+So do watch out for that any moves in that.
+
+82
+00:06:22,290 --> 00:06:27,100
+PBOC公司的关键是，它们在公告中是临时性的。
+The key thing with PBOC, they are ad hoc in announcements.
+
+83
+00:06:29,130 --> 00:06:31,990
+关键是他们的基准率
+And the key thing is their benchmark rate.
+
+84
+00:06:32,370 --> 00:06:34,390
+换做是那个更能动
+That's the one that will get the move rather
+
+85
+00:06:35,070 --> 00:06:39,110
+超过三连R再融资
+than the triple R refinancing
+
+86
+00:06:39,860 --> 00:06:43,930
+需要费率或储备需求费率，我应该说。
+requirement rate or reserve requirement rate, I should say.
+
+87
+00:06:44,550 --> 00:06:44,710
+那么
+So,
+
+88
+00:06:45,410 --> 00:06:46,090
+你们这些大银行，
+you major banks,
+
+89
+00:06:47,860 --> 00:06:49,620
+我们专注于欧洲央行，
+we focused on ECB,
+
+90
+00:06:51,000 --> 00:06:52,100
+联邦和联邦
+Fed and
+
+91
+00:06:54,610 --> 00:06:55,250
+英格兰银行。
+Bank of England.
+
+92
+00:06:58,250 --> 00:07:02,650
+所以，你需要知道的以及你必须真正着手了解这些
+So what you're going to have to need to know and that you've got
+to really set on this, know these
+
+93
+00:07:02,650 --> 00:07:02,990
+事实。
+things.
+
+94
+00:07:03,970 --> 00:07:07,930
+你想知道他们的利率或人们关注的利率。
+You want to know their rates or the rates that people focus on.
+
+95
+00:07:08,050 --> 00:07:11,250
+所以欧洲央行，那是你的仓库和ReFI。
+So with the ECB, that's your depot and REFI.
+
+96
+00:07:13,120 --> 00:07:18,270
+美联储是美联储的资金利率，英格兰银行是目标利率。
+The Fed is the Fed funds rate and with the Bank of England is the
+target rate.
+
+97
+00:07:20,830 --> 00:07:23,690
+你也会想知道任何非常措施
+You also are going to want to know any extraordinary measures.
+
+98
+00:07:23,970 --> 00:07:26,710
+现在，这些变化可以随着时间而改变，但与欧洲央行不同。
+Now these can change over time but with the ECB.
+
+99
+00:07:27,390 --> 00:07:32,510
+美联储现在没有英格兰银行也有（量化宽松）
+You've got QE. The Fed doesn't have any at the moment and Bank of
+England has QE.
+
+100
+00:07:33,070 --> 00:07:39,070
+所以要知道这些措施是什么。 要非常清楚那些措施，因为在任何时刻，它们能够改变
+So know what those measures are. Be very clear on those because
+at any point that they can change is
+
+101
+00:07:39,070 --> 00:07:41,910
+会给你一个大机会
+going to give you a big opportunity.
+
+102
+00:07:42,730 --> 00:07:44,810
+他们什么时候见面？
+When do they meet? They all meet the same.
+
+103
+00:07:45,150 --> 00:07:46,670
+每年8次。
+It is eight times per year.
+
+104
+00:07:49,890 --> 00:07:52,390
+保证你永远在他们身边
+So make sure you are always there for them.
+
+105
+00:07:52,960 --> 00:07:58,260
+如果你这样看待它，仅仅从这三个银行，你每年有24次会议。
+If you look at it this way, just from these three banks, you have
+got 24 meetings a year.
+
+106
+00:07:58,620 --> 00:08:02,560
+每年有24个非常，非常大的机会
+That's 24 very, very big opportunities every year.
+
+107
+00:08:02,740 --> 00:08:05,540
+所以，知道这些，知道它们何时出来。
+So, know these, know exactly when they come out.
+
+108
+00:08:06,160 --> 00:08:08,960
+还有，在这些会议中，了解会议的形式，会发生什么。
+Also, with these meetings, know the format, what happens.
+
+109
+00:08:09,340 --> 00:08:10,920
+与欧洲央行一起，你将举行新闻发布会。
+So, with the ECB, you get a press conference.
+
+110
+00:08:12,620 --> 00:08:15,000
+与美联储，你得到四次新闻发布会，
+With the Fed, you get four press conferences,
+
+111
+00:08:19,600 --> 00:08:23,580
+这些是员工经济预测我们稍后再谈
+and these come with staff economic projections, which we'll talk
+about in a moment.
+
+112
+00:08:24,320 --> 00:08:26,680
+还有英格兰银行，你拥有QIR
+And with the Bank of England, you have the QIR.
+
+113
+00:08:27,710 --> 00:08:31,450
+季度通货膨胀报告那时他们还要开新闻发布会
+The quarterly inflation report. That is when they also have a
+press conference.
+
+114
+00:08:32,110 --> 00:08:34,610
+那是一个观看并且显然有4个。
+That's the one to watch and obviously there are four of those.
+
+115
+00:08:35,030 --> 00:08:38,600
+因此，欧洲央行将举行八次会议。
+So with the ECB you get eight conferences.
+
+116
+00:08:39,520 --> 00:08:41,180
+和另外两个...
+With the other two you will get...
+
+117
+00:08:41,670 --> 00:08:43,570
+你总是会从他们那里得到证词
+You will always get a statement from them.
+
+118
+00:08:44,530 --> 00:08:44,970
+不过...
+However...
+
+119
+00:08:45,920 --> 00:08:52,140
+每年只能从美联储或美联储那里得到4次的问答
+You will only get any kind of Q &A every four times a year from
+the Fed or the
+
+120
+00:08:52,140 --> 00:08:52,600
+英格兰银行。
+Bank of England.
+
+121
+00:08:53,420 --> 00:08:58,560
+并且总是，当你交易这些，想想市场的期望，它们实际上是什么
+And always, when you are trading these, think about the market
+expectations, what they actually are
+
+122
+00:08:58,560 --> 00:09:00,460
+期望从这些会议中出来。
+expecting to come out of these meetings.
+
+123
+00:09:01,100 --> 00:09:02,080
+这会影响贸易
+That's going to be influence trade.
+
+124
+00:09:03,780 --> 00:09:04,220
+最后，
+Finally,
+
+125
+00:09:04,940 --> 00:09:10,420
+因此中央银行的作用是与欧洲央行，
+their mandate. So what the Central Bank's role is to do with the
+ECB,
+
+126
+00:09:10,880 --> 00:09:12,920
+就业和稳定。
+its employment and stability.
+
+127
+00:09:17,960 --> 00:09:21,620
+与第三次物价稳定完全相同
+Which is very much the same as the third price stability
+
+128
+00:09:26,940 --> 00:09:29,380
+和
+and
+
+129
+00:09:30,400 --> 00:09:33,660
+再次就业。
+employment again.
+
+130
+00:09:36,640 --> 00:09:40,060
+英格兰银行是它的政府
+And the Bank of England is its government set.
+
+131
+00:09:40,480 --> 00:09:42,680
+所以，这是政府设置它是什么。
+So it is whatever the government has set it to be.
+
+132
+00:09:43,540 --> 00:09:47,840
+通货膨胀的目标是
+At the moment it is a government set, inflation target is
+
+133
+00:09:51,850 --> 00:09:55,090
+设定为2%,这是对称的。
+set at 2%, and this is symmetrical.
+
+134
+00:09:56,820 --> 00:10:01,000
+因此，在它下方是同样糟糕的，在它上方也是一样糟糕。
+So therefore it is as bad to be below it as it is to be above it.
+
+135
+00:10:01,640 --> 00:10:03,620
+所以，它们是关键的东西。
+So they're the key things.
+
+136
+00:10:04,300 --> 00:10:10,480
+最后一件事，欧洲央行，他们希望通胀低于但接近2% 而不是高于它。
+One last thing, the ECB, they want inflation below but close to 2
+% not above it.
+
+137
+00:10:10,600 --> 00:10:12,640
+这就是欧洲央行和英格兰银行之间的区别。
+That is the difference between the ECB and the Bank of England.
+
+138
+00:10:13,160 --> 00:10:14,780
+所以记住这些关键的事实。
+So remember those key facts.
+
+139
+00:10:15,160 --> 00:10:17,980
+放下那些，它们才是你真正需要知道的
+Get those down. They're the things that you're going to really
+need to know.
+
+140
+00:10:18,440 --> 00:10:20,100
+现在，在实际交易方面，
+Now, in terms of actual trading,
+
+141
+00:10:22,880 --> 00:10:28,380
+欧洲央行将面对的关键事情都与该声明有关开始，然后
+key things are going to be with the ECB is all about that
+statement to start with followed by the
+
+142
+00:10:28,380 --> 00:10:28,960
+新闻发布会。
+press conference.
+
+143
+00:10:31,810 --> 00:10:38,230
+在任何欧洲央行会议之前，你想要什么？你需要知道关键领域是什么？
+What you want before any ECB meeting, you need to know what the
+key areas
+
+144
+00:10:38,230 --> 00:10:43,160
+以及这将如何影响市场。
+are that they could talk about and also how that is going to
+impact the market.
+
+145
+00:10:43,460 --> 00:10:47,740
+所以，在发言中，他们可以说什么之前是重新评估线，
+So what could they say in the statement is previously being that
+reassess line,
+
+146
+00:10:51,070 --> 00:10:53,950
+我们谈论过，这是什么可以给你一点点的举动。
+we talked about that's what could give you a bit of a move.
+
+147
+00:10:54,150 --> 00:10:59,210
+所以要非常清楚这些发言可能是什么，
+So be very aware of what the statements could be,
+
+148
+00:10:59,290 --> 00:11:01,670
+怎样才能创造你的举动与美联储再次合作
+what is going to create your move, again with the Fed.
+
+149
+00:11:03,080 --> 00:11:04,900
+你和美联储有联系
+You have dots with the Fed.
+
+150
+00:11:05,200 --> 00:11:06,840
+这些是工作人员经济预测。
+These are the staff economic projections.
+
+151
+00:11:07,220 --> 00:11:11,120
+这是每个成员看到利率在未来未来走向的地方。
+This is where each member sees rates going in the coming future.
+
+152
+00:11:11,700 --> 00:11:14,420
+所以，转移点意味着利率的上升。
+And so shifting dots implies more interest rate hikes.
+
+153
+00:11:15,140 --> 00:11:18,420
+因此，你就可以以此为基础在市场上有所作为。
+Therefore, you get a move in the markets based on that.
+
+154
+00:11:19,020 --> 00:11:19,800
+英格兰银行
+The Bank of England.
+
+155
+00:11:20,490 --> 00:11:22,190
+我们来点票
+We'll have a vote count.
+
+156
+00:11:23,010 --> 00:11:25,410
+所以，你将看到他们的成员是如何投票的。
+So you will actually see how their members voted.
+
+157
+00:11:25,810 --> 00:11:31,750
+九个成员，所以你将有一些循环的9Neil 817265,
+There are nine members, so you will have some iteration of 9neil
+817265,
+
+158
+00:11:32,570 --> 00:11:33,630
+对不起不是6563
+sorry, not 6563,
+
+159
+00:11:34,510 --> 00:11:37,870
+再说一遍他们都会有声明
+et cetera. And again, all of them are going to have a statement.
+
+160
+00:11:38,650 --> 00:11:43,190
+所以说到交易，你必须知道声明会怎么出来，
+So when it comes to trading, you've got to know how the
+statement's going to come out,
+
+161
+00:11:44,940 --> 00:11:49,760
+如何在你的新闻终端上出现，和什么你要去交易直接关闭它。
+how it actually appears on your news terminal, and what you're
+going to trade straight off it.
+
+162
+00:11:50,910 --> 00:11:57,170
+这就是关键所在。从欧洲央行的语言来说，他们使用两个方向
+That's the key things. In terms of language from the ECB, they
+use either direction for
+
+163
+00:11:57,170 --> 00:11:57,470
+费率，
+rates,
+
+164
+00:11:59,060 --> 00:12:02,830
+对不起英格兰银行加上美联储的利率
+sorry, the Bank of England, and with the Fed rates
+
+165
+00:12:04,020 --> 00:12:06,740
+被描述为在
+are described as moving gradually at
+
+166
+00:12:10,400 --> 00:12:16,620
+瞬间。任何类型的变化，任何类型的变化再一次，给你们一个信号，说明你实际上能做什么
+the moment. Any kind of change of that, again, gives you a signal
+as to what you can actually
+
+167
+00:12:16,620 --> 00:12:19,520
+现在，在贸易方面，
+do on it. Now, in terms of trading,
+
+168
+00:12:20,400 --> 00:12:23,180
+与经济非常相似
+very much like economic
+
+169
+00:12:24,660 --> 00:12:29,160
+数字，您需要考虑它的结构 。
+figures, you need to be considering the structure going into it
+also
+
+170
+00:12:30,810 --> 00:12:33,050
+考虑不同的假设情况。
+to be considering different scenarios.
+
+171
+00:12:34,930 --> 00:12:35,270
+相异
+Unlike
+
+172
+00:12:36,390 --> 00:12:40,230
+经济数字，你会得到一个数字，它会是一个节拍或一个错误。
+An economic figure where you will get a number and it will either
+be a beat or a miss.
+
+173
+00:12:40,990 --> 00:12:46,350
+你将会有这样的情况央行会告诉你一件事
+You're going to have scenarios where a central bank will tell you
+one thing but then also have a
+
+174
+00:12:46,350 --> 00:12:49,010
+有点鹰嘴豆泥或乌合之众的态度（偏鹰派）
+slightly hawkish or dubbish stance on it.
+
+175
+00:12:49,250 --> 00:12:53,510
+那么，什么情景你真正交易它？
+So what scenarios are you really trading it?
+
+176
+00:12:53,710 --> 00:12:55,770
+你想怎样做才能让你做个小买卖？
+What scenarios are you going to get you to put on a smaller
+trade?
+
+177
+00:12:56,110 --> 00:12:58,290
+再说一次，你打算交易什么市场？
+And again, what markets are you going to trade?
+
+178
+00:12:59,050 --> 00:13:01,390
+在你进入之前，你应该先知道这些事情。
+So know all of those things before you go into it.
+
+179
+00:13:01,510 --> 00:13:04,120
+准备好照你计划做
+Be ready to do exactly what you planned.
+
+180
+00:13:04,970 --> 00:13:07,910
+照计划行事，如果你错过了交易，就没事了
+But stick to the plan. If you miss a trade, it's fine.
+
+181
+00:13:08,390 --> 00:13:12,130
+如果交易没有建立或者他们不谈论某事，那很好。
+If a trade doesn't set up or they don't talk about a certain
+thing, that's fine.
+
+182
+00:13:12,960 --> 00:13:15,280
+总比直接潜进去好
+It's better than diving straight in.
+
+183
+00:13:15,520 --> 00:13:18,420
+现在这个结构非常重要。我们从其中一些例子中看到了这一点。
+Now the structure is really important. We saw this on some of
+those examples.
+
+184
+00:13:18,980 --> 00:13:21,180
+我敦促你回去看那些录像
+I urge you to go back and watch those videos.
+
+185
+00:13:21,900 --> 00:13:26,000
+但如果你有一个市场正在向数字或发布，
+But if you've got a market that is flagging into the number or
+into the release,
+
+186
+00:13:26,620 --> 00:13:30,720
+如果你看到的东西给了你继续，你会得到它。
+if you see something that gives you that continuation, you will
+get it.
+
+187
+00:13:31,140 --> 00:13:32,740
+动作会很大
+The move will be big.
+
+188
+00:13:33,060 --> 00:13:36,180
+记住，在央行，这些创造一些最大的动作。
+Remember that on the central banks, these create some of the
+biggest moves.
+
+189
+00:13:36,640 --> 00:13:36,960
+不过
+However,
+
+190
+00:13:37,990 --> 00:13:44,030
+我们还看到了这个结构市场磨面更低因为你已经拥有
+we've also seen that structure whereby the market grinds lower
+because you've already had the
+
+191
+00:13:44,030 --> 00:13:49,540
+在这里宣布，他们将做一些货币政策。
+announcement here that they're going to do something in terms of
+monetary policy.
+
+192
+00:13:50,120 --> 00:13:51,940
+所以市场真的在为此定价。
+So the market is really pricing this in.
+
+193
+00:13:52,440 --> 00:13:57,320
+然后，你必须问自己，他们能做些什么来让市场继续下去？
+What you then got to ask yourself is what could they possibly do
+to get the market to continue
+
+194
+00:13:57,320 --> 00:13:57,680
+低一点？
+lower?
+
+195
+00:13:58,700 --> 00:14:04,580
+如果没有太多，那么你可以思考的是如果你看到一个低的，
+And if there isn't much, then what you can then be thinking about
+is if you see a stip lower,
+
+196
+00:14:05,220 --> 00:14:09,180
+你会不会得到这个快速的逆转？这正是我们过去所看到的。
+are you then going to get this very fast reversal? And it's
+exactly what we have seen in the past.
+
+197
+00:14:09,860 --> 00:14:12,220
+所以它们是央行的事情。
+So they're the things of the central banks.
+
+198
+00:14:12,880 --> 00:14:17,120
+知道那些声明，知道那些标签线，知道这些点是如何与美联储合作的。
+Know the statements, know those taglines, know how the dots work
+with the Fed.
+
+199
+00:14:18,740 --> 00:14:25,020
+基本上他们会给你未来三年的预期利率
+They will just basically give you an expected rate for the end of
+the following three years.
+
+200
+00:14:25,500 --> 00:14:27,060
+所以知道现在的点
+So know the dots at the time being
+
+201
+00:14:27,980 --> 00:14:31,420
+确切知道市场也期待什么。
+Know exactly what the market is expecting as well.
+
+202
+00:14:31,720 --> 00:14:34,520
+这将是你交易和构建假想的关键
+That's going to be key to your trading and build scenarios.
+
+203
+00:14:35,630 --> 00:14:40,010
+在任何央行会议之前可能会有三、四、五种情况
+There's going to be likely three, four, five scenarios before any
+central bank meeting.
+
+204
+00:14:40,430 --> 00:14:42,630
+观察我们的准备情况
+Watch our preparation
+
+205
+00:14:43,350 --> 00:14:47,650
+我们从交易层的每个人那里都得到一些假想
+for it as well. We get scenarios from everyone on the trading
+floor,
+
+206
+00:14:47,790 --> 00:14:49,490
+这给了你一个更广泛的想法。
+and that gives you a much broader idea.
+
+207
+00:14:50,070 --> 00:14:52,290
+也许这和你有些事有关你还没想到
+Perhaps it relates to you to a few things you haven't thought of.
+
+208
+00:14:53,900 --> 00:14:59,020
+现在，最后，央行的另一个因素是评论，
+Now, finally, the other element to central banks are comments,
+
+209
+00:15:03,560 --> 00:15:04,160
+来源。
+sources.
+
+210
+00:15:05,380 --> 00:15:10,180
+现在，欧洲央行的这些比较常见，
+Now these are more common from the ECB and
+
+211
+00:15:11,280 --> 00:15:14,160
+他们将用它来引导众人，
+they will use it to sort of guide the
+
+212
+00:15:14,870 --> 00:15:16,450
+如果他们不觉得自己的市场
+market if they don't feel that their
+
+213
+00:15:18,130 --> 00:15:21,840
+预测正确出现。
+forecasts have come across properly.
+
+214
+00:15:22,100 --> 00:15:24,040
+所以，你会得到一个来源评论出来。
+So you will get a sources comment come out.
+
+215
+00:15:24,500 --> 00:15:28,180
+现在这些当然是临时的你不知道他们什么时候会出来
+Now these are of course ad hoc, you don't know when they're going
+to come out.
+
+216
+00:15:28,770 --> 00:15:30,710
+所以记住，有假设。
+So remember, have scenarios.
+
+217
+00:15:31,430 --> 00:15:33,250
+在某种情况下你打算怎么办？
+What are you going to do in certain situations?
+
+218
+00:15:33,490 --> 00:15:36,290
+你可以开始思考正在发生的事情。
+You can start thinking about things that are going on.
+
+219
+00:15:36,790 --> 00:15:41,570
+他们能提到什么？例如，在2017年初的此刻，他们能否提到，
+What could they mention? Could they, for example, at the moment,
+beginning of 2017,
+
+220
+00:15:41,570 --> 00:15:45,310
+谈论一个提款机？他们能谈论回购市场吗？
+talk about a taper? Could they talk about repo markets?
+
+221
+00:15:46,180 --> 00:15:47,060
+他们能谈谈费率吗？
+Could they talk about rates?
+
+222
+00:15:48,300 --> 00:15:52,640
+这一切都非常重要。所以这些假设情况是否确切地知道你要做什么？
+This is all very important. So have those scenarios know exactly
+what you're going to do?
+
+223
+00:15:53,180 --> 00:15:58,730
+因为关键是快速吸收信息吸收信息进行交易
+Because the key thing is to assimilate the info fast, assimilate
+it and trade.
+
+224
+00:16:00,760 --> 00:16:05,780
+当你把交易上，你就会想着
+no exactly what you're going to do. When you put the trade on,
+you want to be thinking about that as
+
+225
+00:16:05,780 --> 00:16:09,460
+如果你认为它会移动，你会有什么期望？
+if it's a figure as well. So what do you expect where you think
+it's going to move,
+
+226
+00:16:10,220 --> 00:16:11,200
+何处
+where
+
+227
+00:16:13,040 --> 00:16:15,160
+你也会退出交易吗？
+you're also going to get out of the trade as well?
+
+228
+00:16:16,640 --> 00:16:19,580
+注意任何消息来源注意任何否认的方式
+Watch any sources, watch for any type of denial.
+
+229
+00:16:20,160 --> 00:16:20,880
+这些已经越来越少。
+These have become less.
+
+230
+00:16:21,640 --> 00:16:25,940
+目前常见的情况是，但如果贸易以某种方式发展，否认显然会发生，
+Common at the moment, but denial will obviously, if the trade has
+gone one way,
+
+231
+00:16:26,300 --> 00:16:28,040
+导致贸易直接回到了另一个。
+cause the trade to go straight back to the other.
+
+232
+00:16:28,500 --> 00:16:30,180
+而且你知道人们已经做好了准备
+And you know that people are positioned for it.
+
+233
+00:16:30,320 --> 00:16:33,140
+因此，拒绝往往是更好的机会之一。
+So denial can often be one of the better opportunities.
+
+234
+00:16:33,980 --> 00:16:34,280
+还有
+Also,
+
+235
+00:16:36,050 --> 00:16:38,330
+评论后边际返回。
+marginal return on comments.
+
+236
+00:16:38,830 --> 00:16:41,310
+第一点意见是最重要的。
+The first comment is most important.
+
+237
+00:16:44,270 --> 00:16:49,610
+如果在那之后，特别是如果它是重申，它会越来越少
+And if and after that, particularly if it's a reiteration, it's
+going to have less and less
+
+238
+00:16:49,610 --> 00:16:52,130
+其重要性实际上可能最终反而相反。
+importance and can actually end up doing the opposite.
+
+239
+00:16:52,530 --> 00:16:55,610
+因此，你会看到一个评论与前一个评论相同。
+So you will see a comment being the same as the previous.
+
+240
+00:16:55,850 --> 00:16:58,690
+你会看到市场兴旺起来，因为有几个新人买下它。
+You'll see the market jump up as a few new people buy it.
+
+241
+00:16:59,090 --> 00:17:03,510
+很快，所有这些新买家都会被卖掉市场就会倒闭
+And very quickly, all of these new buyers will get sold to and
+the market will come off.
+
+242
+00:17:03,750 --> 00:17:08,810
+所以如果你以前听过并且你看到了一个快速的动作，通常这是一个消失的好机会。
+So if you've heard it before and you see a quick move, often that
+is a good opportunity to fade.
+
+243
+00:17:09,330 --> 00:17:15,640
+与消息来源一起，你也知道这些杜布，
+So make sure with the comments, with the sources, You also know
+the dubs,
+
+244
+00:17:17,250 --> 00:17:19,600
+每个央行都有老鹰
+hawks at each central bank.
+
+245
+00:17:21,140 --> 00:17:25,860
+这非常关键因为如果有人说我们要提高利率但是你知道
+That's going very key because if someone says, we're going to
+hike rates, but you know that they're
+
+246
+00:17:25,860 --> 00:17:26,600
+口口声声声声说:（偏鹰派）
+very hawkish,
+
+247
+00:17:28,160 --> 00:17:31,760
+你知道他们更可能要求这个
+then it's not such a surprise. You know that they're more likely
+to ask for that.
+
+248
+00:17:32,160 --> 00:17:34,510
+如果你得到一只鸽子远足，
+It's if you get a dove for a hike,
+
+249
+00:17:36,300 --> 00:17:38,160
+那时你知道有更大的交易
+that's when you know that there's a bigger trade.
+
+250
+00:17:38,440 --> 00:17:44,040
+请他们记下来吧，你们知道各董事会的成员是谁。
+So again, have them written down. Know exactly who the members of
+the different boards are.
+
+251
+00:17:44,560 --> 00:17:46,580
+也知道他们怎么靠着在那里
+Know how they lean as well. That's where.
+
+252
+00:17:47,650 --> 00:17:49,330
+央行会好好表现的
+You're going to do well from the central banks.
+
+253
+00:17:49,930 --> 00:17:51,830
+都写在准备上
+So it is all on the prep.
+
+254
+00:17:52,210 --> 00:17:54,680
+确切地知道你在寻找什么
+Know exactly what you're looking out for.
+
+255
+00:17:55,360 --> 00:17:56,900
+确切地知道你要交易什么
+Know exactly what you're going to trade.
+
+256
+00:17:57,730 --> 00:17:58,070
+记住
+And remember,
+
+257
+00:17:59,560 --> 00:18:01,660
+这可能是个大机会
+this can be a big opportunity.
+
+258
+00:18:03,140 --> 00:18:07,080
+别错过他们，这可以成为你整个地球最可能得到的机会
+Don't miss them. These can be some of the biggest opportunities
+you're going to get throughout the
+
+259
+00:18:07,080 --> 00:18:13,360
+一个月。 政策真正真正改变，货币政策影响最大。
+month. This is where policy actually genuinely changes and
+monetary policy is the biggest influence
+
+260
+00:18:13,360 --> 00:18:16,740
+整个经济，所以要小心。
+on the economy as a whole. So watch out for that.
+
+261
+00:18:16,980 --> 00:18:19,420
+这些都是巨大的机遇做好准备吧
+These are huge opportunities. Be prepared for them.

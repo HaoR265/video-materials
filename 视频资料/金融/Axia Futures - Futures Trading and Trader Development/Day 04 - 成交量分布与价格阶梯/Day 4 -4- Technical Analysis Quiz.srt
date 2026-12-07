@@ -1,0 +1,890 @@
+1
+00:00:04,290 --> 00:00:08,090
+好吧，这是技术分析问题的答案。
+Alright, here are the answers to the technical analysis
+questions.
+
+2
+00:00:08,790 --> 00:00:13,170
+我希望你们能把他们都搞定但如果你没有的话我会解释
+Now, I hope that you got them all right, but if there were any
+that you didn't, then I'll explain
+
+3
+00:00:13,170 --> 00:00:14,230
+答案现在。
+the answers now.
+
+4
+00:00:15,620 --> 00:00:19,420
+首先卷积图上的P型一天说明什么（成交量分布）
+Right, first up, their P -shaped day on the volume profile
+indicates what.
+
+5
+00:00:20,020 --> 00:00:25,300
+现在，P -形的一天将是一天你有一个非常薄的音量的低部分
+Now, P -shaped day is going to be the day where you have a very
+thin lower part of the volume and
+
+6
+00:00:25,300 --> 00:00:28,260
+然后积累更高的价值，基本上创造AP。
+then value accumulating higher, creating essentially AP.
+
+7
+00:00:29,320 --> 00:00:35,700
+现在，这就是，市场短裤覆盖短裤的例子。
+Now, what this is, is an example of shorts covering shorts in the
+market
+
+8
+00:00:35,700 --> 00:00:36,100
+拥有
+have
+
+9
+00:00:37,540 --> 00:00:40,940
+摆脱了他们的贸易，这就是为什么这个倡议被提升了。
+Got out of their trade and that's what's got that initiative
+moved higher.
+
+10
+00:00:41,500 --> 00:00:44,660
+所以这就是为什么你得到薄部分的简介。
+And so that's why you get that thin part of the profile.
+
+11
+00:00:45,220 --> 00:00:47,360
+但是因为没有做任何，
+But because it's not been done with any,
+
+12
+00:00:48,220 --> 00:00:53,720
+市场上没有买家了，你只要得到合并更高的价值
+there's no further buying in the market, you then just get
+consolidation higher up value
+
+13
+00:00:53,720 --> 00:00:57,600
+累积到配置的顶部，从而形成 P 形状 。
+accumulating towards the top of the profile, hence the P shape.
+
+14
+00:01:00,140 --> 00:01:04,740
+人们认为，在《通用世界采购计划》之下的市场贸易对谁具有良好价值（成交量加权平均价）
+The market trading below VWAP is perceived as offering good value
+to who.
+
+15
+00:01:06,080 --> 00:01:07,620
+全部门办法被视为（成交量加权平均价）
+VWAP is seen as
+
+16
+00:01:08,740 --> 00:01:14,960
+价值的衡量尺度是量加权平均平均价格，因此量的平均价格是（成交量加权平均价）
+The measure of value is the volume weighted average price, so the
+average price to a volume is
+
+17
+00:01:14,960 --> 00:01:17,060
+平均分布于其中的两边。
+evenly distributed either side of it.
+
+18
+00:01:19,060 --> 00:01:22,360
+低于该值的交易被视为为买方提供了良好价值。
+Trading below it is perceived as offering good value to buyers.
+
+19
+00:01:23,800 --> 00:01:28,700
+如果买得起价值以下的，那么它会给你带来良好的价值。
+If you can buy below value, then it's offering you good value.
+
+20
+00:01:29,540 --> 00:01:33,700
+反之，高于《通用采购计划》的交易对卖方来说是好价值（成交量加权平均价）
+Conversely, trading above the VWAP is good value for sellers.
+
+21
+00:01:35,890 --> 00:01:39,750
+问题3:在射程顶部的锤子称为
+Question three, hammer at the top of a range is known as a
+
+22
+00:01:40,430 --> 00:01:41,190
+绞刑犯
+hanging man.
+
+23
+00:01:42,940 --> 00:01:49,320
+和锤子完全一样的K线这样你就会有很长的尾巴
+It's exactly the same candlestick pattern as a hammer, so you
+will have a long tail to
+
+24
+00:01:49,320 --> 00:01:52,390
+然后蜡烛上有一具小尸体
+the downside and then a small body on the candle.
+
+25
+00:01:52,890 --> 00:01:54,530
+然而，如果这是幅度的顶部，
+However, if this is at the top of the range,
+
+26
+00:01:55,190 --> 00:01:57,670
+它实际上是一个反向信号，因为
+it is actually a reversal signal because
+
+27
+00:01:58,330 --> 00:02:00,440
+发生的事情是你已经到达了射程的顶端
+what has happened is you've reached the top of the range.
+
+28
+00:02:01,200 --> 00:02:01,820
+我们卖了些东西
+We've had some selling.
+
+29
+00:02:02,640 --> 00:02:05,080
+买家们又回来驱使市场回升
+Buyers have come back in and driven the market back up.
+
+30
+00:02:05,440 --> 00:02:08,990
+但是，他们并没有设法关闭市场任何更高的，
+However, they're not managing to close the market any higher,
+
+31
+00:02:09,730 --> 00:02:13,870
+如果你开始看到它回到尾巴上
+but still closing it at the top. If you then start seeing trade
+back into that tail,
+
+32
+00:02:14,510 --> 00:02:19,930
+买回来的买家将摆脱他们的行业。
+that is going to get those buyers who bought it back up to get
+out of their trades.
+
+33
+00:02:20,550 --> 00:02:24,490
+这就是为什么它是一个反向信号，如果被看到在一个范围的顶端。
+And that is why it is a reversal signal, if seen at the top of a
+range.
+
+34
+00:02:26,370 --> 00:02:32,370
+右，一时间框架，表示更强或更弱，由更长或更短的牵头
+Right, one time framing, this indicates a stronger or weaker move
+and is led by longer or shorter
+
+35
+00:02:32,370 --> 00:02:33,350
+定期交易员。
+term traders.
+
+36
+00:02:35,530 --> 00:02:38,970
+这表明行动较弱由短期交易员领导
+It's indicating a weaker move and it is led by shorter term
+traders.
+
+37
+00:02:39,630 --> 00:02:40,230
+理由如下:
+Reason being,
+
+38
+00:02:41,970 --> 00:02:46,560
+假设我们只高了一次
+one time framing occurs when it's say we're one time framing
+higher,
+
+39
+00:02:47,370 --> 00:02:49,830
+市场不会取代前几天的低水平。
+the market does not take out the previous days low.
+
+40
+00:02:51,530 --> 00:02:56,330
+每天任何人进入行业，你不必是一个特别
+each day that anyone enters a trade, you don't have to be a
+particularly
+
+41
+00:02:57,170 --> 00:03:00,250
+如果你在前一天的低位下停下
+Strong hand. If you ever stopped below the previous day's low,
+
+42
+00:03:01,490 --> 00:03:03,450
+参加者不会被阻止退出。
+participants do not get stopped out.
+
+43
+00:03:03,630 --> 00:03:05,590
+因此，弱者可以继续从事贸易，
+Therefore, weaker hands can stay in trades,
+
+44
+00:03:06,310 --> 00:03:09,390
+短期交易员通常都是
+and this is often a case of shorter term traders are
+
+45
+00:03:10,300 --> 00:03:13,400
+寻找这些类型的动作在那里你得不到任何压力。
+looking for these types of moves where you don't get put under
+any pressure.
+
+46
+00:03:14,120 --> 00:03:19,060
+长期交易员将等待市场回落后退两个领域
+Longer term traders are going to wait for the market to come back
+off, to pull back two areas to get
+
+47
+00:03:19,060 --> 00:03:25,430
+如果没看到的话，那只是地位较弱的交易商的事例（交易员）
+back in. If that's not seen, then it is just a case of weaker
+position traders.
+
+48
+00:03:26,350 --> 00:03:30,590
+一般来说，短期也是一样，这就是你所看到的一次性训练的动作，
+Generally, shorter term as well, which is where you see the one
+-time training moves,
+
+49
+00:03:30,990 --> 00:03:35,410
+交易员退出贸易时，这些交易不会逆转或很快逆转。
+which will no reverse or will reverse quite quickly as those
+traders get out of the trades.
+
+50
+00:03:36,960 --> 00:03:40,120
+对，更宽的层次变得比测试的更多时间弱。
+Right, wider levels become weaker than more times they are
+tested.
+
+51
+00:03:40,780 --> 00:03:46,960
+原因是，每次测试一个级别时，你会看到更多的参与者在这一级别采取行动。
+Reason for this is, each time a level is tested, you will see
+more participants act at that level.
+
+52
+00:03:47,340 --> 00:03:52,460
+所以，如果这是一个支持级别，每一次它下到支持级别，你会得到越来越多的人，
+So, if it's a support level, each time it comes down to it, you
+will get more and more people
+
+53
+00:03:52,460 --> 00:03:55,160
+积累了长期在该职等的职位。
+accumulating positions long at that level.
+
+54
+00:03:55,520 --> 00:04:01,840
+因此，作为积累位置，水平越变越弱，因为如果回到过去一次
+Therefore, as the position to accumulate, the level becomes
+weaker because if it comes back once
+
+55
+00:04:01,840 --> 00:04:07,760
+再一次，你现在有更多的人他们可以摆脱他们的交易寻找抓痕或
+again, you've now got more people who could well get out of their
+trade looking for a scratch or
+
+56
+00:04:07,760 --> 00:04:10,500
+也许如果它从水平上跳过跳出来
+perhaps if it ticks through the level, getting out.
+
+57
+00:04:11,710 --> 00:04:16,690
+所以，一个水平变得更弱，因为你有越来越多的位置有可能成为
+So a level becomes weaker because you've got more and more
+positions that are potentially going to
+
+58
+00:04:16,690 --> 00:04:19,550
+升到水平而不是坚持到水平。
+get out to the level rather than hold on to the level.
+
+59
+00:04:22,060 --> 00:04:24,740
+问题六这些是...
+Question six, these were some of the...
+
+60
+00:04:25,160 --> 00:04:30,720
+图表问题。我们这里有一张15分钟的欧元图表。
+Chart questions. So we've got a 15 minute euro dollar chart here.
+
+61
+00:04:31,400 --> 00:04:34,520
+旗子在1 0996分断裂
+The flag breaks at 1.0996.
+
+62
+00:04:34,840 --> 00:04:38,080
+国旗目标是哪一级？
+Which level is the flag target? Those three red levels lower
+down.
+
+63
+00:04:39,200 --> 00:04:41,680
+你的目标是10833
+Your target is 10833.
+
+64
+00:04:42,400 --> 00:04:48,860
+原因是旗杆是11143的
+Reason for this is the pole on the flag is from 11143
+
+65
+00:04:48,860 --> 00:04:54,920
+向下到10980, 给你163 秒。
+down to 10980, which gives you 163 ticks.
+
+66
+00:04:55,530 --> 00:04:59,890
+如果你从109.96课间休息中减去163分，
+If you subtract the 163 from the 109.96 break,
+
+67
+00:05:00,270 --> 00:05:02,930
+目标在108.33
+give you a target down at 108.33.
+
+68
+00:05:03,430 --> 00:05:06,450
+正如你所见，我们没有真正达到目标的这一个。
+As you can see, we didn't actually reach the target on this one.
+
+69
+00:05:07,170 --> 00:05:12,210
+所以你会失望的如果你把它紧紧握在目标上的话
+And so you would have ended up being disappointed if you were
+holding it right away to target.
+
+70
+00:05:14,250 --> 00:05:18,370
+对，双底图每周的意大利BTP图表。
+Right, double bottom pattern on a weekly Italian BTP chart.
+
+71
+00:05:19,510 --> 00:05:20,790
+是什么证实了这种模式？
+What would confirm this pattern?
+
+72
+00:05:21,580 --> 00:05:26,640
+和所有的技术模式一样，你需要近距离确认和确认
+As with all technical patterns, you are going to need a close and
+to confirm.
+
+73
+00:05:28,170 --> 00:05:28,610
+下
+The
+
+74
+00:05:29,320 --> 00:05:33,900
+在双底线上，您需要看到最近的摇摆高度上方的近距离。
+pattern on a double bottom, you need to see a close above the
+most recent swing high.
+
+75
+00:05:34,360 --> 00:05:37,520
+如果它是双层的，接近最近的低摆动。
+If it's a double top, it's a close below the most recent swing
+low.
+
+76
+00:05:37,760 --> 00:05:40,000
+131.07时出现
+So that comes in at 131.07.
+
+77
+00:05:40,500 --> 00:05:43,360
+在那里，你需要看到一个近更高的水平。
+That's where you need to see a close higher than that level.
+
+78
+00:05:45,180 --> 00:05:48,420
+下个问题如果你是按这个模式行事你的目标在哪里？
+Next question, if you're along based on this pattern, where would
+your target be?
+
+79
+00:05:49,630 --> 00:05:53,030
+在双底模式上，你的目标是下一个。
+On a double bottom pattern, your target is the next.
+
+80
+00:05:53,860 --> 00:05:58,280
+所以一旦你打破了最新的图案
+Swing high. So once you've broken the most recent one to confirm
+the pattern,
+
+81
+00:05:58,420 --> 00:06:02,580
+目标就是下一个摇摆高，很明显是在D点。
+the target is the next swing high, which is obviously at point D.
+
+82
+00:06:03,960 --> 00:06:04,700
+最后，
+And finally,
+
+83
+00:06:05,470 --> 00:06:07,650
+根据平均真实波幅，黄金直方图，
+based on the ATR, the gold histograms,
+
+84
+00:06:09,700 --> 00:06:13,940
+你期望在一周内达到上述任何一项目标吗？
+what would you expect to reach any of the aforementioned targets
+within a week?
+
+85
+00:06:14,560 --> 00:06:16,440
+你的平均真实波幅是1.88
+So your ATR is 1.88.
+
+86
+00:06:18,110 --> 00:06:24,270
+双底图案在1307时破裂
+The break of the double bottom pattern comes at 1307.
+
+87
+00:06:24,670 --> 00:06:29,710
+所以如果你把1.88加到1307 你得到1302.95
+So if you add the 1.88 to 1307, you get 1302.95,
+
+88
+00:06:30,250 --> 00:06:35,610
+你可以看到，它不会达到D点，显然它不会达到任何
+which as you can see is not going to reach point D, and obviously
+it would not reach any of the
+
+89
+00:06:35,610 --> 00:06:38,450
+其它模式。答案是否定的。
+other patterns. So the answer to that is no.
+
+90
+00:06:38,910 --> 00:06:42,950
+它能成功，不是说它不会成功
+It could well do it. It's not to say that it will not, but...
+
+91
+00:06:43,560 --> 00:06:49,140
+预计这一贸易可能需要一周以上的时间才能在D点达到目标。
+The expectation is this trade will probably take more than a week
+to reach its target up at point D.
+
+92
+00:06:50,560 --> 00:06:51,040
+问题9,
+Question 9,
+
+93
+00:06:51,940 --> 00:06:54,540
+数量简介，问题否（成交量分布）
+volume profile, question no.
+
+94
+00:06:55,140 --> 00:06:58,420
+过去两天的成交量控制点价格是多少？
+What prices are the last two days VPOCs?
+
+95
+00:06:59,390 --> 00:07:03,430
+成交量控制点，你的控制量点是交易量最高的价格
+VPOC, your volume point of control is the highest volume traded
+price.
+
+96
+00:07:04,210 --> 00:07:08,910
+两天前的猪数量很大
+So you can see... Pigs of volume on those prior two days,
+
+97
+00:07:08,930 --> 00:07:15,610
+粉色粉色也标记为160.59和160.58。
+which are also marked off in pink as well, are at 160.59 and
+160.58
+
+98
+00:07:15,610 --> 00:07:20,850
+第一天开始，所以你走了160.58,59 就是你的两个成交量控制点。
+on the first day. So there you go, 160.58, 59 are your two VPOCs.
+
+99
+00:07:23,460 --> 00:07:28,380
+希望你们会注意到第一个问题即这是短裤被抓获的个案
+hopefully you will have noticed on the first question that this
+is a case of the shorts being caught
+
+100
+00:07:28,380 --> 00:07:28,920
+在洞里。
+in the hole.
+
+101
+00:07:29,660 --> 00:07:30,560
+市场关闭了
+The market is closed.
+
+102
+00:07:31,860 --> 00:07:35,100
+低于价值，它也关闭了较低的体积。
+Below value, it is closed lower volume as well.
+
+103
+00:07:35,480 --> 00:07:38,380
+那两颗星星显示近距离的位置
+That's those two stars which show where the close is.
+
+104
+00:07:39,480 --> 00:07:45,640
+所以，你期待市场逆转如果短裤没有看到进一步移动通过较低的价格。
+So you're expecting the market to reverse if shorts do not see a
+further move through lower prices.
+
+105
+00:07:46,370 --> 00:07:52,550
+所以，如果你们在公开交易中发起交易买入，你们买入的股票会在哪里？
+So where would your stock be if you were initiating a trade
+buying through the open so you're buying
+
+106
+00:07:52,550 --> 00:07:53,970
+160,24岁？
+160, 24s?
+
+107
+00:07:54,950 --> 00:07:56,690
+你在那行的股票会在哪里？
+Where would your stock on that trade be?
+
+108
+00:07:57,590 --> 00:07:59,030
+适当库存将降至160
+Appropriate stock will be down at 160,
+
+109
+00:07:59,770 --> 00:08:00,050
+10 点
+10.
+
+110
+00:08:01,450 --> 00:08:08,250
+市场可以
+market could
+
+111
+00:08:08,250 --> 00:08:15,170
+仍然必须达到
+still have to get
+
+112
+00:08:15,170 --> 00:08:15,390
+出来。
+out.
+
+113
+00:08:22,690 --> 00:08:26,670
+换句话说，在160.10时，短裤不再插在洞里。
+Whereas down at 160.10, the shorts are no longer caught in the
+hole.
+
+114
+00:08:26,850 --> 00:08:30,510
+他们得到了他们想要的交易，而这可以启动更多的销售。
+They're getting the trade that they want, and this could initiate
+more selling as well.
+
+115
+00:08:31,230 --> 00:08:35,010
+所以，160.10将是适当的停停地点。
+So 160.10 would be the appropriate place for a stop.
+
+116
+00:08:35,990 --> 00:08:37,910
+159.00, 可能
+159.00, possibly
+
+117
+00:08:38,720 --> 00:08:41,880
+不会让你停业但比这低125.6
+won't get you stopped out, but it's 125.6 lower.
+
+118
+00:08:43,080 --> 00:08:46,120
+你所寻找的目标将是一个大站点
+A big stop for what you're looking for as a target.
+
+119
+00:08:46,740 --> 00:08:48,000
+这又导致下一个问题。
+And that leads on to the next question.
+
+120
+00:08:48,780 --> 00:08:50,960
+适当的第一目标将在哪里？
+Where would an appropriate first target be?
+
+121
+00:08:51,840 --> 00:08:56,320
+现在，你对任何这样的交易的第一个目标就是回顾以前的价值。
+Now, your first target on any trade like this is a look back to
+previous value.
+
+122
+00:08:56,800 --> 00:09:00,500
+所以，你正在寻找价值低的区域，它在160,44（价值区间下沿）
+So you're looking to the value area low, which comes in at 160,
+44.
+
+123
+00:09:02,960 --> 00:09:04,580
+你总是寻找低价值区间域（价值区间下沿）
+You always look for the value area low.
+
+124
+00:09:04,840 --> 00:09:10,430
+如果有什么（空头仓位）
+If there are any... Bigger short positions that want to come in,
+they may well come in at that value
+
+125
+00:09:10,430 --> 00:09:13,790
+区域低，然后看重新移动 。
+area low, and then look to get the move going again.
+
+126
+00:09:15,700 --> 00:09:19,800
+你正在寻找价值的测试，这可以让你覆盖一部分交易，这就是为什么它
+you're looking for a test of value, this allows you to cover a
+bit of the trade, and that's why it's
+
+127
+00:09:19,800 --> 00:09:20,680
+你的第一个目标。
+your first target.
+
+128
+00:09:21,500 --> 00:09:26,240
+如果市场建立内部价值，那么你的下一个目标当然，就是在（成交量控制点）
+If the market establishes inside value, then your next target, of
+course, would be the VPOC up at
+
+129
+00:09:26,240 --> 00:09:26,660
+59. 经济
+59.
+
+130
+00:09:27,500 --> 00:09:32,280
+由于这一点很突出，我要说，这是一个完全可以达到的目标，但你的第一位
+Being as that is prominent, I would say that is a target that
+could well be on, but your first
+
+131
+00:09:32,280 --> 00:09:34,300
+目标应为160、44。
+target should be 160, 44.
+
+132
+00:09:36,070 --> 00:09:40,590
+右，市场交易低于其下级博林格乐队的
+Right, the market trading below its lower Bollinger Band is
+viewed as
+
+133
+00:09:41,400 --> 00:09:42,600
+超卖的
+oversold.
+
+134
+00:09:43,890 --> 00:09:44,950
+它很可能是趋势，
+It could well be trending,
+
+135
+00:09:46,340 --> 00:09:48,080
+但它本可以直接被推出来
+but it could have just pushed out.
+
+136
+00:09:48,160 --> 00:09:52,700
+也可能在博林格乐队下面有差距所以不一定是趋势
+It could have gapped below the Bollinger Band as well, so it's
+not necessarily in a trend.
+
+137
+00:09:53,750 --> 00:09:55,410
+但它处于超标状态。
+But it is in an oversold position.
+
+138
+00:09:55,650 --> 00:10:00,090
+与20个移动平均线数相比，它有2个以上的标准偏差。
+It is more than two standard deviations away from the 20 period
+moving average.
+
+139
+00:10:00,540 --> 00:10:02,340
+所以这被认为是超卖的。
+So this is deemed as oversold.
+
+140
+00:10:03,960 --> 00:10:08,320
+然后你会寻找的是回到Bollinger乐队里
+And what you would then be looking for is a move back inside the
+Bollinger Band.
+
+141
+00:10:10,350 --> 00:10:16,350
+这就是你交易的地方。如果情况过于严重，这并不意味着一定有一个
+That's where you trade is. With an oversold situation, it doesn't
+mean that there is necessarily a
+
+142
+00:10:16,350 --> 00:10:20,570
+市场可能会长期超期销售。
+buy to be had. The market could stay oversold for quite long
+periods of time.
+
+143
+00:10:20,910 --> 00:10:22,650
+所以要非常清楚这一点。
+So be very aware of that.
+
+144
+00:10:22,970 --> 00:10:25,750
+等你回到博林格乐队里
+You're waiting. Once you get back inside the Bollinger Bands,
+
+145
+00:10:26,570 --> 00:10:27,830
+然后，你们有一笔交易。
+then you have a trade.
+
+146
+00:10:28,900 --> 00:10:30,820
+你会指望它在哪里交易？
+And where would you expect it to trade to?
+
+147
+00:10:31,360 --> 00:10:34,420
+如果你使用博林杰的禁猎目标，它将是中乐队。
+If you're using Bollinger's Banachial Target, it's going to be
+that middle band.
+
+148
+00:10:34,640 --> 00:10:39,290
+你会看到一个移动回到中乐团，然后它会是一个案例你使用
+You're going to see a move back to the middle band, and then it's
+going to be a case of do you use
+
+149
+00:10:39,290 --> 00:10:43,170
+中段作为抵抗力量市场继续下滑
+the middle band as a resistance and the market continue to move
+lower,
+
+150
+00:10:43,570 --> 00:10:44,630
+然后我们可以，好了，我们正在趋势。
+then we could, well, we're trending.
+
+151
+00:10:45,410 --> 00:10:47,890
+或者它会打破并到达上层乐队？
+Or does it then break and reach the upper band?
+
+152
+00:10:48,170 --> 00:10:50,790
+但你的第一个目标是中乐团
+But your first target would be the middle band.
+
+153
+00:10:51,010 --> 00:10:53,990
+在那里你期望它能换回内部移动
+That's where you'd expect it to trade to on a move back inside.
+
+154
+00:10:56,300 --> 00:10:58,960
+最后问题:一般说来，高成交量节点
+Final question. In general, high volume nodes will
+
+155
+00:11:00,520 --> 00:11:05,860
+价格暴涨原因就在于做很多生意是公平价格
+Attract prices. The reason for this is it's been a fair price to
+do a lot of business.
+
+156
+00:11:06,650 --> 00:11:09,230
+这就是为什么你在那里的体积很大。
+That's why you've got high volume there.
+
+157
+00:11:09,330 --> 00:11:11,530
+很多生意都趋向于这些价格
+A lot of business has been trending to those prices.
+
+158
+00:11:12,270 --> 00:11:18,530
+所以价格在后面是有吸引力的，来看看是否有更多的交易做这些交易
+And so prices are attractive back there to see if there is any
+more trade to be done at those
+
+159
+00:11:18,530 --> 00:11:18,850
+价格。
+prices.
+
+160
+00:11:19,630 --> 00:11:24,290
+如果没有，那它要么拒绝离开要么直接交易
+If there isn't, then it will either reject and move away or just
+trade straight through.
+
+161
+00:11:24,650 --> 00:11:29,590
+但是，它通常会吸引市场回市场，以检验是否有更多的买卖双方退出
+But it does usually attract the market back to test if there are
+any more buyers and sellers out of
+
+162
+00:11:29,590 --> 00:11:30,010
+这些价格。
+those prices.
+
+163
+00:11:31,070 --> 00:11:37,130
+好了，这是测验的结束，所以希望你现在已经了解了其中一些
+Okay, that is the end of the quiz, so hopefully you have now got
+the knowledge on some of those
+
+164
+00:11:37,130 --> 00:11:41,890
+如果你真的搞错了问题。 如果没有的话，希望我对问题加一点
+questions if you did get any wrong. If not, hopefully I might
+have added a little bit to the ones
+
+165
+00:11:41,890 --> 00:11:42,710
+你是正确的。
+that you got right.
